@@ -1,0 +1,25 @@
+{
+  "project_id": "02-four-hundred-messages",
+  "title": "Four Hundred Messages",
+  "reference_url": "https://www.instagram.com/reels/DeL--GHALuW/",
+  "mascot": {
+    "name": "Claude",
+    "design": "Terracotta 8-bit / voxel sprite (#C1785C) with dual square black inset eyes, dual side arm nubs, and four vertical pillar legs"
+  },
+  "iterations": [
+    {
+      "iteration_number": 1,
+      "render_file": "renders/iteration_01.mp4",
+      "timestamp": "2026-11-14T21:15:22+05:30",
+      "duration_seconds": 49.60,
+      "frame_count": 1488,
+      "resolution": "1080x1920",
+      "fps": 30.00,
+      "audio_loudness_lufs": -19.0,
+      "quality_score": 9.83,
+      "status": "APPROVED",
+      "promoted_to_final": true
+    }
+  ],
+  "final_export": "E:\\AI_Videos\\Instagram\\exports\\02_four_hundred_messages_final.mp4"
+}

@@ -1,0 +1,370 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #08090B;
+  overflow: hidden;
+  font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 25%, #1E1824 0%, #101218 55%, #090A0D 100%);
+}
+
+.bg-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 40px 40px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.studio-glow {
+  position: absolute;
+  bottom: 100px;
+  left: 140px;
+  width: 800px;
+  height: 520px;
+  background: radial-gradient(ellipse at center, rgba(232, 113, 58, 0.24) 0%, rgba(232, 113, 58, 0) 70%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Subtitle Pill Layer (Top Safe Zone) */
+.subtitle-layer {
+  position: absolute;
+  top: 96px;
+  left: 50px;
+  right: 50px;
+  display: flex;
+  justify-content: center;
+  z-index: 40;
+  pointer-events: none;
+}
+
+.sub-pill {
+  background: rgba(17, 20, 26, 0.92);
+  border: 1.5px solid rgba(255, 255, 255, 0.14);
+  color: #F9FAFB;
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.3;
+  text-align: center;
+  padding: 16px 34px;
+  border-radius: 24px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.55);
+  max-width: 960px;
+}
+
+.sub-pill .hl {
+  color: #F5B041;
+}
+
+/* Upper Stage (250px to 1010px) */
+.upper-stage {
+  position: absolute;
+  top: 255px;
+  left: 64px;
+  width: 952px;
+  height: 750px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 15;
+}
+
+/* Tech UI Card */
+.ui-card {
+  position: absolute;
+  width: 920px;
+  background: #0F1218;
+  border: 1.5px solid rgba(255, 255, 255, 0.14);
+  border-radius: 28px;
+  padding: 42px 44px;
+  box-shadow: 0 36px 80px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  opacity: 0;
+  color: #F3F4F6;
+}
+
+.card-kicker {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 19px;
+  font-weight: 700;
+  color: #9CA3AF;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.badge-claude {
+  color: #E8713A;
+  font-weight: 800;
+}
+
+.card-h1 {
+  font-size: 46px;
+  font-weight: 900;
+  color: #FFFFFF;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+
+.card-sub {
+  font-size: 25px;
+  color: #9CA3AF;
+  line-height: 1.4;
+}
+
+.pill-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.tag-pill {
+  background: #1C212B;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #E5E7EB;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 20px;
+  font-weight: 700;
+  padding: 8px 18px;
+  border-radius: 999px;
+}
+
+.tag-green {
+  background: rgba(34, 197, 94, 0.16);
+  border-color: #22C55E;
+  color: #4ADE80;
+}
+
+.tag-red {
+  background: rgba(239, 68, 68, 0.16);
+  border-color: #EF4444;
+  color: #F87171;
+}
+
+.tag-amber {
+  background: rgba(245, 176, 65, 0.16);
+  border-color: #F5B041;
+  color: #F5B041;
+}
+
+/* Progress & Spec Rows */
+.dl-box {
+  background: #171B24;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 24px 28px;
+  margin-top: 14px;
+}
+
+.dl-track {
+  height: 18px;
+  background: #232834;
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 16px 0;
+}
+
+.dl-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #E8713A, #F5B041);
+  width: 6%;
+}
+
+.spec-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #161A22;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 18px 24px;
+  margin-top: 12px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.spec-row.err {
+  border-color: rgba(239, 68, 68, 0.5);
+  background: rgba(239, 68, 68, 0.08);
+  color: #FCA5A5;
+}
+
+.term-box {
+  background: #090B0F;
+  border: 1.5px solid rgba(255, 255, 255, 0.14);
+  border-radius: 16px;
+  padding: 26px 28px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 26px;
+  color: #4ADE80;
+  margin-top: 14px;
+}
+
+.ram-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.ram-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #161B24;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 20px 26px;
+}
+
+.ram-row.highlight {
+  border-color: #22C55E;
+  background: rgba(34, 197, 94, 0.08);
+}
+
+.ram-size {
+  font-size: 34px;
+  font-weight: 900;
+  color: #FFFFFF;
+}
+
+.ram-models {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 22px;
+  color: #9CA3AF;
+  text-align: right;
+}
+
+.file-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #161B24;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 16px 22px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 24px;
+  margin-top: 12px;
+}
+
+.redact-line {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 28px;
+  line-height: 1.6;
+  background: #161B24;
+  padding: 24px 28px;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.redact-blk {
+  background: #111827;
+  color: #EF4444;
+  border: 1.5px solid #EF4444;
+  padding: 2px 12px;
+  border-radius: 8px;
+  font-weight: 800;
+}
+
+/* Claude AI Hologram / Mascot Card (when Claude speaks in char mode) */
+.claude-orb-card {
+  position: absolute;
+  width: 680px;
+  background: radial-gradient(circle at 50% 45%, rgba(232, 113, 58, 0.22) 0%, rgba(17, 20, 26, 0.94) 75%);
+  border: 2px solid rgba(232, 113, 58, 0.45);
+  border-radius: 36px;
+  padding: 46px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 30px 70px rgba(232, 113, 58, 0.18), 0 20px 50px rgba(0, 0, 0, 0.6);
+  opacity: 0;
+}
+
+.claude-mascot-svg {
+  width: 170px;
+  height: 170px;
+  margin-bottom: 22px;
+  filter: drop-shadow(0 14px 28px rgba(232, 113, 58, 0.45));
+}
+
+.claude-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 24px;
+  font-weight: 800;
+  color: #E8713A;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Sai Speaker Badge (when Sai speaks in char mode) */
+.sai-topic-card {
+  position: absolute;
+  width: 780px;
+  background: rgba(15, 18, 24, 0.88);
+  border: 1.5px solid rgba(245, 176, 65, 0.35);
+  border-radius: 28px;
+  padding: 36px 40px;
+  text-align: center;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  opacity: 0;
+}
+
+/* Selected Character Stage (Sai Sankeerth) */
+.character-stage {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 1080px;
+  height: 920px;
+  z-index: 20;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  pointer-events: none;
+}
+
+.avatar-pose {
+  position: absolute;
+  bottom: -15px;
+  right: 130px;
+  width: 800px;
+  height: auto;
+  opacity: 0;
+  transform-origin: bottom center;
+  filter: drop-shadow(0 28px 48px rgba(0, 0, 0, 0.6));
+}
+
+#pose_02_shrug_both {
+  right: 80px;
+  width: 900px;
+}
+
+#pose_05_thinking {
+  right: 230px;
+  width: 600px;
+}

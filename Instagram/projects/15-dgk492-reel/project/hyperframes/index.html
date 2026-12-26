@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Never Let Claude Rewrite 400 Lines</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="lib/gsap.min.js"></script>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="29.37"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+    >
+      <canvas
+        id="stage3d"
+        width="1080"
+        height="1920"
+        class="clip"
+        data-start="0"
+        data-duration="29.37"
+        data-track-index="0"
+        data-layout-allow-occlusion="true"
+        data-layout-allow-overflow="true"
+      ></canvas>
+
+      <div
+        id="vignette-layer"
+        class="clip"
+        data-start="0"
+        data-duration="29.37"
+        data-track-index="1"
+        data-layout-allow-overlap="true"
+        data-layout-allow-occlusion="true"
+      ></div>
+
+      <!-- Frame-1 Hook Banner (0.00s - 3.00s) -->
+      <div
+        id="hook-banner"
+        class="clip"
+        data-start="0"
+        data-duration="3.00"
+        data-track-index="2"
+        data-layout-allow-overlap="true"
+      >
+        <div class="hook-card">
+          <div class="hook-title">DON'T LET CLAUDE REWRITE 400</div>
+          <div class="hook-sub">Future Tariq · 2 AM warning</div>
+        </div>
+      </div>
+
+      <!-- Beat 2 Badge (3.00s - 6.60s) -->
+      <div
+        id="badge-b02"
+        class="clip beat-badge-host"
+        data-start="3.00"
+        data-duration="3.60"
+        data-track-index="2"
+        data-layout-allow-overlap="true"
+      >
+        <div class="badge-pill badge-amber">02:00 AM · +400 LINES</div>
+      </div>
+
+      <!-- Beat 5 Badge (10.01s - 14.01s) -->
+      <div
+        id="badge-b05"
+        class="clip beat-badge-host"
+        data-start="10.01"
+        data-duration="4.00"
+        data-track-index="2"
+        data-layout-allow-overlap="true"
+      >
+        <div class="badge-pill">READ THE DIFF</div>
+      </div>
+
+      <!-- Beat 6 Badge (14.01s - 15.68s) -->
+      <div
+        id="badge-b06"
+        class="clip beat-badge-host"
+        data-start="14.01"
+        data-duration="1.67"
+        data-track-index="2"
+        data-layout-allow-overlap="true"
+      >
+        <div class="badge-pill badge-crimson">WRONG LESSON</div>
+      </div>
+
+      <!-- Beat 9 Badge (19.00s - 21.71s) -->
+      <div
+        id="badge-b09"
+        class="clip beat-badge-host"
+        data-start="19.00"
+        data-duration="2.71"
+        data-track-index="2"
+        data-layout-allow-overlap="true"
+      >
+        <div class="badge-pill badge-crimson">500 ERROR · PROD DOWN</div>
+      </div>
+
+      <!-- End Card Keyword CTA (25.37s - 29.37s) -->
+      <div
+        id="cta-endcard"
+        class="clip"
+        data-start="25.37"
+        data-duration="4.00"
+        data-track-index="2"
+        data-layout-allow-overlap="true"
+      >
+        <div class="cta-card">
+          <div class="cta-keyword">COMMENT <span class="kw-pill">DIFF</span> · SAVE PROD</div>
+          <div class="cta-tease">Before Claude rewrites 400 lines</div>
+        </div>
+      </div>
+
+      <!-- Mobile-Safe Burned-In Subtitles -->
+      <div
+        id="sub-layer"
+        class="clip"
+        data-start="0"
+        data-duration="29.37"
+        data-track-index="3"
+        data-layout-allow-overlap="true"
+      >
+        <div id="sub-box" style="opacity: 0;">
+          <span id="sub-speaker"></span>
+          <span id="sub-text"></span>
+        </div>
+      </div>
+
+      <!-- Background Music (Interstellar Cinematic Tension Organ Bed) -->
+      <audio
+        id="aud-bgm"
+        src="assets/music/bgm_interstellar_tension.mp3"
+        class="clip"
+        data-start="0"
+        data-duration="29.37"
+        data-volume="0.14"
+        data-fade-in="0.3"
+        data-fade-out="0.8"
+        data-timeline-role="music"
+        data-track-index="4"
+      ></audio>
+
+      <!-- Voice Tracks (12 lines — exact timings from timeline_data.js) -->
+      <audio id="aud-L01" src="assets/voice/L01.wav" class="clip" data-start="0.12" data-duration="2.848" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L02" src="assets/voice/L02.wav" class="clip" data-start="3.23" data-duration="3.242" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L03" src="assets/voice/L03.wav" class="clip" data-start="6.73" data-duration="1.857" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L04" src="assets/voice/L04.wav" class="clip" data-start="8.85" data-duration="1.027" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L05" src="assets/voice/L05.wav" class="clip" data-start="10.14" data-duration="3.824" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L06" src="assets/voice/L06.wav" class="clip" data-start="14.22" data-duration="1.334" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L07" src="assets/voice/L07.wav" class="clip" data-start="15.81" data-duration="1.100" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L08" src="assets/voice/L08.wav" class="clip" data-start="17.17" data-duration="1.699" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L09" src="assets/voice/L09.wav" class="clip" data-start="19.13" data-duration="2.448" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L10" src="assets/voice/L10.wav" class="clip" data-start="21.84" data-duration="1.640" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L11" src="assets/voice/L11.wav" class="clip" data-start="23.74" data-duration="1.498" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L12" src="assets/voice/L12.wav" class="clip" data-start="25.50" data-duration="3.105" data-volume="0.98" data-track-index="5"></audio>
+
+      <!-- Crisp Beat SFX Cues (Non-overlapping per track, non-clipping) -->
+      <audio id="sfx-thud1" src="assets/sfx/impact-bass-1.mp3" class="clip" data-start="0.04" data-duration="0.90" data-volume="0.30" data-track-index="6"></audio>
+      <audio id="sfx-keyblip" src="assets/sfx/key-press.mp3" class="clip" data-start="3.05" data-duration="0.38" data-volume="0.28" data-track-index="7"></audio>
+      <audio id="sfx-chime1" src="assets/sfx/chime.mp3" class="clip" data-start="6.65" data-duration="0.75" data-volume="0.22" data-track-index="6"></audio>
+      <audio id="sfx-whoosh" src="assets/sfx/whoosh-short.mp3" class="clip" data-start="8.78" data-duration="0.50" data-volume="0.26" data-track-index="7"></audio>
+      <audio id="sfx-bookdrop" src="assets/sfx/impact-bass-2.mp3" class="clip" data-start="10.52" data-duration="0.80" data-volume="0.40" data-track-index="6"></audio>
+      <audio id="sfx-panic" src="assets/sfx/impact-bass-1.mp3" class="clip" data-start="14.04" data-duration="0.85" data-volume="0.42" data-track-index="7"></audio>
+      <audio id="sfx-pop" src="assets/sfx/pop.mp3" class="clip" data-start="15.72" data-duration="0.45" data-volume="0.26" data-track-index="6"></audio>
+      <audio id="sfx-click" src="assets/sfx/click.mp3" class="clip" data-start="19.05" data-duration="0.35" data-volume="0.35" data-track-index="7"></audio>
+      <audio id="sfx-error" src="assets/sfx/error.mp3" class="clip" data-start="19.24" data-duration="0.95" data-volume="0.45" data-track-index="6"></audio>
+      <audio id="sfx-chime2" src="assets/sfx/chime.mp3" class="clip" data-start="21.75" data-duration="0.75" data-volume="0.24" data-track-index="7"></audio>
+      <audio id="sfx-tears" src="assets/sfx/sparkle.mp3" class="clip" data-start="23.66" data-duration="0.80" data-volume="0.22" data-track-index="6"></audio>
+      <audio id="sfx-cta" src="assets/sfx/notification.mp3" class="clip" data-start="25.42" data-duration="0.85" data-volume="0.30" data-track-index="7"></audio>
+    </div>
+
+    <style>
+      .beat-badge-host {
+        position: absolute;
+        top: 240px;
+        left: 60px;
+        width: 770px;
+        max-width: 770px;
+        height: auto;
+        text-align: center;
+        z-index: 22;
+        pointer-events: none;
+      }
+      .beat-badge-host .badge-pill {
+        opacity: 0;
+      }
+    </style>
+
+    <script type="module">
+      import { initStudioStage } from './assets/scene3d.js';
+      import { DIALOGUE_LINES, TOTAL_DURATION, getShotAt } from './assets/timeline_data.js';
+
+      const canvas = document.getElementById('stage3d');
+      const stage = initStudioStage(canvas, { width: 1080, height: 1920 });
+
+      const hookBanner = document.getElementById('hook-banner');
+      const hookCard = hookBanner.querySelector('.hook-card');
+      const ctaEndcard = document.getElementById('cta-endcard');
+      const ctaCard = ctaEndcard.querySelector('.cta-card');
+
+      const badgeB02 = document.querySelector('#badge-b02 .badge-pill');
+      const badgeB05 = document.querySelector('#badge-b05 .badge-pill');
+      const badgeB06 = document.querySelector('#badge-b06 .badge-pill');
+      const badgeB09 = document.querySelector('#badge-b09 .badge-pill');
+
+      const subLayer = document.getElementById('sub-layer');
+      const subBox = document.getElementById('sub-box');
+      const subSpeaker = document.getElementById('sub-speaker');
+      const subText = document.getElementById('sub-text');
+
+      function animateBadge(el, t, start, end) {
+        if (t >= start && t < end) {
+          const enter = Math.min(1, (t - start) / 0.16);
+          const exit = t > end - 0.14 ? Math.max(0, (end - t) / 0.14) : 1;
+          const ease = 1 - Math.pow(1 - enter, 3);
+          el.style.opacity = String(Math.min(ease, exit));
+          el.style.transform = `translateY(${(1 - ease) * 8}px) scale(${0.95 + 0.05 * ease})`;
+        } else {
+          el.style.opacity = '0';
+        }
+      }
+
+      function updateAtTime(t) {
+        const currentTime = Math.max(0, Math.min(TOTAL_DURATION, t));
+        stage.renderAtTime(currentTime);
+
+        // Frame-1 Hook Banner (0.00s - 3.00s): opaque at t=0.00s, crisp fade out 2.80..3.00
+        if (currentTime < 3.00) {
+          const fadeOut = currentTime > 2.80 ? Math.max(0, 1 - (currentTime - 2.80) / 0.20) : 1;
+          hookBanner.style.opacity = String(fadeOut);
+          hookCard.style.transform = `scale(${currentTime < 0.18 ? 0.98 + (currentTime / 0.18) * 0.02 : 1})`;
+        } else {
+          hookBanner.style.opacity = '0';
+        }
+
+        // Beat Badges
+        animateBadge(badgeB02, currentTime, 3.00, 6.60);
+        animateBadge(badgeB05, currentTime, 10.01, 14.01);
+        animateBadge(badgeB06, currentTime, 14.01, 15.68);
+        animateBadge(badgeB09, currentTime, 19.00, 21.71);
+
+        // Endcard CTA (25.37s - 29.37s)
+        if (currentTime >= 25.37) {
+          const prog = Math.min(1, (currentTime - 25.37) / 0.25);
+          const easeOut = 1 - Math.pow(1 - prog, 3);
+          ctaEndcard.style.opacity = String(easeOut);
+          ctaCard.style.transform = `translateY(${(1 - easeOut) * 12}px) scale(${0.95 + 0.05 * easeOut})`;
+        } else {
+          ctaEndcard.style.opacity = '0';
+        }
+
+        // Burned-In Subtitles (Beat 4 moves subtitle above beanie so Emerald Manual is 100% unobstructed)
+        const shot = getShotAt(currentTime);
+        if (shot.id === 4) {
+          subLayer.classList.add('sub-top-clear');
+        } else {
+          subLayer.classList.remove('sub-top-clear');
+        }
+
+        let activeLine = null;
+        for (let i = 0; i < DIALOGUE_LINES.length; i++) {
+          const l = DIALOGUE_LINES[i];
+          if (currentTime >= l.start && currentTime <= l.end + 0.12) {
+            activeLine = l;
+            break;
+          }
+        }
+
+        if (activeLine) {
+          subBox.style.opacity = '1';
+          subSpeaker.textContent = activeLine.speaker === 'tariq' ? 'TARIQ' : 'CLAUDE';
+          subSpeaker.className = activeLine.speaker === 'tariq' ? 'speaker-tariq' : 'speaker-claude';
+          subText.textContent = activeLine.text;
+        } else {
+          subBox.style.opacity = '0';
+        }
+      }
+
+      window.__timelines = window.__timelines || {};
+      const clock = { t: 0 };
+      const mainTl = gsap.timeline({ paused: true });
+      mainTl.to(
+        clock,
+        {
+          t: TOTAL_DURATION,
+          duration: TOTAL_DURATION,
+          ease: 'none',
+          onUpdate: () => updateAtTime(clock.t),
+        },
+        0
+      );
+      window.__timelines['main'] = mainTl;
+
+      window.__renderAtTime = updateAtTime;
+      window.seek = (t) => updateAtTime(t);
+      window.addEventListener('hf-seek', (e) => {
+        if (e && e.detail && typeof e.detail.time === 'number') {
+          updateAtTime(e.detail.time);
+        }
+      });
+
+      updateAtTime(0);
+    </script>
+  </body>
+</html>

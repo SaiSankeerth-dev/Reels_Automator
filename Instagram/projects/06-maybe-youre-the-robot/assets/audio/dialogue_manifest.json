@@ -1,0 +1,173 @@
+[
+  {
+    "id": "L01",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "text": "Traffic lights... easy. Does the tip count? It counts.",
+    "duration": 3.116,
+    "file": "assets/voice/L01.wav"
+  },
+  {
+    "id": "L02",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.15,
+    "text": "It's PART of the traffic light!",
+    "duration": 1.294,
+    "file": "assets/voice/L02.wav"
+  },
+  {
+    "id": "L03",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "text": "Let's see... crosswalks.",
+    "duration": 1.463,
+    "file": "assets/voice/L03.wav"
+  },
+  {
+    "id": "L04",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "That tiny corner too? What evil genius makes these?",
+    "duration": 3.48,
+    "file": "assets/voice/L04.wav"
+  },
+  {
+    "id": "L05",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "text": "Is that an L... or a one... or a capital I?",
+    "duration": 2.741,
+    "file": "assets/voice/L05.wav"
+  },
+  {
+    "id": "L06",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "One.",
+    "duration": 0.465,
+    "file": "assets/voice/L06.wav"
+  },
+  {
+    "id": "L07",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "Okay.",
+    "duration": 0.603,
+    "file": "assets/voice/L07.wav"
+  },
+  {
+    "id": "L08",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.08,
+    "text": "Verify... okay, one more.",
+    "duration": 1.764,
+    "file": "assets/voice/L08.wav"
+  },
+  {
+    "id": "L09",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.08,
+    "text": "That's one wheel, the rest is behind the bus.",
+    "duration": 2.701,
+    "file": "assets/voice/L09.wav"
+  },
+  {
+    "id": "L10",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.18,
+    "text": "It's OBVIOUSLY a bicycle!",
+    "duration": 1.437,
+    "file": "assets/voice/L10.wav"
+  },
+  {
+    "id": "L11",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "Mannequin? No. Poster? No. A person behind the glass? Yes. Arm? Yes.",
+    "duration": 4.109,
+    "file": "assets/voice/L11.wav"
+  },
+  {
+    "id": "L12",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "text": "Last one. This time it'll work, I'm sure.",
+    "duration": 2.231,
+    "file": "assets/voice/L12.wav"
+  },
+  {
+    "id": "L13",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.15,
+    "text": "I've been human my whole life! I know what a human looks like!",
+    "duration": 3.293,
+    "file": "assets/voice/L13.wav"
+  },
+  {
+    "id": "L14",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.08,
+    "text": "Want me to try?",
+    "duration": 1.01,
+    "file": "assets/voice/L14.wav"
+  },
+  {
+    "id": "L15",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "text": "Go ahead.",
+    "duration": 0.713,
+    "file": "assets/voice/L15.wav"
+  },
+  {
+    "id": "L16",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.1,
+    "text": "Done. You're verified.",
+    "duration": 1.365,
+    "file": "assets/voice/L16.wav"
+  },
+  {
+    "id": "L17",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "It took you two seconds! They were easy?",
+    "duration": 1.994,
+    "file": "assets/voice/L17.wav"
+  },
+  {
+    "id": "L18",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.05,
+    "text": "Maybe... you're the robot.",
+    "duration": 1.512,
+    "file": "assets/voice/L18.wav"
+  },
+  {
+    "id": "L19",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 0.95,
+    "text": "...Am I?",
+    "duration": 0.683,
+    "file": "assets/voice/L19.wav"
+  }
+]

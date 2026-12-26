@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>The MCP Write-Access Trap</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="lib/gsap.min.js"></script>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="20.64"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+    >
+      <div id="bg-danger" class="bg-layer bg-danger"></div>
+      <div id="bg-safe" class="bg-layer bg-safe"></div>
+      <div class="bg-grid"></div>
+
+      <!-- Amber-to-Emerald Progress Rail -->
+      <div class="rail-wrap">
+        <div id="rail-fill" class="rail-fill"></div>
+      </div>
+
+      <!-- Top Header Bar -->
+      <div class="header-bar">
+        <div id="card-badge" class="card-badge">47 EMAILS GONE</div>
+        <div class="handle-pill">@agent.talk</div>
+      </div>
+
+      <!-- Upper-Middle Visual Hero Stage (Zero Occlusion with Bottom Captions) -->
+      <div id="hero-stage" class="hero-stage">
+        <img id="img-coffee" class="hero-img" src="assets/images/hero_coffee_emails.jpg" style="opacity: 1;" alt="Coffee and Deleted Emails" />
+        <img id="img-intern" class="hero-img" src="assets/images/hero_intern_key.jpg" alt="Intern with Stripe Keycard" />
+        <img id="img-padlock" class="hero-img" src="assets/images/hero_padlock.jpg" alt="Padlock on Delete Send Charge" />
+
+        <!-- Inbox 47 -> 0 Counter Badge (Beats 1-2) -->
+        <div id="inbox-counter" class="inbox-counter">
+          <div style="font-size:24px; font-weight:800; color:#E2E8F0;">GMAIL INBOX</div>
+          <div id="inbox-num" class="inbox-num">47</div>
+        </div>
+
+        <!-- Beat 3: Full MCP Write Terminal Wipe -->
+        <div id="ui-terminal" class="ui-panel" style="background:rgba(8,12,24,0.95);">
+          <div style="display:flex; align-items:center; justify-content:space-between; background:rgba(239,68,68,0.16); border:2px solid #EF4444; border-radius:20px; padding:22px 32px;">
+            <span style="font-size:32px; font-weight:900; color:#FCA5A5;">MCP WRITE ACCESS</span>
+            <span style="padding:10px 26px; border-radius:999px; background:#EF4444; color:#FFFFFF; font-size:26px; font-weight:900;">WRITE: ON</span>
+          </div>
+          <div class="term-box">
+            <div class="term-line" style="color:#F87171;">$ mcp-agent run --gmail --force</div>
+            <div id="term-l2" class="term-line">&gt; Connected to Gmail (Full Scopes)</div>
+            <div id="term-l3" class="term-line" style="color:#FDE68A;">&gt; Deleting 47 threads permanently...</div>
+            <div id="term-l4" class="term-line" style="color:#EF4444; font-weight:900;">✓ 47 client emails wiped in 4.0s</div>
+          </div>
+        </div>
+
+        <!-- Beat 6: Flip Read-Only First Toggle -->
+        <div id="ui-toggle" class="ui-panel" style="background:rgba(7,23,19,0.95); text-align:center;">
+          <div style="font-size:34px; font-weight:900; letter-spacing:0.1em; color:#6EE7B7;">STEP 1 · START SAFE</div>
+          <div class="toggle-track" id="toggle-track">
+            <div class="toggle-knob" id="toggle-knob"></div>
+          </div>
+          <div style="font-size:56px; font-weight:900; color:#FFFFFF;">READ-ONLY: <span style="color:#34D399;">ON</span></div>
+        </div>
+
+        <!-- Beat 7: 3 Green Check Badges (Read / Sort / Draft) -->
+        <div id="ui-badges" class="ui-panel" style="background:rgba(7,23,19,0.95);">
+          <div style="font-size:30px; font-weight:900; color:#6EE7B7; letter-spacing:0.08em;">SAFE GMAIL PERMISSIONS</div>
+          <div id="chk-1" class="check-card"><div class="check-icon">✓</div><div>Read incoming inbox threads</div></div>
+          <div id="chk-2" class="check-card"><div class="check-icon">✓</div><div>Sort priority &amp; label senders</div></div>
+          <div id="chk-3" class="check-card"><div class="check-icon">✓</div><div>Draft replies (never auto-send)</div></div>
+        </div>
+
+        <!-- Beat 9: Comment SAFE 1-Page MCP Sheet Endcard -->
+        <div id="ui-sheet" class="ui-panel" style="background:rgba(7,23,19,0.96);">
+          <div class="sheet-card">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:24px;">
+              <div style="font-size:38px; font-weight:900; color:#FFFFFF;">1-Page MCP Guardrail Sheet</div>
+              <div style="padding:10px 22px; border-radius:999px; background:#10B981; color:#022C22; font-size:24px; font-weight:900;">FREE DM</div>
+            </div>
+            <div style="font-size:28px; color:#A7F3D0; line-height:1.55; margin-bottom:28px;">
+              1. Read-only scopes for Gmail &amp; Stripe<br/>
+              2. Manual approval gate on Delete / Send / Pay<br/>
+              3. Zero-panic local MCP checklist
+            </div>
+            <div style="background:#F59E0B; color:#111827; font-size:34px; font-weight:900; text-align:center; padding:22px; border-radius:18px;">
+              💬 Comment "SAFE" below
+            </div>
+          </div>
+        </div>
+
+        <!-- Beat 4 Panic Flash Overlay -->
+        <div id="flash-overlay" class="flash-overlay"></div>
+
+        <!-- Scroll-Stopping Viral Cover Thumbnail Overlay (0.00s - 0.45s) -->
+        <div id="thumb-overlay" class="thumb-overlay" style="opacity: 1;">
+          <div class="thumb-kicker">⚠ AI AGENT GONE WRONG</div>
+          <div class="thumb-headline">MY AGENT DELETED <span>47 EMAILS</span> IN 4 SEC!</div>
+        </div>
+      </div>
+
+      <!-- Bottom-Left Balanced Caption Card -->
+      <div class="caption-wrap">
+        <div id="caption-box" class="caption-box">
+          My agent deleted <span class="hl-danger">47 emails</span> over&nbsp;coffee.
+        </div>
+      </div>
+
+      <!-- Bottom-Right Sai Sankeerth Character -->
+      <div class="character-stage">
+        <img id="pose_01_point_up" class="avatar-pose" src="assets/character/pose_01_point_up.png" alt="Sai Point Up" />
+        <img id="pose_02_shrug_both" class="avatar-pose" src="assets/character/pose_02_shrug_both.png" style="opacity: 1;" alt="Sai Shrug" />
+        <img id="pose_03_thumbs_up" class="avatar-pose" src="assets/character/pose_03_thumbs_up.png" alt="Sai Thumbs Up" />
+        <img id="pose_04_present_side" class="avatar-pose" src="assets/character/pose_04_present_side.png" alt="Sai Present" />
+        <img id="pose_05_thinking" class="avatar-pose" src="assets/character/pose_05_thinking.png" alt="Sai Thinking" />
+        <img id="pose_06_point_forward" class="avatar-pose" src="assets/character/pose_06_point_forward.png" alt="Sai Point Forward" />
+      </div>
+
+      <!-- Audio Stems (Exact 20.64s Sync) -->
+      <audio id="audio-vocals" src="assets/voice/vocals.wav" data-start="0" data-duration="20.64" volume="1.0"></audio>
+      <audio id="audio-bgm" src="assets/music/bgm.wav" data-start="0" data-duration="20.64" volume="0.95"></audio>
+      <audio id="audio-sfx" src="assets/sfx/effects.wav" data-start="0" data-duration="20.64" volume="0.90"></audio>
+    </div>
+
+    <script type="module">
+      import { TOTAL_DURATION, getBeatAt } from './assets/timeline_data.js';
+
+      const bgSafe = document.getElementById('bg-safe');
+      const railFill = document.getElementById('rail-fill');
+      const cardBadge = document.getElementById('card-badge');
+      const captionBox = document.getElementById('caption-box');
+      const heroStage = document.getElementById('hero-stage');
+
+      const imgCoffee = document.getElementById('img-coffee');
+      const imgIntern = document.getElementById('img-intern');
+      const imgPadlock = document.getElementById('img-padlock');
+      const inboxCounter = document.getElementById('inbox-counter');
+      const inboxNum = document.getElementById('inbox-num');
+
+      const uiTerminal = document.getElementById('ui-terminal');
+      const uiToggle = document.getElementById('ui-toggle');
+      const toggleKnob = document.getElementById('toggle-knob');
+      const uiBadges = document.getElementById('ui-badges');
+      const chk1 = document.getElementById('chk-1');
+      const chk2 = document.getElementById('chk-2');
+      const chk3 = document.getElementById('chk-3');
+      const uiSheet = document.getElementById('ui-sheet');
+      const flashOverlay = document.getElementById('flash-overlay');
+      const thumbOverlay = document.getElementById('thumb-overlay');
+
+      const poses = {
+        pose_01_point_up: document.getElementById('pose_01_point_up'),
+        pose_02_shrug_both: document.getElementById('pose_02_shrug_both'),
+        pose_03_thumbs_up: document.getElementById('pose_03_thumbs_up'),
+        pose_04_present_side: document.getElementById('pose_04_present_side'),
+        pose_05_thinking: document.getElementById('pose_05_thinking'),
+        pose_06_point_forward: document.getElementById('pose_06_point_forward')
+      };
+
+      window.__hf_seek = function (t) {
+        const beat = getBeatAt(t);
+        if (!beat) return;
+
+        const dur = Math.max(0.01, beat.end - beat.start);
+        const progress = Math.min(1, Math.max(0, (t - beat.start) / dur));
+
+        // Progress Rail & Danger->Safe Theme
+        railFill.style.width = `${((t / TOTAL_DURATION) * 100).toFixed(2)}%`;
+        if (beat.mode === 'safe') {
+          bgSafe.style.opacity = '1';
+          railFill.style.background = 'linear-gradient(90deg, #10B981, #34D399)';
+          cardBadge.style.borderColor = '#34D399';
+          cardBadge.style.color = '#6EE7B7';
+        } else {
+          bgSafe.style.opacity = '0';
+          railFill.style.background = 'linear-gradient(90deg, #F59E0B, #EF4444)';
+          cardBadge.style.borderColor = '#F59E0B';
+          cardBadge.style.color = '#FDE68A';
+        }
+
+        cardBadge.textContent = beat.card;
+        captionBox.innerHTML = beat.sub;
+
+        // Reset hero layers
+        [imgCoffee, imgIntern, imgPadlock, inboxCounter, uiTerminal, uiToggle, uiBadges, uiSheet].forEach(el => {
+          el.style.opacity = '0';
+        });
+        flashOverlay.style.opacity = '0';
+        heroStage.style.transform = 'translateX(0px)';
+
+        // Frame-0 Scroll-Stopping Thumbnail Banner (0.00s -> 0.45s, hides cleanly as Beat 1 counter runs)
+        thumbOverlay.style.opacity = t < 0.45 ? '1' : '0';
+
+        // Visual Beat Routing
+        if (beat.visual === 'hero_coffee' || beat.visual === 'hero_coffee_zoom' || beat.visual === 'coffee_loop') {
+          imgCoffee.style.opacity = '1';
+          const sc = beat.visual === 'hero_coffee_zoom' ? 1.18 : (1 + progress * 0.06);
+          imgCoffee.style.transform = `scale(${sc.toFixed(4)})`;
+          if (beat.visual !== 'coffee_loop' && t >= 0.45) {
+            inboxCounter.style.opacity = '1';
+            const count = beat.visual === 'hero_coffee_zoom' ? 0 : Math.max(0, Math.round(47 * (1 - Math.min(1, progress * 1.15))));
+            inboxNum.textContent = String(count);
+          }
+        } else if (beat.visual === 'terminal_wipe') {
+          uiTerminal.style.opacity = '1';
+        } else if (beat.visual === 'panic_flash') {
+          imgCoffee.style.opacity = '1';
+          imgCoffee.style.transform = `scale(${(1.16 - progress * 0.06).toFixed(4)})`;
+          flashOverlay.style.opacity = String((0.22 * (1 - progress)).toFixed(2));
+        } else if (beat.visual === 'hero_intern') {
+          imgIntern.style.opacity = '1';
+          // Framed with clean top & bottom clearance so hair and gold Stripe card are 100% unclipped
+          imgIntern.style.transform = `translateY(42px) scale(${(1.00 + progress * 0.04).toFixed(4)})`;
+        } else if (beat.visual === 'toggle_readonly') {
+          uiToggle.style.opacity = '1';
+          const slide = Math.min(1, progress * 1.6);
+          toggleKnob.style.transform = `translateX(${(slide * 286).toFixed(1)}px)`;
+        } else if (beat.visual === 'badges_stack') {
+          uiBadges.style.opacity = '1';
+          chk1.style.opacity = '1';
+          chk2.style.opacity = progress > 0.28 ? '1' : '0.2';
+          chk3.style.opacity = progress > 0.56 ? '1' : '0.2';
+        } else if (beat.visual === 'hero_padlock') {
+          imgPadlock.style.opacity = '1';
+          // Shifted upward so all 3 action pills sit 100% clear inside upper-middle frame
+          imgPadlock.style.transform = `translateY(-25px) scale(${(1.02 + progress * 0.06).toFixed(4)})`;
+        } else if (beat.visual === 'sheet_endcard') {
+          uiSheet.style.opacity = '1';
+        }
+
+        // Sai Sankeerth Pose & gentle hover
+        Object.values(poses).forEach(p => { if (p) p.style.opacity = '0'; });
+        const activePose = poses[beat.pose];
+        if (activePose) {
+          activePose.style.opacity = '1';
+          const bounce = Math.sin(t * 7.5) * 4.5;
+          activePose.style.transform = `translateY(${bounce.toFixed(1)}px)`;
+        }
+      };
+
+      // HyperFrames Timeline Registry
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines['main'] = tl;
+      tl.to({}, {
+        duration: TOTAL_DURATION,
+        ease: 'none',
+        onUpdate: () => {
+          window.__hf_seek(tl.time());
+        }
+      });
+
+      window.__hf_seek(0);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "L01",
+    "speaker": "tariq",
+    "role": "future_tariq",
+    "voice": "am_michael",
+    "speed": 1.22,
+    "text": "Never let Claude rewrite 400 lines without you.",
+    "duration": 2.848,
+    "file": "assets/voice/L01.wav"
+  },
+  {
+    "id": "L02",
+    "speaker": "tariq",
+    "role": "future_tariq",
+    "voice": "am_michael",
+    "speed": 1.14,
+    "text": "One Accept All click at 2 AM ruins your whole Monday.",
+    "duration": 3.242,
+    "file": "assets/voice/L02.wav"
+  },
+  {
+    "id": "L03",
+    "speaker": "claude",
+    "role": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "He can't hear you. I checked twice.",
+    "duration": 1.857,
+    "file": "assets/voice/L03.wav"
+  },
+  {
+    "id": "L04",
+    "speaker": "tariq",
+    "role": "future_tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "Watch this sign.",
+    "duration": 1.027,
+    "file": "assets/voice/L04.wav"
+  },
+  {
+    "id": "L05",
+    "speaker": "tariq",
+    "role": "past_tariq",
+    "voice": "am_michael",
+    "speed": 1.22,
+    "text": "Wait, Claude can summarize all 400 of these lines way faster.",
+    "duration": 3.824,
+    "file": "assets/voice/L05.wav"
+  },
+  {
+    "id": "L06",
+    "speaker": "tariq",
+    "role": "future_tariq",
+    "voice": "am_michael",
+    "speed": 1.14,
+    "text": "Don't! That's the wrong lesson!",
+    "duration": 1.334,
+    "file": "assets/voice/L06.wav"
+  },
+  {
+    "id": "L07",
+    "speaker": "claude",
+    "role": "claude",
+    "voice": "af_nova",
+    "speed": 1.1,
+    "text": "I ship fast.",
+    "duration": 1.1,
+    "file": "assets/voice/L07.wav"
+  },
+  {
+    "id": "L08",
+    "speaker": "tariq",
+    "role": "future_tariq",
+    "voice": "am_michael",
+    "speed": 1.14,
+    "text": "You aren't helping! Please don't click!",
+    "duration": 1.699,
+    "file": "assets/voice/L08.wav"
+  },
+  {
+    "id": "L09",
+    "speaker": "claude",
+    "role": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "He clicked it. Prod threw 500 errors.",
+    "duration": 2.448,
+    "file": "assets/voice/L09.wav"
+  },
+  {
+    "id": "L10",
+    "speaker": "claude",
+    "role": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "Bright side, that's how you met me.",
+    "duration": 1.64,
+    "file": "assets/voice/L10.wav"
+  },
+  {
+    "id": "L11",
+    "speaker": "tariq",
+    "role": "future_tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "You're the guy I warned me about.",
+    "duration": 1.498,
+    "file": "assets/voice/L11.wav"
+  },
+  {
+    "id": "L12",
+    "speaker": "claude",
+    "role": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "Comment DIFF before Claude rewrites your 400 lines.",
+    "duration": 3.105,
+    "file": "assets/voice/L12.wav"
+  }
+]

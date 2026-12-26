@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="620" viewBox="0 0 440 620">
+  <defs>
+    <filter id="card-blur">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="440" height="620" rx="20" fill="#090e17" fill-opacity="0.94" stroke="#1e293b" stroke-width="1.5" filter="url(#card-blur)"/>
+
+  <!-- Header -->
+  <g transform="translate(24, 28)">
+    <circle cx="10" cy="12" r="6" fill="#22c55e"/>
+    <circle cx="10" cy="12" r="10" fill="#22c55e" opacity="0.3"/>
+    <text x="28" y="18" font-family="-apple-system, sans-serif" font-size="20" font-weight="800" fill="#ffffff">Live activity</text>
+  </g>
+
+  <!-- Items -->
+  <g transform="translate(24, 76)">
+    <!-- Item 1: DEV -->
+    <rect width="392" height="62" rx="12" fill="#111827"/>
+    <rect x="12" y="12" width="70" height="22" rx="6" fill="#0369a1"/>
+    <text x="47" y="27" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">DEVELOPER</text>
+    <text x="94" y="28" font-family="sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Shipped v1.2 live</text>
+    <text x="14" y="50" font-family="monospace" font-size="12" fill="#94a3b8">32 files · Tests passed 100%</text>
+
+    <!-- Item 2: MKT -->
+    <g transform="translate(0, 72)">
+      <rect width="392" height="62" rx="12" fill="#111827"/>
+      <rect x="12" y="12" width="70" height="22" rx="6" fill="#15803d"/>
+      <text x="47" y="27" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">MARKETING</text>
+      <text x="94" y="28" font-family="sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Ad campaign live</text>
+      <text x="14" y="50" font-family="monospace" font-size="12" fill="#94a3b8">Reached 48,220 people</text>
+    </g>
+
+    <!-- Item 3: SLS -->
+    <g transform="translate(0, 144)">
+      <rect width="392" height="62" rx="12" fill="#111827"/>
+      <rect x="12" y="12" width="56" height="22" rx="6" fill="#c2410c"/>
+      <text x="40" y="27" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">SALES</text>
+      <text x="80" y="28" font-family="sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Booked 14 demos</text>
+      <text x="14" y="50" font-family="monospace" font-size="12" fill="#94a3b8">$21.4k pipeline added</text>
+    </g>
+
+    <!-- Item 4: SUP -->
+    <g transform="translate(0, 216)">
+      <rect width="392" height="62" rx="12" fill="#111827"/>
+      <rect x="12" y="12" width="62" height="22" rx="6" fill="#b45309"/>
+      <text x="43" y="27" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">SUPPORT</text>
+      <text x="86" y="28" font-family="sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Closed 32 tickets</text>
+      <text x="14" y="50" font-family="monospace" font-size="12" fill="#94a3b8">Avg reply time: 2 min</text>
+    </g>
+
+    <!-- Item 5: CEO -->
+    <g transform="translate(0, 288)">
+      <rect width="392" height="62" rx="12" fill="#111827"/>
+      <rect x="12" y="12" width="46" height="22" rx="6" fill="#6d28d9"/>
+      <text x="35" y="27" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">CEO</text>
+      <text x="70" y="28" font-family="sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Approved Q1 roadmap</text>
+      <text x="14" y="50" font-family="monospace" font-size="12" fill="#94a3b8">Sprint delegated to 5 teams</text>
+    </g>
+
+    <!-- Item 6: DEV -->
+    <g transform="translate(0, 360)">
+      <rect width="392" height="62" rx="12" fill="#111827"/>
+      <rect x="12" y="12" width="70" height="22" rx="6" fill="#0369a1"/>
+      <text x="47" y="27" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">DEVELOPER</text>
+      <text x="94" y="28" font-family="sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Fixed 6 bugs</text>
+      <text x="14" y="50" font-family="monospace" font-size="12" fill="#94a3b8">Deployed patch to prod</text>
+    </g>
+
+    <!-- Item 7: MKT -->
+    <g transform="translate(0, 432)">
+      <rect width="392" height="62" rx="12" fill="#111827"/>
+      <rect x="12" y="12" width="70" height="22" rx="6" fill="#15803d"/>
+      <text x="47" y="27" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">MARKETING</text>
+      <text x="94" y="28" font-family="sans-serif" font-size="13" font-weight="700" fill="#f8fafc">Posted 3 reels</text>
+      <text x="14" y="50" font-family="monospace" font-size="12" fill="#94a3b8">112k organic views</text>
+    </g>
+  </g>
+</svg>

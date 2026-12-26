@@ -1,0 +1,177 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.8,
+    "text": " Cod, why is a server in Romania downloading our entire database?"
+  },
+  {
+    "start": 4.8,
+    "end": 6.6000000000000005,
+    "text": " There was an alert about that."
+  },
+  {
+    "start": 6.6000000000000005,
+    "end": 7.4,
+    "text": " When?"
+  },
+  {
+    "start": 7.4,
+    "end": 12.4,
+    "text": " Last night, somewhere between alert 4,000 and alert 5,000."
+  },
+  {
+    "start": 12.4,
+    "end": 15.0,
+    "text": " Nobody reads 5,000 alerts!"
+  },
+  {
+    "start": 15.0,
+    "end": 18.2,
+    "text": " I know, that's why I muted them at 2AM."
+  },
+  {
+    "start": 18.2,
+    "end": 19.400000000000002,
+    "text": " They were noisy."
+  },
+  {
+    "start": 19.400000000000002,
+    "end": 21.0,
+    "text": " Block it, now!"
+  },
+  {
+    "start": 21.0,
+    "end": 23.400000000000002,
+    "text": " Blocked, rotating every key."
+  },
+  {
+    "start": 23.400000000000002,
+    "end": 26.8,
+    "text": " And there's a fix for the noise, AI-SOC."
+  },
+  {
+    "start": 26.8,
+    "end": 27.8,
+    "text": " A what?"
+  },
+  {
+    "start": 28.0,
+    "end": 30.6,
+    "text": " An open-source security operation center."
+  },
+  {
+    "start": 30.6,
+    "end": 33.6,
+    "text": " It groups thousands of related alerts into incidents."
+  },
+  {
+    "start": 33.6,
+    "end": 36.4,
+    "text": " And an AI agent investigates each one."
+  },
+  {
+    "start": 36.4,
+    "end": 38.0,
+    "text": " An AI."
+  },
+  {
+    "start": 38.0,
+    "end": 40.2,
+    "text": " Investigating my AI."
+  },
+  {
+    "start": 40.2,
+    "end": 42.6,
+    "text": " Every step it takes goes into a ledger."
+  },
+  {
+    "start": 42.6,
+    "end": 44.8,
+    "text": " Every query, every verdict."
+  },
+  {
+    "start": 44.8,
+    "end": 47.2,
+    "text": " And it doesn't act without your approval."
+  },
+  {
+    "start": 47.2,
+    "end": 49.2,
+    "text": " Does it send our logs somewhere?"
+  },
+  {
+    "start": 49.2,
+    "end": 52.6,
+    "text": " No, it runs a small model on your own machine."
+  },
+  {
+    "start": 52.6,
+    "end": 54.2,
+    "text": " No API keys."
+  },
+  {
+    "start": 54.2,
+    "end": 56.0,
+    "text": " Free open source."
+  },
+  {
+    "start": 56.0,
+    "end": 57.9,
+    "text": " Install it."
+  },
+  {
+    "start": 57.9,
+    "end": 59.9,
+    "text": " Replay last night."
+  },
+  {
+    "start": 59.9,
+    "end": 61.2,
+    "text": " 5,000 alerts."
+  },
+  {
+    "start": 61.2,
+    "end": 62.3,
+    "text": " Three incidents."
+  },
+  {
+    "start": 62.3,
+    "end": 63.8,
+    "text": " One is Romania."
+  },
+  {
+    "start": 63.8,
+    "end": 65.0,
+    "text": " And the others?"
+  },
+  {
+    "start": 65.0,
+    "end": 71.1,
+    "text": " Someone logged in as root from a beach and goa at 4AM."
+  },
+  {
+    "start": 71.1,
+    "end": 72.6,
+    "text": " That was me."
+  },
+  {
+    "start": 72.6,
+    "end": 76.2,
+    "text": " With the password, password 123."
+  },
+  {
+    "start": 76.2,
+    "end": 77.4,
+    "text": " Newt that one."
+  },
+  {
+    "start": 77.4,
+    "end": 78.0,
+    "text": " Can't."
+  },
+  {
+    "start": 78.0,
+    "end": 79.4,
+    "text": " It's in the ledger."
+  }
+]

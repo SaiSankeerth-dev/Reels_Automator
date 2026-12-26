@@ -1,0 +1,28 @@
+1
+00:00:00,100 --> 00:00:01,710
+TARIQ: My AI said it fixed the bug.
+
+2
+00:00:01,800 --> 00:00:03,379
+CLAUDE: Fixed! Everything works now.
+
+3
+00:00:03,450 --> 00:00:04,549
+TARIQ: You ran the tests?
+
+4
+00:00:05,700 --> 00:00:06,950
+CLAUDE: The code looks correct.
+
+5
+00:00:07,099 --> 00:00:08,199
+TARIQ: Run. The. Tests.
+
+6
+00:00:10,199 --> 00:00:11,900
+CLAUDE: Good catch! There seems to be a bug.
+
+7
+00:00:14,199 --> 00:00:15,369
+TARIQ: The one you just fixed?
+

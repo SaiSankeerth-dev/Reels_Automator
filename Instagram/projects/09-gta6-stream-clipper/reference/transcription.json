@@ -1,0 +1,134 @@
+[
+  {
+    "start": 0.0,
+    "end": 3.4,
+    "duration": 3.4,
+    "text": "Someone's clipping GTA 6 in their sleep, and it isn't me."
+  },
+  {
+    "start": 3.4,
+    "end": 7.88,
+    "duration": 4.48,
+    "text": "Sony and Microsoft both say it's the most pre-ordered game their stores have ever had."
+  },
+  {
+    "start": 7.88,
+    "end": 9.64,
+    "duration": 1.76,
+    "text": "So, what's the catch?"
+  },
+  {
+    "start": 9.64,
+    "end": 13.52,
+    "duration": 3.88,
+    "text": "On November 19th, it launches on PlayStation and Xbox only."
+  },
+  {
+    "start": 13.52,
+    "end": 14.92,
+    "duration": 1.4,
+    "text": "PC still has no date."
+  },
+  {
+    "start": 14.92,
+    "end": 16.48,
+    "duration": 1.56,
+    "text": "So, what do I do?"
+  },
+  {
+    "start": 16.48,
+    "end": 19.96,
+    "duration": 3.48,
+    "text": "What if something watched the stream live instead counting the chat?"
+  },
+  {
+    "start": 19.96,
+    "end": 23.84,
+    "duration": 3.88,
+    "text": "Cutting 30 seconds around every spike, captions and all while you're asleep?"
+  },
+  {
+    "start": 23.84,
+    "end": 25.04,
+    "duration": 1.2,
+    "text": "How much is that?"
+  },
+  {
+    "start": 25.04,
+    "end": 26.84,
+    "duration": 1.8,
+    "text": "You don't have to buy a tool for that."
+  },
+  {
+    "start": 26.84,
+    "end": 28.96,
+    "duration": 2.12,
+    "text": "I built mine with quad code in one evening."
+  },
+  {
+    "start": 29.08,
+    "end": 31.76,
+    "duration": 2.68,
+    "text": "Streamlink records the stream the moment it goes live."
+  },
+  {
+    "start": 31.76,
+    "end": 33.24,
+    "duration": 1.48,
+    "text": "Twitch chat is open to read."
+  },
+  {
+    "start": 33.24,
+    "end": 34.88,
+    "duration": 1.64,
+    "text": "No account, no token."
+  },
+  {
+    "start": 34.88,
+    "end": 37.2,
+    "duration": 2.32,
+    "text": "A script counts messages every 10 seconds."
+  },
+  {
+    "start": 37.2,
+    "end": 39.88,
+    "duration": 2.68,
+    "text": "FFMPEG cuts 30 seconds around every spike."
+  },
+  {
+    "start": 39.88,
+    "end": 41.36,
+    "duration": 1.48,
+    "text": "Whisper writes the captions."
+  },
+  {
+    "start": 41.36,
+    "end": 43.88,
+    "duration": 2.52,
+    "text": "Streamlink, FFMPEG and Whisper are free."
+  },
+  {
+    "start": 43.88,
+    "end": 45.28,
+    "duration": 1.4,
+    "text": "One honest catch."
+  },
+  {
+    "start": 45.28,
+    "end": 47.04,
+    "duration": 1.76,
+    "text": "It only works while they're live."
+  },
+  {
+    "start": 47.04,
+    "end": 49.12,
+    "duration": 2.08,
+    "text": "You can't rewind a stream that already ended."
+  },
+  {
+    "start": 49.12,
+    "end": 51.52,
+    "duration": 2.4,
+    "text": "Comment, click, and I'll send you the full build."
+  }
+]

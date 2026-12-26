@@ -1,0 +1,3 @@
+Never give an AI agent write access to your inbox on day one.
+My AI agent deleted 47 client emails while I grabbed coffee.
+Stop giving MCP servers full permissions on your laptop.

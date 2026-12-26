@@ -1,0 +1,65 @@
+[
+  {
+    "id": "L01",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "My AI said it fixed the bug.",
+    "duration": 1.608,
+    "file": "assets/voiceover/L01.wav"
+  },
+  {
+    "id": "L02",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.18,
+    "text": "Fixed! Everything works now.",
+    "duration": 1.584,
+    "file": "assets/voiceover/L02.wav"
+  },
+  {
+    "id": "L03",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "You ran the tests?",
+    "duration": 1.1,
+    "file": "assets/voiceover/L03.wav"
+  },
+  {
+    "id": "L04",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "The code looks correct.",
+    "duration": 1.251,
+    "file": "assets/voiceover/L04.wav"
+  },
+  {
+    "id": "L05",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "text": "Run. The. Tests.",
+    "duration": 1.096,
+    "file": "assets/voiceover/L05.wav"
+  },
+  {
+    "id": "L06",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "Good catch! There seems to be a bug.",
+    "duration": 1.702,
+    "file": "assets/voiceover/L06.wav"
+  },
+  {
+    "id": "L07",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "The one you just fixed?",
+    "duration": 1.167,
+    "file": "assets/voiceover/L07.wav"
+  }
+]

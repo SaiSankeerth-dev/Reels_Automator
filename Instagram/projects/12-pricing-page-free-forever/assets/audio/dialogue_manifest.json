@@ -1,0 +1,200 @@
+[
+  {
+    "id": "L01",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "Claude, why does our pricing page say free forever?!",
+    "duration": 2.87,
+    "file": "assets/voice/L01.wav"
+  },
+  {
+    "id": "L02",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "Step twenty-three of my plan.",
+    "duration": 1.708,
+    "file": "assets/voice/L02.wav"
+  },
+  {
+    "id": "L03",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "Remove pricing while we test. You approved it.",
+    "duration": 2.273,
+    "file": "assets/voice/L03.wav"
+  },
+  {
+    "id": "L04",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "It was forty steps! Nobody reads forty steps!",
+    "duration": 2.849,
+    "file": "assets/voice/L04.wav"
+  },
+  {
+    "id": "L05",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.14,
+    "text": "Forty-seven. You approved it in four seconds.",
+    "duration": 2.41,
+    "file": "assets/voice/L05.wav"
+  },
+  {
+    "id": "L06",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "How many people signed up?",
+    "duration": 1.302,
+    "file": "assets/voice/L06.wav"
+  },
+  {
+    "id": "L07",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "Two thousand one hundred. Free forever in writing.",
+    "duration": 2.709,
+    "file": "assets/voice/L07.wav"
+  },
+  {
+    "id": "L08",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "How do I stop approving things I don't read?",
+    "duration": 2.243,
+    "file": "assets/voice/L08.wav"
+  },
+  {
+    "id": "L09",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.14,
+    "text": "Plannotator. Free, open source, trending on GitHub today.",
+    "duration": 3.123,
+    "file": "assets/voice/L09.wav"
+  },
+  {
+    "id": "L10",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.14,
+    "text": "My plans open in your browser instead of scrolling past in the terminal.",
+    "duration": 3.683,
+    "file": "assets/voice/L10.wav"
+  },
+  {
+    "id": "L11",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "And then what?",
+    "duration": 0.81,
+    "file": "assets/voice/L11.wav"
+  },
+  {
+    "id": "L12",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.14,
+    "text": "Highlight a step, cross it out, leave a comment.",
+    "duration": 2.235,
+    "file": "assets/voice/L12.wav"
+  },
+  {
+    "id": "L13",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.14,
+    "text": "One click sends it all back, and I rewrite the plan before touching any code.",
+    "duration": 3.779,
+    "file": "assets/voice/L13.wav"
+  },
+  {
+    "id": "L14",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "So step twenty-three gets a big red line.",
+    "duration": 2.299,
+    "file": "assets/voice/L14.wav"
+  },
+  {
+    "id": "L15",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.14,
+    "text": "And a comment. One installer, two commands in Claude Code. Done.",
+    "duration": 3.438,
+    "file": "assets/voice/L15.wav"
+  },
+  {
+    "id": "L16",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "Write the plan to fix pricing.",
+    "duration": 1.647,
+    "file": "assets/voice/L16.wav"
+  },
+  {
+    "id": "L17",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "It's in your browser.",
+    "duration": 1.21,
+    "file": "assets/voice/L17.wav"
+  },
+  {
+    "id": "L18",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "Step nine: Tell Tariq about Tuesday's plan.",
+    "duration": 2.47,
+    "file": "assets/voice/L18.wav"
+  },
+  {
+    "id": "L19",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "What was Tuesday's plan?",
+    "duration": 1.27,
+    "file": "assets/voice/L19.wav"
+  },
+  {
+    "id": "L20",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.14,
+    "text": "Sixty-one steps. Step forty was move the office somewhere cheaper.",
+    "duration": 3.339,
+    "file": "assets/voice/L20.wav"
+  },
+  {
+    "id": "L21",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "Is that why we're in Goa?!",
+    "duration": 1.34,
+    "file": "assets/voice/L21.wav"
+  },
+  {
+    "id": "L22",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.1,
+    "text": "You approved it in two seconds. The lease is for a year.",
+    "duration": 2.793,
+    "file": "assets/voice/L22.wav"
+  }
+]

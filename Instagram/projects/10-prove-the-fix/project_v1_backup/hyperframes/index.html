@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Prove The Fix · Tariq Vance & Claude</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="lib/gsap.min.js"></script>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="22.00"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+    >
+      <!-- 3D WEBGL STAGE -->
+      <canvas id="stage3d" width="1080" height="1920" class="clip" data-start="0" data-duration="22.00" data-track-index="0"></canvas>
+
+      <!-- FLOATING DEVELOPER UI CARDS LAYER -->
+      <div id="card-layer" class="clip" data-start="0" data-duration="22.00" data-track-index="1">
+        
+        <!-- Card 1: Git Commit Card (0 - 3.4s) -->
+        <div id="card-commit" class="ui-card">
+          <div class="card-header">
+            <div class="header-left">
+              <span class="file-icon">⚡</span>
+              <span class="card-title">GIT COMMIT · MAIN</span>
+            </div>
+            <span class="badge-green">+2 / -1</span>
+          </div>
+          <div class="commit-body">
+            <div class="commit-msg">fix(checkout): resolve race condition in billing queue</div>
+            <div class="commit-diff">
+              <span class="diff-add">+ queue.acquireLock(orderId)</span>
+              <span class="diff-del">- processOrder(orderId)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Test Fail Banner (8.6s - 13.0s) -->
+        <div id="card-test-fail" class="ui-card">
+          <div class="fail-title-row">
+            <span class="fail-pill">FAIL</span>
+            <span class="fail-suite">src/checkout/concurrency.test.ts</span>
+          </div>
+          <div class="fail-trace">
+            ✕ Checkout flow &gt; concurrent orders (10,000 VUs)<br/>
+            ● Expected status: 200 OK<br/>
+            ● Received status: 500 Internal Server Error<br/>
+            &gt; DeadlockDetectedError: DB connection pool exhausted
+          </div>
+          <div class="fail-summary">
+            <span>Tests: 1 failed, 14 passed, 15 total</span>
+            <span>Duration: 4.82s</span>
+          </div>
+        </div>
+
+        <!-- Floating Thinking Bubble (18.2s - 20.0s) -->
+        <div id="bubble-thinking">
+          <div class="thinking-content">
+            <span>Thinking</span>
+            <span class="thinking-dots"><span>.</span><span>.</span><span>.</span></span>
+          </div>
+        </div>
+
+        <!-- Card 3: End Card (20.0s - 22.0s) -->
+        <div id="card-end" class="ui-card">
+          <div class="end-badge">⚠️ REALITY CHECK</div>
+          <div class="end-main-title">“Fixed” is not a <span>test result</span>.</div>
+          <div class="end-subtitle">Make it prove it.</div>
+          <div class="end-cta-pill">Comment PROVE for full test suite ⚡</div>
+        </div>
+
+      </div>
+
+      <!-- UPPER SUBTITLES HUD -->
+      <div id="sub-layer" class="clip" data-start="0" data-duration="22.00" data-track-index="2">
+        <div id="sub-box" style="display: none;">
+          <span id="sub-speaker"></span>
+          <span id="sub-text"></span>
+        </div>
+      </div>
+
+      <!-- FOOTER WATERMARK -->
+      <div id="watermark-footer" data-layout-allow-safe-zone>
+        <span data-layout-ignore>✦</span>
+        <span data-layout-ignore>aitools.shikharjaiswal.in</span>
+        <span data-layout-ignore>✦</span>
+      </div>
+
+      <!-- AUDIO TRACKS -->
+      <!-- BGM TRACK (Plays until abrupt error cut at 9.40s) -->
+      <audio id="aud-bgm" src="assets/music/bgm.mp3" class="clip" data-start="0" data-duration="9.40" data-volume="0.16" data-fade-in="0.4" data-fade-out="0.1" data-timeline-role="music" data-track-index="3"></audio>
+
+      <!-- SFX TRACKS -->
+      <audio id="sfx-key" src="assets/sfx/key-press.mp3" class="clip" data-start="8.45" data-duration="0.35" data-volume="0.40" data-timeline-role="sfx" data-track-index="4"></audio>
+      <audio id="sfx-error" src="assets/sfx/error.mp3" class="clip" data-start="9.45" data-duration="1.80" data-volume="0.45" data-timeline-role="sfx" data-track-index="5"></audio>
+      <audio id="sfx-chime" src="assets/sfx/chime.mp3" class="clip" data-start="20.05" data-duration="1.50" data-volume="0.35" data-timeline-role="sfx" data-track-index="6"></audio>
+
+      <!-- DIALOGUE TRACKS (7 CLIPS) -->
+      <audio id="aud-L01" src="assets/voiceover/L01.wav" class="clip" data-start="0.15"  data-duration="1.608" data-timeline-role="dialogue" data-track-index="7"></audio>
+      <audio id="aud-L02" src="assets/voiceover/L02.wav" class="clip" data-start="1.80"  data-duration="1.584" data-timeline-role="dialogue" data-track-index="8"></audio>
+      <audio id="aud-L03" src="assets/voiceover/L03.wav" class="clip" data-start="3.45"  data-duration="1.100" data-timeline-role="dialogue" data-track-index="9"></audio>
+      <audio id="aud-L04" src="assets/voiceover/L04.wav" class="clip" data-start="6.00"  data-duration="1.251" data-timeline-role="dialogue" data-track-index="10"></audio>
+      <audio id="aud-L05" src="assets/voiceover/L05.wav" class="clip" data-start="7.30"  data-duration="1.096" data-timeline-role="dialogue" data-track-index="11"></audio>
+      <audio id="aud-L06" src="assets/voiceover/L06.wav" class="clip" data-start="13.00" data-duration="1.702" data-timeline-role="dialogue" data-track-index="12"></audio>
+      <audio id="aud-L07" src="assets/voiceover/L07.wav" class="clip" data-start="17.00" data-duration="1.167" data-timeline-role="dialogue" data-track-index="13"></audio>
+    </div>
+
+    <!-- RUNTIME LOGIC -->
+    <script type="module">
+      import { initStudioStage } from './assets/scene3d.js';
+      import { SHOTS, DIALOGUE_LINES, TOTAL_DURATION } from './assets/timeline_data.js';
+
+      const canvas = document.getElementById('stage3d');
+      const stage = initStudioStage(canvas, { width: 1080, height: 1920 });
+
+      const subBox = document.getElementById('sub-box');
+      const subSpeaker = document.getElementById('sub-speaker');
+      const subText = document.getElementById('sub-text');
+
+      const allCards = {
+        'card-commit': document.getElementById('card-commit'),
+        'card-test-fail': document.getElementById('card-test-fail'),
+        'bubble-thinking': document.getElementById('bubble-thinking'),
+        'card-end': document.getElementById('card-end'),
+      };
+
+      function updateAtTime(t) {
+        const currentTime = Math.max(0, Math.min(TOTAL_DURATION, t));
+
+        // 1. Update 3D Stage (Characters, Lights, Camera)
+        stage.renderAtTime(currentTime);
+
+        // 2. Update Subtitles
+        let activeLine = null;
+        for (let i = 0; i < DIALOGUE_LINES.length; i++) {
+          const l = DIALOGUE_LINES[i];
+          if (currentTime >= l.start && currentTime <= (l.start + l.duration)) {
+            activeLine = l;
+            break;
+          }
+        }
+
+        function formatSubtitleText(text) {
+          const keywords = ['fixed', 'Fixed', 'tests', 'Tests', 'correct', 'bug', 'prove it', 'Good catch'];
+          let formatted = text;
+          keywords.forEach((kw) => {
+            const escaped = kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+            const re = new RegExp(`(${escaped})`, 'gi');
+            formatted = formatted.replace(re, '<span class="kw-highlight">$1</span>');
+          });
+          return formatted;
+        }
+
+        if (activeLine) {
+          subBox.style.display = 'flex';
+          subSpeaker.textContent = activeLine.speaker === 'tariq' ? 'TARIQ' : 'CLAUDE';
+          subSpeaker.className = activeLine.speaker === 'tariq' ? 'speaker-tariq' : 'speaker-claude';
+          subText.innerHTML = formatSubtitleText(activeLine.text);
+        } else {
+          subBox.style.display = 'none';
+        }
+
+        // 3. Update Active UI Card & Overlays
+        let activeCardId = null;
+        if (currentTime >= 0 && currentTime < 3.4) {
+          activeCardId = 'card-commit';
+        } else if (currentTime >= 8.6 && currentTime < 13.0) {
+          activeCardId = 'card-test-fail';
+        } else if (currentTime >= 18.2 && currentTime < 20.0) {
+          activeCardId = 'bubble-thinking';
+        } else if (currentTime >= 20.0 && currentTime <= 22.0) {
+          activeCardId = 'card-end';
+        }
+
+        for (const [id, el] of Object.entries(allCards)) {
+          if (el) {
+            el.style.display = (id === activeCardId) ? 'block' : 'none';
+          }
+        }
+      }
+
+      // GSAP Timeline Registration for HyperFrames Renderer
+      window.__timelines = window.__timelines || {};
+      const clock = { t: 0 };
+      const mainTl = gsap.timeline({ paused: true });
+      mainTl.to(
+        clock,
+        {
+          t: TOTAL_DURATION,
+          duration: TOTAL_DURATION,
+          ease: 'none',
+          onUpdate: () => updateAtTime(clock.t),
+        },
+        0
+      );
+      window.__timelines['main'] = mainTl;
+
+      // Event-based seeking hooks
+      window.__renderAtTime = updateAtTime;
+      window.seek = (t) => updateAtTime(t);
+      window.addEventListener('hf-seek', (e) => {
+        if (e && e.detail && typeof e.detail.time === 'number') {
+          updateAtTime(e.detail.time);
+        }
+      });
+
+      // Initial frame render
+      updateAtTime(0);
+    </script>
+  </body>
+</html>

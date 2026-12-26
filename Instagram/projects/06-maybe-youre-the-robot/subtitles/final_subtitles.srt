@@ -1,0 +1,75 @@
+1
+00:00:00,600 --> 00:00:03,716
+[TARIQ] Traffic lights... easy. Does the tip count? It counts.
+
+2
+00:00:06,200 --> 00:00:07,494
+[TARIQ] It's PART of the traffic light!
+
+3
+00:00:08,900 --> 00:00:10,363
+[TARIQ] Let's see... crosswalks.
+
+4
+00:00:12,700 --> 00:00:16,180
+[TARIQ] That tiny corner too? What evil genius makes these?
+
+5
+00:00:18,100 --> 00:00:20,841
+[TARIQ] Is that an L... or a one... or a capital I?
+
+6
+00:00:24,200 --> 00:00:24,665
+[TARIQ] One.
+
+7
+00:00:25,300 --> 00:00:25,903
+[TARIQ] Okay.
+
+8
+00:00:26,800 --> 00:00:28,564
+[TARIQ] Verify... okay, one more.
+
+9
+00:00:31,000 --> 00:00:33,701
+[TARIQ] That's one wheel, the rest is behind the bus.
+
+10
+00:00:36,400 --> 00:00:37,837
+[TARIQ] It's OBVIOUSLY a bicycle!
+
+11
+00:00:43,000 --> 00:00:47,109
+[TARIQ] Mannequin? No. Poster? No. A person behind the glass? Yes. Arm? Yes.
+
+12
+00:00:52,400 --> 00:00:54,631
+[TARIQ] Last one. This time it'll work, I'm sure.
+
+13
+00:00:58,000 --> 00:01:01,293
+[TARIQ] I've been human my whole life! I know what a human looks like!
+
+14
+00:01:03,700 --> 00:01:04,710
+[CLAUDE] Want me to try?
+
+15
+00:01:05,700 --> 00:01:06,413
+[TARIQ] Go ahead.
+
+16
+00:01:09,300 --> 00:01:10,665
+[CLAUDE] Done. You're verified.
+
+17
+00:01:11,500 --> 00:01:13,494
+[TARIQ] It took you two seconds! They were easy?
+
+18
+00:01:15,300 --> 00:01:16,812
+[CLAUDE] Maybe... you're the robot.
+
+19
+00:01:20,400 --> 00:01:21,083
+[TARIQ] ...Am I?

@@ -1,0 +1,7 @@
+Comment SAFE and I'll send the 1-page MCP guardrail checklist before you hook up an AI agent to Gmail or Stripe.
+
+Most devs flip full write access on day one. Bad move. One sloppy prompt wipes 47 client emails in 4 seconds, and there's no undo button when an MCP server hits production.
+
+Keep AI agent security simple instead. Start read-only. Put every delete, send, and billing call behind a manual yes, whether you're running Claude Code or a local AI stack on Ollama.
+
+#aiagents #mcp #localai

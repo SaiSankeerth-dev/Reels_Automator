@@ -18,13 +18,9 @@ if ($Platform -eq "auto") {
     }
 }
 
-$scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
-$baseDir = Split-Path -Parent $scriptDir
-$winOutDir = Join-Path $baseDir "downloads\$Platform"
+$winOutDir = Join-Path "E:\AI_Videos\Instagram\downloads" $Platform
 New-Item -ItemType Directory -Force -Path $winOutDir | Out-Null
-$driveLetter = ($baseDir.Substring(0, 1)).ToLower()
-$wslPath = $baseDir.Substring(2).Replace('\', '/')
-$wslOutDir = "/mnt/$driveLetter$wslPath/downloads/$Platform"
+$wslOutDir = "/mnt/e/AI_Videos/Instagram/downloads/$Platform"
 
 $env:TARGET_URL = $Url
 $env:WSL_OUT_DIR = $wslOutDir

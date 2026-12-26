@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="74" viewBox="0 0 460 74">
+  <defs>
+    <filter id="gold-glow">
+      <feDropShadow dx="0" dy="2" stdDeviation="8" flood-color="#fbbf24" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="456" height="70" rx="35" fill="#0f172a" stroke="#fbbf24" stroke-width="2.5" filter="url(#gold-glow)"/>
+  <!-- Golden Crown Icon -->
+  <g transform="translate(32, 22)">
+    <path d="M0 24 L5 8 L14 18 L24 4 L34 18 L43 8 L48 24 Z" fill="#fbbf24"/>
+    <circle cx="5" cy="6" r="2.5" fill="#fef08a"/>
+    <circle cx="24" cy="2" r="3" fill="#fef08a"/>
+    <circle cx="43" cy="6" r="2.5" fill="#fef08a"/>
+  </g>
+  <text x="96" y="45" font-family="-apple-system, sans-serif" font-size="20" font-weight="900" fill="#ffffff" letter-spacing="1">YOU ARE THE <tspan fill="#fbbf24">STAKEHOLDER</tspan></text>
+</svg>

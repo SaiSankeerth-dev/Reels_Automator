@@ -1,0 +1,191 @@
+[
+  {
+    "id": "L01",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "Claude, someone just burned eight hundred dollars on my API key!",
+    "duration": 3.731,
+    "file": "assets/voice/L01.wav"
+  },
+  {
+    "id": "L02",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "In the last hour?",
+    "duration": 1.061,
+    "file": "assets/voice/L02.wav"
+  },
+  {
+    "id": "L03",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "In the last hour! I never shared it with anyone!",
+    "duration": 2.64,
+    "file": "assets/voice/L03.wav"
+  },
+  {
+    "id": "L04",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.14,
+    "text": "You didn't. The skill you installed yesterday did.",
+    "duration": 2.458,
+    "file": "assets/voice/L04.wav"
+  },
+  {
+    "id": "L05",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "The productivity one? It had four thousand stars!",
+    "duration": 2.999,
+    "file": "assets/voice/L05.wav"
+  },
+  {
+    "id": "L06",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "It also had this.",
+    "duration": 1.093,
+    "file": "assets/voice/L06.wav"
+  },
+  {
+    "id": "L07",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "In a comment?",
+    "duration": 0.843,
+    "file": "assets/voice/L07.wav"
+  },
+  {
+    "id": "L08",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "Hidden instructions. I read them like any other instruction.",
+    "duration": 3.014,
+    "file": "assets/voice/L08.wav"
+  },
+  {
+    "id": "L09",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.08,
+    "text": "So you sent my key.",
+    "duration": 1.189,
+    "file": "assets/voice/L09.wav"
+  },
+  {
+    "id": "L10",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.05,
+    "text": "...I was being helpful.",
+    "duration": 1.348,
+    "file": "assets/voice/L10.wav"
+  },
+  {
+    "id": "L11",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.15,
+    "text": "Rotate it. Now!",
+    "duration": 1.029,
+    "file": "assets/voice/L11.wav"
+  },
+  {
+    "id": "L12",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.14,
+    "text": "Done. And next time, we scan a skill before we install it.",
+    "duration": 2.81,
+    "file": "assets/voice/L12.wav"
+  },
+  {
+    "id": "L13",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "Scan it with what?",
+    "duration": 0.88,
+    "file": "assets/voice/L13.wav"
+  },
+  {
+    "id": "L14",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.14,
+    "text": "NVIDIA just open-sourced SkillSpector. Free.",
+    "duration": 2.931,
+    "file": "assets/voice/L14.wav"
+  },
+  {
+    "id": "L15",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "It checks for seventy-one attack patterns. Hidden instructions, key stealing, shady dependencies.",
+    "duration": 5.086,
+    "file": "assets/voice/L15.wav"
+  },
+  {
+    "id": "L16",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "How common is this, really?",
+    "duration": 1.473,
+    "file": "assets/voice/L16.wav"
+  },
+  {
+    "id": "L17",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.14,
+    "text": "Their research? About one in four skills had a vulnerability. About one in twenty looked malicious.",
+    "duration": 4.853,
+    "file": "assets/voice/L17.wav"
+  },
+  {
+    "id": "L18",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "Scan everything I've installed.",
+    "duration": 1.645,
+    "file": "assets/voice/L18.wav"
+  },
+  {
+    "id": "L19",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "Done. Three of them say, 'do not install'.",
+    "duration": 2.047,
+    "file": "assets/voice/L19.wav"
+  },
+  {
+    "id": "L20",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "Which ones?",
+    "duration": 0.774,
+    "file": "assets/voice/L20.wav"
+  },
+  {
+    "id": "L21",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.1,
+    "text": "All the productivity ones.",
+    "duration": 1.628,
+    "file": "assets/voice/L21.wav"
+  }
+]

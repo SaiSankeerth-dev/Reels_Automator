@@ -1,0 +1,63 @@
+1
+00:00:00,250 --> 00:00:03,669
+[CLAUDE] Okay. Git. Slowly. A commit is a save point. Like in a game.
+
+2
+00:00:04,150 --> 00:00:05,830
+[TARIQ] So my three hundred commits...
+
+3
+00:00:06,200 --> 00:00:11,630
+[CLAUDE] Three hundred save points. All named 'fix'. Imagine a save file called 'stuff', three hundred times.
+
+4
+00:00:12,099 --> 00:00:13,359
+[TARIQ] Okay... what's a branch?
+
+5
+00:00:13,800 --> 00:00:17,820
+[CLAUDE] A copy of the whole game. Where you can die safely. You have thirty-one copies.
+
+6
+00:00:18,250 --> 00:00:18,949
+[TARIQ] And merge?
+
+7
+00:00:19,350 --> 00:00:23,160
+[CLAUDE] Taking the copy's progress back into the real game. That's all merge is.
+
+8
+00:00:23,600 --> 00:00:24,100
+[TARIQ] Push?
+
+9
+00:00:24,449 --> 00:00:27,809
+[CLAUDE] Uploading your save to the cloud. GitHub. Pull is downloading it.
+
+10
+00:00:28,300 --> 00:00:30,629
+[TARIQ] Wait. That's... it? I feared this for a year?
+
+11
+00:00:31,100 --> 00:00:32,969
+[CLAUDE] You feared five words for a year.
+
+12
+00:00:33,450 --> 00:00:35,820
+[TARIQ] So I'm basically a senior engineer now.
+
+13
+00:00:36,299 --> 00:00:38,840
+[CLAUDE] You still have thirty-one branches named 'please-work'.
+
+14
+00:00:39,399 --> 00:00:42,000
+[CLAUDE] Comment MERGE and I'll show him a merge conflict.
+
+15
+00:00:42,399 --> 00:00:44,340
+[TARIQ] Is a merge conflict... scary?
+
+16
+00:00:44,700 --> 00:00:46,140
+[CLAUDE] For you? Terrifying.

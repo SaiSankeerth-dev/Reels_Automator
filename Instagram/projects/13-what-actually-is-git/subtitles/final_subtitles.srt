@@ -1,0 +1,75 @@
+1
+00:00:00,250 --> 00:00:03,350
+[TARIQ] Claude... promise you won't laugh. What actually is Git?
+
+2
+00:00:03,799 --> 00:00:06,080
+[CLAUDE] Tariq, you have four production apps live.
+
+3
+00:00:06,450 --> 00:00:08,279
+[TARIQ] Yeah, and over three hundred commits!
+
+4
+00:00:08,699 --> 00:00:10,710
+[CLAUDE] I wrote those. You just typed 'fix'.
+
+5
+00:00:11,150 --> 00:00:13,070
+[TARIQ] Okay, fine. Then what's a branch?
+
+6
+00:00:13,500 --> 00:00:15,589
+[CLAUDE] A safe timeline so you don't wreck main.
+
+7
+00:00:16,000 --> 00:00:17,070
+[TARIQ] Why would I have one?
+
+8
+00:00:17,449 --> 00:00:19,000
+[CLAUDE] You currently have thirty-one.
+
+9
+00:00:19,449 --> 00:00:20,760
+[TARIQ] Okay. What's localhost?
+
+10
+00:00:21,300 --> 00:00:23,129
+[CLAUDE] It's literally your own laptop.
+
+11
+00:00:23,550 --> 00:00:25,070
+[TARIQ] Wait... I thought that was you.
+
+12
+00:00:26,399 --> 00:00:29,010
+[TARIQ] Everyone online thinks I'm a senior engineer.
+
+13
+00:00:29,449 --> 00:00:31,719
+[CLAUDE] Honestly, you ship faster than most of them.
+
+14
+00:00:32,100 --> 00:00:32,630
+[TARIQ] Really?
+
+15
+00:00:33,049 --> 00:00:35,219
+[CLAUDE] Half of them are still arguing in the docs.
+
+16
+00:00:35,600 --> 00:00:37,770
+[TARIQ] Alright. Explain Git... quietly.
+
+17
+00:00:38,100 --> 00:00:39,579
+[CLAUDE] Okay. Great question!
+
+18
+00:00:40,200 --> 00:00:43,490
+[CLAUDE] Comment GIT and I'll explain it to him. Slowly.
+
+19
+00:00:43,799 --> 00:00:44,549
+[TARIQ] ...slowly?

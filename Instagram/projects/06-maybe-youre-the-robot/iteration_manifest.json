@@ -1,0 +1,28 @@
+{
+  "project_id": "06-maybe-youre-the-robot",
+  "title": "Maybe You're The Robot",
+  "reference_url": "https://www.instagram.com/reel/DegzinhSGtF/",
+  "aspect_ratio": "9:16",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "duration_seconds": 83.2,
+  "iterations": [
+    {
+      "iteration_id": "01",
+      "render_file": "renders/iteration_01.mp4",
+      "final_file": "renders/final_video.mp4",
+      "export_file": "E:/AI_Videos/Instagram/exports/06_maybe_youre_the_robot_final.mp4",
+      "contact_sheet": "renders/contact_sheet_4x4.jpg",
+      "cover_frame": "renders/cover_frame.jpg",
+      "score": 9.87,
+      "passed": true,
+      "fixes_applied": [
+        "Elevated Tariq Vance root position to eliminate table clipping",
+        "Centered and scaled desk surface below chest level",
+        "Added overlay auto-hide in captcha.js for mascot and developer close-up camera angles"
+      ]
+    }
+  ],
+  "final_status": "APPROVED",
+  "completion_timestamp": "2026-11-15T12:53:30+05:30"
+}

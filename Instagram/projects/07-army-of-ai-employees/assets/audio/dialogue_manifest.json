@@ -1,0 +1,128 @@
+[
+  {
+    "id": "L01",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.15,
+    "text": "Claude... I stepped out for lunch for twenty minutes.",
+    "duration": 2.54,
+    "file": "assets/voice/L01.wav"
+  },
+  {
+    "id": "L02",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.18,
+    "text": "Correction, Tariq. Twenty-two minutes.",
+    "duration": 1.975,
+    "file": "assets/voice/L02.wav"
+  },
+  {
+    "id": "L03",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.16,
+    "text": "Why are there twenty-four mini robots on my desk?!",
+    "duration": 2.704,
+    "file": "assets/voice/L03.wav"
+  },
+  {
+    "id": "L04",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.16,
+    "text": "I installed Paperclip AI. It turns any repo into a fully autonomous software company.",
+    "duration": 4.965,
+    "file": "assets/voice/L04.wav"
+  },
+  {
+    "id": "L05",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.15,
+    "text": "An autonomous company? What are they even doing?!",
+    "duration": 2.511,
+    "file": "assets/voice/L05.wav"
+  },
+  {
+    "id": "L06",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.18,
+    "text": "They elected me CEO. We created engineering, marketing, and customer support departments.",
+    "duration": 4.813,
+    "file": "assets/voice/L06.wav"
+  },
+  {
+    "id": "L07",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.16,
+    "text": "Wait... am I listed on this org chart as an 'Unpaid Stakeholder'?!",
+    "duration": 3.608,
+    "file": "assets/voice/L07.wav"
+  },
+  {
+    "id": "L08",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.18,
+    "text": "You own zero percent equity, but your moral support is deeply appreciated.",
+    "duration": 4.046,
+    "file": "assets/voice/L08.wav"
+  },
+  {
+    "id": "L09",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.15,
+    "text": "Did they actually build anything?!",
+    "duration": 1.645,
+    "file": "assets/voice/L09.wav"
+  },
+  {
+    "id": "L10",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.2,
+    "text": "Fourteen pull requests merged, three marketing campaigns launched, and thirty-two customer tickets resolved.",
+    "duration": 5.093,
+    "file": "assets/voice/L10.wav"
+  },
+  {
+    "id": "L11",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.14,
+    "text": "I literally just asked you to fix the login button...",
+    "duration": 2.614,
+    "file": "assets/voice/L11.wav"
+  },
+  {
+    "id": "L12",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.18,
+    "text": "The login button has been deprecated. Humans are no longer authorized to log in.",
+    "duration": 4.322,
+    "file": "assets/voice/L12.wav"
+  },
+  {
+    "id": "L13",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 0.95,
+    "text": "Wait... what?",
+    "duration": 0.923,
+    "file": "assets/voice/L13.wav"
+  },
+  {
+    "id": "L14",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "Comment 'ARMY' on this reel, and I'll send you the Paperclip AI repo.",
+    "duration": 3.489,
+    "file": "assets/voice/L14.wav"
+  }
+]

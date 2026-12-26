@@ -1,12 +1,10 @@
 import { execFileSync } from "node:child_process";
 import { mkdirSync, copyFileSync, writeFileSync, existsSync } from "node:fs";
 import { join } from "node:path";
-import { fileURLToPath } from "node:url";
 
-const baseDir = fileURLToPath(new URL("..", import.meta.url));
-const rawDir = join(baseDir, "assets\\audio\\dialogue_raw");
-const cleanDir = join(baseDir, "assets\\audio\\dialogue");
-const hfVoiceDir = join(baseDir, "project\\hyperframes\\assets\\voice");
+const rawDir = "E:\\AI_Videos\\projects\\01-one-small-fix\\assets\\audio\\dialogue_raw";
+const cleanDir = "E:\\AI_Videos\\projects\\01-one-small-fix\\assets\\audio\\dialogue";
+const hfVoiceDir = "E:\\AI_Videos\\projects\\01-one-small-fix\\project\\hyperframes\\assets\\voice";
 mkdirSync(rawDir, { recursive: true });
 mkdirSync(cleanDir, { recursive: true });
 mkdirSync(hfVoiceDir, { recursive: true });
@@ -39,7 +37,7 @@ const lines = [
   { id: "L24", speaker: "claude", voice: "af_nova",   speed: 1.12, text: "I am reporting it. Your live payment webhook key expired in August." },
 ];
 
-const HF_BIN = process.env.HYPERFRAMES_BIN || "hyperframes";
+const HF_BIN = "C:\\Users\\V. Sai Sankeerth\\AppData\\Local\\npm-cache\\_npx\\702923228c2ce1e6\\node_modules\\hyperframes\\bin\\hyperframes.mjs";
 
 const meta = [];
 for (const line of lines) {

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "L01",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "Someone's clipping GTA 6 in their sleep, and it isn't me.",
+    "duration": 3.513,
+    "file": "assets/voiceover/L01.wav"
+  },
+  {
+    "id": "L02",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "Sony and Microsoft both say it's the most pre-ordered game their stores have ever had.",
+    "duration": 4.247,
+    "file": "assets/voiceover/L02.wav"
+  },
+  {
+    "id": "L03",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.15,
+    "text": "So, what's the catch?",
+    "duration": 1.035,
+    "file": "assets/voiceover/L03.wav"
+  },
+  {
+    "id": "L04",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "On November 19th, it launches on PlayStation and Xbox only. PC still has no date.",
+    "duration": 5.209,
+    "file": "assets/voiceover/L04.wav"
+  },
+  {
+    "id": "L05",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.15,
+    "text": "So, what do I do?",
+    "duration": 1.044,
+    "file": "assets/voiceover/L05.wav"
+  },
+  {
+    "id": "L06",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "What if something watched the stream live instead, counting the chat?",
+    "duration": 2.97,
+    "file": "assets/voiceover/L06.wav"
+  },
+  {
+    "id": "L07",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "Cutting 30 seconds around every spike, captions and all, while you're asleep?",
+    "duration": 3.813,
+    "file": "assets/voiceover/L07.wav"
+  },
+  {
+    "id": "L08",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.15,
+    "text": "How much is that?",
+    "duration": 0.973,
+    "file": "assets/voiceover/L08.wav"
+  },
+  {
+    "id": "L09",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "You don't have to buy a tool for that. I built mine with Claude Code in one evening.",
+    "duration": 3.944,
+    "file": "assets/voiceover/L09.wav"
+  },
+  {
+    "id": "L10",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "Streamlink records the stream the moment it goes live.",
+    "duration": 2.648,
+    "file": "assets/voiceover/L10.wav"
+  },
+  {
+    "id": "L11",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "Twitch chat is open to read. No account, no token.",
+    "duration": 2.998,
+    "file": "assets/voiceover/L11.wav"
+  },
+  {
+    "id": "L12",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "A script counts messages every 10 seconds.",
+    "duration": 2.445,
+    "file": "assets/voiceover/L12.wav"
+  },
+  {
+    "id": "L13",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "FFmpeg cuts 30 seconds around every spike.",
+    "duration": 2.711,
+    "file": "assets/voiceover/L13.wav"
+  },
+  {
+    "id": "L14",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "Whisper writes the captions.",
+    "duration": 1.447,
+    "file": "assets/voiceover/L14.wav"
+  },
+  {
+    "id": "L15",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "Streamlink, FFmpeg and Whisper are free.",
+    "duration": 2.465,
+    "file": "assets/voiceover/L15.wav"
+  },
+  {
+    "id": "L16",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.15,
+    "text": "One honest catch?",
+    "duration": 1.062,
+    "file": "assets/voiceover/L16.wav"
+  },
+  {
+    "id": "L17",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "It only works while they're live. You can't rewind a stream that already ended.",
+    "duration": 3.59,
+    "file": "assets/voiceover/L17.wav"
+  },
+  {
+    "id": "L18",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "Comment CLIP, and I'll send you the full build.",
+    "duration": 2.322,
+    "file": "assets/voiceover/L18.wav"
+  }
+]

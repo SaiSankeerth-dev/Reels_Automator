@@ -1,0 +1,307 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "C:\\Users\\V. Sai Sankeerth\\whisper.cpp\\models\\ggml-large-v3.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,900"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3900
+			},
+			"text": " Claude, someone just burned $800 on my API key!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,200",
+				"to": "00:00:05,260"
+			},
+			"offsets": {
+				"from": 4200,
+				"to": 5260
+			},
+			"text": " In the last hour?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,560",
+				"to": "00:00:08,420"
+			},
+			"offsets": {
+				"from": 5560,
+				"to": 8420
+			},
+			"text": " In the last hour! I never shared it with anyone!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,820",
+				"to": "00:00:12,220"
+			},
+			"offsets": {
+				"from": 8820,
+				"to": 12220
+			},
+			"text": " You didn't. The skill you installed yesterday did."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,500",
+				"to": "00:00:15,680"
+			},
+			"offsets": {
+				"from": 12500,
+				"to": 15680
+			},
+			"text": " The productivity one? It had 4,000 stars!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,220",
+				"to": "00:00:17,760"
+			},
+			"offsets": {
+				"from": 16220,
+				"to": 17760
+			},
+			"text": " It also had this."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,820",
+				"to": "00:00:19,760"
+			},
+			"offsets": {
+				"from": 18820,
+				"to": 19760
+			},
+			"text": " In a comment?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,180",
+				"to": "00:00:23,720"
+			},
+			"offsets": {
+				"from": 20180,
+				"to": 23720
+			},
+			"text": " Hidden instructions. I read them like any other instruction."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:24,180",
+				"to": "00:00:25,700"
+			},
+			"offsets": {
+				"from": 24180,
+				"to": 25700
+			},
+			"text": " So you sent my key."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,540",
+				"to": "00:00:27,920"
+			},
+			"offsets": {
+				"from": 26540,
+				"to": 27920
+			},
+			"text": " I was being helpful."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:28,360",
+				"to": "00:00:30,000"
+			},
+			"offsets": {
+				"from": 28360,
+				"to": 30000
+			},
+			"text": " Rotate it. Now!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,420",
+				"to": "00:00:34,780"
+			},
+			"offsets": {
+				"from": 30420,
+				"to": 34780
+			},
+			"text": " Done. And next time, we scan a skill before we install it."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,980",
+				"to": "00:00:36,080"
+			},
+			"offsets": {
+				"from": 34980,
+				"to": 36080
+			},
+			"text": " Scan it with what?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:36,420",
+				"to": "00:00:39,340"
+			},
+			"offsets": {
+				"from": 36420,
+				"to": 39340
+			},
+			"text": " NVIDIA just open-sourced Skill Spectre. Free!"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,860",
+				"to": "00:00:41,980"
+			},
+			"offsets": {
+				"from": 39860,
+				"to": 41980
+			},
+			"text": " It checks for 71 attack patterns."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:42,300",
+				"to": "00:00:45,240"
+			},
+			"offsets": {
+				"from": 42300,
+				"to": 45240
+			},
+			"text": " Hidden instructions, key stealing, shady dependencies."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,840",
+				"to": "00:00:47,380"
+			},
+			"offsets": {
+				"from": 45840,
+				"to": 47380
+			},
+			"text": " How common is this, really?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,800",
+				"to": "00:00:51,220"
+			},
+			"offsets": {
+				"from": 47800,
+				"to": 51220
+			},
+			"text": " Their research? About 1 in 4 skills had a vulnerability."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,940",
+				"to": "00:00:53,760"
+			},
+			"offsets": {
+				"from": 51940,
+				"to": 53760
+			},
+			"text": " About 1 in 20 looked malicious."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,360",
+				"to": "00:00:56,160"
+			},
+			"offsets": {
+				"from": 54360,
+				"to": 56160
+			},
+			"text": " Scan everything I've installed."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,060",
+				"to": "00:00:57,660"
+			},
+			"offsets": {
+				"from": 57060,
+				"to": 57660
+			},
+			"text": " Done."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,260",
+				"to": "00:00:58,340"
+			},
+			"offsets": {
+				"from": 58260,
+				"to": 58340
+			},
+			"text": " 3."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,520",
+				"to": "00:01:00,360"
+			},
+			"offsets": {
+				"from": 58520,
+				"to": 60360
+			},
+			"text": " 3 of them say, \"Do not install.\""
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,740",
+				"to": "00:01:01,540"
+			},
+			"offsets": {
+				"from": 60740,
+				"to": 61540
+			},
+			"text": " Which ones?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,240",
+				"to": "00:01:03,740"
+			},
+			"offsets": {
+				"from": 62240,
+				"to": 63740
+			},
+			"text": " All the productivity ones."
+		}
+	]
+}

@@ -1,0 +1,87 @@
+1
+00:00:00,300 --> 00:00:04,929
+[TARIQ] Claude, why is a server in Romania downloading our entire database?
+
+2
+00:00:05,299 --> 00:00:06,820
+[CLAUDE] There was an alert about that.
+
+3
+00:00:07,200 --> 00:00:07,620
+[TARIQ] When?
+
+4
+00:00:08,000 --> 00:00:11,650
+[CLAUDE] Last night. Somewhere between alert four thousand and alert five thousand.
+
+5
+00:00:12,199 --> 00:00:14,250
+[TARIQ] Nobody reads five thousand alerts!
+
+6
+00:00:14,800 --> 00:00:17,519
+[CLAUDE] I know. That's why I muted them at two a.m. They were noisy.
+
+7
+00:00:18,199 --> 00:00:19,100
+[TARIQ] Block it. Now!
+
+8
+00:00:19,600 --> 00:00:23,079
+[CLAUDE] Blocked, rotating every key. And there's a fix for the noise: AI-SOC.
+
+9
+00:00:23,600 --> 00:00:24,149
+[TARIQ] A what?
+
+10
+00:00:24,500 --> 00:00:32,109
+[CLAUDE] An open-source security operations center. It groups thousands of related alerts into incidents, and an AI agent investigates each one.
+
+11
+00:00:32,799 --> 00:00:35,140
+[TARIQ] An AI... investigating my AI.
+
+12
+00:00:35,799 --> 00:00:41,189
+[CLAUDE] Every step it takes goes into a ledger. Every query, every verdict. And it doesn't act without your approval.
+
+13
+00:00:41,799 --> 00:00:43,189
+[TARIQ] Does it send our logs somewhere?
+
+14
+00:00:43,600 --> 00:00:48,039
+[CLAUDE] No. It runs a small model on your own machine. No API keys. Free open source.
+
+15
+00:00:48,600 --> 00:00:50,340
+[TARIQ] Install it. Replay last night.
+
+16
+00:00:51,000 --> 00:00:54,079
+[CLAUDE] Five thousand alerts. Three incidents. One is Romania.
+
+17
+00:00:54,500 --> 00:00:55,270
+[TARIQ] And the others?
+
+18
+00:00:55,600 --> 00:00:58,820
+[CLAUDE] Someone logged in as root from a beach in Goa at four a.m.
+
+19
+00:00:59,399 --> 00:01:00,240
+[TARIQ] That was me.
+
+20
+00:01:00,799 --> 00:01:03,289
+[CLAUDE] With the password 'password123'.
+
+21
+00:01:03,799 --> 00:01:04,670
+[TARIQ] Mute that one.
+
+22
+00:01:05,200 --> 00:01:06,609
+[CLAUDE] Can't. It's in the ledger.

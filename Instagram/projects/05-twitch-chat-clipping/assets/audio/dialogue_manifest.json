@@ -1,0 +1,137 @@
+[
+  {
+    "id": "L01",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "GTA 6 drops Thursday. Streamers are doing eight-hour broadcasts.",
+    "duration": 4.673,
+    "file": "assets/voice/L01.wav"
+  },
+  {
+    "id": "L02",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "How am I supposed to find the viral clips without watching all of it?",
+    "duration": 3.846,
+    "file": "assets/voice/L02.wav"
+  },
+  {
+    "id": "L03",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "The best clip finder isn't AI, Tariq. It's the chat.",
+    "duration": 3.003,
+    "file": "assets/voice/L03.wav"
+  },
+  {
+    "id": "L04",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "text": "...The chat?",
+    "duration": 0.667,
+    "file": "assets/voice/L04.wav"
+  },
+  {
+    "id": "L05",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "When something crazy happens on stream, chat explodes. Hundreds of 'LMAO' in ten seconds.",
+    "duration": 4.979,
+    "file": "assets/voice/L05.wav"
+  },
+  {
+    "id": "L06",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "That spike? That's your viral clip.",
+    "duration": 1.841,
+    "file": "assets/voice/L06.wav"
+  },
+  {
+    "id": "L07",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.08,
+    "text": "Wait. So you wrote a script for this?",
+    "duration": 1.779,
+    "file": "assets/voice/L07.wav"
+  },
+  {
+    "id": "L08",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "A tiny one-file tool! A free app grabs the whole chat log, and my script counts message velocity.",
+    "duration": 5.324,
+    "file": "assets/voice/L08.wav"
+  },
+  {
+    "id": "L09",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "Where the chat spikes, it cuts the video vertical.",
+    "duration": 2.376,
+    "file": "assets/voice/L09.wav"
+  },
+  {
+    "id": "L10",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.08,
+    "text": "Wait, but chat reacts after the moment happens.",
+    "duration": 2.526,
+    "file": "assets/voice/L10.wav"
+  },
+  {
+    "id": "L11",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "Exactly! So the tool starts twenty seconds early. Catches the full setup every time.",
+    "duration": 4.523,
+    "file": "assets/voice/L11.wav"
+  },
+  {
+    "id": "L12",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.08,
+    "text": "One command... and a whole folder of clips?",
+    "duration": 2.61,
+    "file": "assets/voice/L12.wav"
+  },
+  {
+    "id": "L13",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "Drop them in OpenShorts for instant captions, and you're done.",
+    "duration": 3.104,
+    "file": "assets/voice/L13.wav"
+  },
+  {
+    "id": "L14",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.08,
+    "text": "Six-hour streams everywhere, and we don't watch a single one.",
+    "duration": 3.46,
+    "file": "assets/voice/L14.wav"
+  },
+  {
+    "id": "L15",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "Comment CHAT. We'll send you the code.",
+    "duration": 1.832,
+    "file": "assets/voice/L15.wav"
+  }
+]

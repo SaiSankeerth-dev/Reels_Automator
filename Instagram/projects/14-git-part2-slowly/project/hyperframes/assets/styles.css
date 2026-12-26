@@ -1,0 +1,215 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #000;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #fff;
+}
+
+#root {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: #090c14;
+}
+
+#stage3d {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1080px;
+  height: 1920px;
+  z-index: 1;
+}
+
+#vignette-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1080px;
+  height: 1920px;
+  pointer-events: none;
+  z-index: 5;
+  background: radial-gradient(
+    ellipse 74% 66% at 50% 52%,
+    rgba(0, 0, 0, 0) 48%,
+    rgba(4, 6, 12, 0.55) 82%,
+    rgba(2, 3, 8, 0.88) 100%
+  );
+}
+
+/* Frame 1 Hook Banner (0.00s - 4.05s) */
+#hook-banner {
+  position: absolute;
+  top: 176px;
+  bottom: auto;
+  left: 60px;
+  width: 960px;
+  height: auto;
+  text-align: center;
+  z-index: 24;
+  pointer-events: none;
+}
+
+.hook-card {
+  display: inline-block;
+  background: rgba(9, 12, 20, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1.5px solid rgba(251, 191, 36, 0.44);
+  border-radius: 28px;
+  padding: 18px 36px;
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.72);
+}
+
+.hook-title {
+  font-size: 54px;
+  font-weight: 900;
+  line-height: 1.12;
+  letter-spacing: -1px;
+  color: #ffffff;
+  text-shadow: 0 4px 16px rgba(0, 0, 0, 0.85);
+}
+
+.hook-sub {
+  margin-top: 8px;
+  font-size: 29px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #fbbf24;
+}
+
+/* Mobile-safe Subtitles HUD */
+#sub-layer {
+  position: absolute;
+  top: 175px;
+  bottom: auto;
+  left: 90px;
+  right: 110px;
+  width: 880px;
+  height: auto;
+  display: block;
+  text-align: center;
+  z-index: 20;
+  pointer-events: none;
+}
+
+#sub-layer.sub-below-hook {
+  top: 365px;
+  bottom: auto;
+}
+
+#sub-layer.sub-bottom-safe {
+  top: 635px;
+  bottom: auto;
+}
+
+#sub-box {
+  width: fit-content;
+  max-width: 860px;
+  margin: 0 auto;
+  background: rgba(11, 15, 25, 0.90);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1.5px solid rgba(255, 255, 255, 0.16);
+  border-radius: 36px;
+  padding: 14px 28px;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.55);
+}
+
+.speaker-tariq {
+  background: linear-gradient(135deg, #2a7f8e, #236d7a);
+  color: #fff;
+  font-weight: 800;
+  font-size: 28px;
+  padding: 4px 14px;
+  border-radius: 16px;
+  letter-spacing: 0.6px;
+  flex-shrink: 0;
+}
+
+.speaker-claude {
+  background: linear-gradient(135deg, #d96b43, #c87b55);
+  color: #fff;
+  font-weight: 800;
+  font-size: 28px;
+  padding: 4px 14px;
+  border-radius: 16px;
+  letter-spacing: 0.6px;
+  flex-shrink: 0;
+}
+
+#sub-text {
+  font-size: 31px;
+  font-weight: 700;
+  line-height: 1.30;
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+}
+
+/* End Card Keyword CTA (39.20s - 46.80s) */
+#cta-endcard {
+  position: absolute;
+  top: 304px;
+  bottom: auto;
+  left: 80px;
+  width: 920px;
+  height: auto;
+  text-align: center;
+  z-index: 24;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(14px) scale(0.95);
+}
+
+.cta-card {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  background: rgba(18, 10, 14, 0.94);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 2px solid rgba(239, 68, 68, 0.72);
+  border-radius: 28px;
+  padding: 16px 38px;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.82), 0 0 28px rgba(239, 68, 68, 0.25);
+}
+
+.cta-keyword {
+  font-size: 42px;
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: -0.4px;
+}
+
+.cta-keyword .kw-pill {
+  display: inline-block;
+  background: linear-gradient(135deg, #ef4444, #d96b43);
+  color: #fff;
+  padding: 3px 16px;
+  border-radius: 14px;
+  margin-left: 6px;
+  letter-spacing: 1px;
+}
+
+.cta-tease {
+  font-size: 31px;
+  font-weight: 800;
+  color: #fbbf24;
+}

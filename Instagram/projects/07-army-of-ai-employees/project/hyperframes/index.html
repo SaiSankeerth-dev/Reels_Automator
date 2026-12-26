@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Army of AI Employees</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="50.35"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+    >
+      <!-- 3D WEBGL CANVAS -->
+      <canvas id="stage3d" width="1080" height="1920" class="clip" data-start="0" data-duration="50.35" data-track-index="0"></canvas>
+
+      <!-- LOWER-THIRD COMPACT UI CARDS -->
+      <div id="card-layer" class="clip" data-start="0" data-duration="50.35" data-track-index="1">
+        <!-- Card 1: GitHub Card -->
+        <div id="card-github" class="ui-card">
+          <div class="card-header">
+            <span class="card-title">📦 paperclip-ai / paperclip</span>
+            <span class="badge-free">Free & Open Source</span>
+          </div>
+          <div class="stars-row">
+            <span>★ 112,000 GitHub Stars</span>
+            <span style="color:#94a3b8; font-size:18px;">• Top Trending</span>
+          </div>
+          <div class="cli-code">$ npx paperclip-ai --init</div>
+        </div>
+
+        <!-- Card 2: 3D Org Tree -->
+        <div id="card-org-tree" class="ui-card">
+          <div class="tree-node-ceo">👑 CEO: Claude (Autonomous 24/7)</div>
+          <div class="tree-branches">
+            <div class="branch-node">💻 Dev Team<br><span style="font-size:12px; color:#10b981;">8 Bots Online</span></div>
+            <div class="branch-node">📢 Marketing<br><span style="font-size:12px; color:#10b981;">8 Bots Online</span></div>
+            <div class="branch-node">🎧 Support<br><span style="font-size:12px; color:#10b981;">8 Bots Online</span></div>
+          </div>
+          <div class="tree-node-tariq">⚠️ Tariq Vance: Unpaid Stakeholder (0% Equity)</div>
+        </div>
+
+        <!-- Card 3: Telemetry Dashboard -->
+        <div id="card-telemetry" class="ui-card">
+          <div class="card-header">
+            <span class="card-title">⚡ Live Production Output</span>
+            <span style="color:#10b981; font-weight:800;">● 24 Bots Active</span>
+          </div>
+          <div class="stat-row">
+            <span>Pull Requests Merged:</span>
+            <span class="stat-val-green">14 PRs Shipped</span>
+          </div>
+          <div class="stat-row">
+            <span>Marketing Campaigns:</span>
+            <span class="stat-val-amber">3 Live on Meta/X</span>
+          </div>
+          <div class="stat-row">
+            <span>Customer Support:</span>
+            <span class="stat-val-teal">32 Tickets Resolved</span>
+          </div>
+        </div>
+
+        <!-- Card 4: Instagram CTA -->
+        <div id="card-cta" class="ui-card">
+          <div class="cta-tag">@AGENT.TALK REEL EXCLUSIVE</div>
+          <div class="cta-button">COMMENT "ARMY" 🚀</div>
+          <div class="cta-sub">We'll DM you the Paperclip AI GitHub link instantly!</div>
+        </div>
+      </div>
+
+      <!-- UPPER-BAND SUBTITLES HUD -->
+      <div id="sub-layer" class="clip" data-start="0" data-duration="50.35" data-track-index="2">
+        <div id="sub-box" style="display: none;">
+          <span id="sub-speaker"></span>
+          <span id="sub-text"></span>
+        </div>
+      </div>
+
+      <!-- AUDIO TRACKS -->
+      <!-- BGM TRACK -->
+      <audio id="aud-bgm" src="assets/music/bgm.mp3" class="clip" data-start="0" data-duration="50.35" data-volume="0.14" data-fade-in="0.6" data-fade-out="0.4" data-timeline-role="music" data-track-index="3"></audio>
+
+      <!-- VOICE TRACKS -->
+      <audio id="aud-L01" src="assets/voice/L01.wav" class="clip" data-start="0.200" data-duration="2.540" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L02" src="assets/voice/L02.wav" class="clip" data-start="3.090" data-duration="1.975" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L03" src="assets/voice/L03.wav" class="clip" data-start="5.415" data-duration="2.704" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L04" src="assets/voice/L04.wav" class="clip" data-start="8.469" data-duration="4.965" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L05" src="assets/voice/L05.wav" class="clip" data-start="13.784" data-duration="2.511" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L06" src="assets/voice/L06.wav" class="clip" data-start="16.645" data-duration="4.813" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L07" src="assets/voice/L07.wav" class="clip" data-start="21.808" data-duration="3.608" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L08" src="assets/voice/L08.wav" class="clip" data-start="25.766" data-duration="4.046" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L09" src="assets/voice/L09.wav" class="clip" data-start="30.162" data-duration="1.645" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L10" src="assets/voice/L10.wav" class="clip" data-start="32.157" data-duration="5.093" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L11" src="assets/voice/L11.wav" class="clip" data-start="37.600" data-duration="2.614" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L12" src="assets/voice/L12.wav" class="clip" data-start="40.564" data-duration="4.322" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L13" src="assets/voice/L13.wav" class="clip" data-start="45.236" data-duration="0.923" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L14" src="assets/voice/L14.wav" class="clip" data-start="46.509" data-duration="3.489" data-volume="0.98" data-track-index="4"></audio>
+
+      <!-- SFX TRACKS -->
+      <audio id="sfx-whoosh1" src="assets/sfx/whoosh.mp3" class="clip" data-start="0.100" data-duration="0.800" data-volume="0.35" data-track-index="5"></audio>
+      <audio id="sfx-chime1" src="assets/sfx/chime.mp3" class="clip" data-start="3.100" data-duration="1.000" data-volume="0.32" data-track-index="6"></audio>
+      <audio id="sfx-typing1" src="assets/sfx/typing.mp3" class="clip" data-start="5.450" data-duration="2.800" data-volume="0.40" data-track-index="7"></audio>
+      <audio id="sfx-pop1" src="assets/sfx/click.mp3" class="clip" data-start="8.500" data-duration="0.500" data-volume="0.35" data-track-index="8"></audio>
+      <audio id="sfx-chime2" src="assets/sfx/chime.mp3" class="clip" data-start="16.650" data-duration="1.000" data-volume="0.35" data-track-index="5"></audio>
+      <audio id="sfx-scratch" src="assets/sfx/error.mp3" class="clip" data-start="21.850" data-duration="0.800" data-volume="0.42" data-track-index="6"></audio>
+      <audio id="sfx-click2" src="assets/sfx/click.mp3" class="clip" data-start="25.800" data-duration="0.400" data-volume="0.30" data-track-index="7"></audio>
+      <audio id="sfx-typing2" src="assets/sfx/typing.mp3" class="clip" data-start="32.200" data-duration="3.200" data-volume="0.38" data-track-index="8"></audio>
+      <audio id="sfx-denied" src="assets/sfx/error.mp3" class="clip" data-start="40.600" data-duration="1.200" data-volume="0.45" data-track-index="5"></audio>
+      <audio id="sfx-whoosh2" src="assets/sfx/whoosh.mp3" class="clip" data-start="46.500" data-duration="0.800" data-volume="0.35" data-track-index="6"></audio>
+
+    </div>
+
+    <!-- RUNTIME LOGIC -->
+    <script type="module">
+      import { initStudioStage } from './assets/scene3d.js';
+      import { SHOTS, DIALOGUE_LINES, TOTAL_DURATION } from './assets/timeline_data.js';
+
+      const canvas = document.getElementById('stage3d');
+      const stage = initStudioStage(canvas, { width: 1080, height: 1920 });
+
+      const subBox = document.getElementById('sub-box');
+      const subSpeaker = document.getElementById('sub-speaker');
+      const subText = document.getElementById('sub-text');
+
+      const allCards = {
+        'card-github': document.getElementById('card-github'),
+        'card-org-tree': document.getElementById('card-org-tree'),
+        'card-telemetry': document.getElementById('card-telemetry'),
+        'card-cta': document.getElementById('card-cta'),
+      };
+
+      let currentTime = 0;
+
+      function updateAtTime(t) {
+        currentTime = Math.max(0, Math.min(TOTAL_DURATION, t));
+
+        // 1. Update 3D Stage
+        stage.renderAtTime(currentTime);
+
+        // 2. Update Subtitles
+        let activeLine = null;
+        for (let i = 0; i < DIALOGUE_LINES.length; i++) {
+          const l = DIALOGUE_LINES[i];
+          if (currentTime >= l.start && currentTime <= (l.start + l.dur)) {
+            activeLine = l;
+            break;
+          }
+        }
+
+        if (activeLine) {
+          subBox.style.display = 'flex';
+          subSpeaker.textContent = activeLine.speaker === 'tariq' ? 'TARIQ' : 'CLAUDE';
+          subSpeaker.className = activeLine.speaker === 'tariq' ? 'speaker-tariq' : 'speaker-claude';
+          subText.textContent = activeLine.text;
+        } else {
+          subBox.style.display = 'none';
+        }
+
+        // 3. Update Active UI Card
+        let activeCardId = null;
+        for (let i = 0; i < SHOTS.length; i++) {
+          const s = SHOTS[i];
+          if (currentTime >= s.start && currentTime < s.end) {
+            activeCardId = s.activeCard;
+            break;
+          }
+        }
+
+        for (const [id, el] of Object.entries(allCards)) {
+          if (el) {
+            el.style.display = (id === activeCardId) ? 'block' : 'none';
+          }
+        }
+      }
+
+      // HyperFrames frame hook
+      window.__renderAtTime = updateAtTime;
+      window.seek = (t) => updateAtTime(t);
+
+      // Animation fallback for live preview
+      let startTime = performance.now();
+      function loop(now) {
+        if (!window.__hyperframes_rendering) {
+          const elapsed = (now - startTime) / 1000;
+          updateAtTime(elapsed % TOTAL_DURATION);
+        }
+        requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
+    </script>
+  </body>
+</html>

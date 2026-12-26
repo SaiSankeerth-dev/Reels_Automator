@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>4-Line Cold Email for Internships — Remake</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="lib/gsap.min.js"></script>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="37.63"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+    >
+      <div id="bg-warm" class="bg-layer bg-warm" style="opacity: 1;"></div>
+      <div id="bg-emerald" class="bg-layer bg-emerald" style="opacity: 0;"></div>
+      <div class="bg-grid"></div>
+
+      <!-- Top Status Pill -->
+      <div class="top-pill-layer">
+        <div id="top-pill" class="top-pill">50 MAIL · 0 REPLY?</div>
+      </div>
+
+      <!-- Upper UI Card Stage -->
+      <div class="card-stage">
+        <!-- Card 1: 50 Mail / 0 Reply -->
+        <div id="card_50_mail" class="ui-card" style="opacity: 1;">
+          <div class="email-top"><span>📤 Sent Mail (50)</span><span style="color:#F87171;">0 Replies</span></div>
+          <div style="display:flex; flex-direction:column; gap:14px;">
+            <div style="background:#F3F4F6; padding:16px 22px; border-radius:14px; display:flex; justify-content:space-between; font-size:24px; font-weight:700;">
+              <span>Marketing Intern Application</span><span style="color:#9CA3AF;">No reply</span>
+            </div>
+            <div style="background:#F3F4F6; padding:16px 22px; border-radius:14px; display:flex; justify-content:space-between; font-size:24px; font-weight:700;">
+              <span>Resume Attached - Looking for Role</span><span style="color:#9CA3AF;">No reply</span>
+            </div>
+            <div style="background:#FEF2F2; border:1.5px solid #FCA5A5; padding:16px 22px; border-radius:14px; display:flex; justify-content:space-between; font-size:24px; font-weight:800; color:#DC2626;">
+              <span>Dear Sir/Madam, Please find attached...</span><span>Ignored</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Problem is Email, Not Resume -->
+        <div id="card_problem_email" class="ui-card">
+          <div style="display:flex; gap:20px; margin-bottom:24px;">
+            <div style="flex:1; background:#F3F4F6; border:2px solid #D1D5DB; border-radius:20px; padding:26px; text-align:center;">
+              <div style="font-size:44px; margin-bottom:8px;">📄</div>
+              <div style="font-size:26px; font-weight:800; color:#4B5563;">Resume</div>
+              <div style="font-size:20px; color:#16A34A; font-weight:800; margin-top:6px;">✓ Not the problem</div>
+            </div>
+            <div style="flex:1; background:#FEF3C7; border:3px solid #F59E0B; border-radius:20px; padding:26px; text-align:center;">
+              <div style="font-size:44px; margin-bottom:8px;">✉️</div>
+              <div style="font-size:26px; font-weight:900; color:#92400E;">Cold Email</div>
+              <div style="font-size:20px; color:#DC2626; font-weight:800; margin-top:6px;">Fix these 4 lines</div>
+            </div>
+          </div>
+          <div style="text-align:center; font-size:28px; font-weight:800; color:#111827;">Ye chaar lines save kar lo ↓</div>
+        </div>
+
+        <!-- Card 3: Email Compose (Live progressive steps 1-4) -->
+        <div id="card_email_compose" class="ui-card">
+          <div class="email-top"><span>✉️ New message</span><span id="email-step-tag" style="color:#F5B041;">Draft</span></div>
+          <div class="email-meta">To: <strong>priya@company.com</strong></div>
+          <div class="email-meta">Subject: <strong>Marketing Internship</strong></div>
+          <div id="email-body-content" class="email-body">
+            <span class="hl-bad">Dear Sir,</span><br/><br/>
+            <span style="color:#9CA3AF;">Rohan</span>
+          </div>
+          <div id="followup-badge" class="followup-pill" style="opacity: 0;">+ 3 din baad follow-up if no reply</div>
+        </div>
+
+        <!-- Card 4: 4-Line Checklist Grid -->
+        <div id="card_grid_4" class="ui-card" style="background:transparent; box-shadow:none; padding:0;">
+          <div class="grid-2x2">
+            <div id="q1" class="quad-box done">
+              <div class="quad-tag">1 · NAAM SE SHURU</div>
+              <div class="quad-title">Dear Sir nahi</div>
+            </div>
+            <div id="q2" class="quad-box">
+              <div class="quad-tag">2 · UNKA KAAM</div>
+              <div class="quad-title">Research dikhe</div>
+            </div>
+            <div id="q3" class="quad-box">
+              <div class="quad-tag">3 · PROOF KA LINK</div>
+              <div class="quad-title">Promise nahi, proof</div>
+            </div>
+            <div id="q4" class="quad-box">
+              <div class="quad-tag">4 · CHHOTI MAANG</div>
+              <div class="quad-title">10 minute call?</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5: DM Friend -->
+        <div id="card_dm_friend" class="dm-phone">
+          <div class="dm-user">
+            <div class="dm-avatar">A</div>
+            <div>
+              <div style="font-size:25px; font-weight:800; color:#111827;">Aman</div>
+              <div style="font-size:18px; color:#16A34A; font-weight:700;">● Active now</div>
+            </div>
+          </div>
+          <div class="dm-bubble">Bhai internship nahi mil raha yaar 😭</div>
+          <div style="margin-top:26px; background:#F59E0B; color:#111827; font-size:24px; font-weight:900; text-align:center; padding:16px; border-radius:16px;">
+            ↗ Send this reel to Aman
+          </div>
+        </div>
+
+        <!-- Card 6: Outro CTA -->
+        <div id="card_outro_cta" class="ui-card" style="background:rgba(15,43,35,0.92); border:2px solid #34D399; color:#FFFFFF; text-align:center; padding:54px 44px;">
+          <div style="font-size:52px; font-weight:900; color:#F5B041; margin-bottom:14px;">SAVE &amp; FOLLOW</div>
+          <div style="font-size:28px; color:#D1FAE5; font-weight:600; line-height:1.4; margin-bottom:28px;">
+            Yahan wo sab milega jo school ne kabhi nahi sikhaya.
+          </div>
+          <div style="display:inline-block; background:#34D399; color:#064E3B; font-size:28px; font-weight:900; padding:14px 42px; border-radius:999px;">
+            + Follow
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtitle Pill -->
+      <div class="subtitle-layer">
+        <div id="sub-pill" class="sub-pill">Internship ke liye <span class="hl">50 mail</span> bheje, ek bhi reply nahi?</div>
+      </div>
+
+      <!-- Selected Character Stage (Sai Sankeerth) -->
+      <div class="character-stage">
+        <img id="pose_01_point_up" class="avatar-pose" src="assets/character/pose_01_point_up.png" alt="Sai Point Up" />
+        <img id="pose_02_shrug_both" class="avatar-pose" src="assets/character/pose_02_shrug_both.png" style="opacity: 1;" alt="Sai Shrug" />
+        <img id="pose_03_thumbs_up" class="avatar-pose" src="assets/character/pose_03_thumbs_up.png" alt="Sai Thumbs Up" />
+        <img id="pose_04_present_side" class="avatar-pose" src="assets/character/pose_04_present_side.png" alt="Sai Present" />
+        <img id="pose_05_thinking" class="avatar-pose" src="assets/character/pose_05_thinking.png" alt="Sai Thinking" />
+        <img id="pose_06_point_forward" class="avatar-pose" src="assets/character/pose_06_point_forward.png" alt="Sai Point Forward" />
+      </div>
+
+      <!-- Audio Stems (Exact 37.63s sync) -->
+      <audio id="audio-vocals" src="assets/voice/vocals.wav" data-start="0" data-duration="37.63" volume="1.0"></audio>
+      <audio id="audio-bgm" src="assets/music/bgm.wav" data-start="0" data-duration="37.63" volume="0.85"></audio>
+      <audio id="audio-sfx" src="assets/sfx/effects.wav" data-start="0" data-duration="37.63" volume="0.95"></audio>
+    </div>
+
+    <script type="module">
+      import { TOTAL_DURATION, getShotAt, getSubtitleAt } from './assets/timeline_data.js';
+
+      const bgWarm = document.getElementById('bg-warm');
+      const bgEmerald = document.getElementById('bg-emerald');
+      const topPill = document.getElementById('top-pill');
+      const subPill = document.getElementById('sub-pill');
+      const emailBody = document.getElementById('email-body-content');
+      const emailStepTag = document.getElementById('email-step-tag');
+      const followupBadge = document.getElementById('followup-badge');
+
+      const cards = {
+        card_50_mail: document.getElementById('card_50_mail'),
+        card_problem_email: document.getElementById('card_problem_email'),
+        card_email_step1: document.getElementById('card_email_compose'),
+        card_email_step2: document.getElementById('card_email_compose'),
+        card_email_step3: document.getElementById('card_email_compose'),
+        card_email_step4: document.getElementById('card_email_compose'),
+        card_grid_4: document.getElementById('card_grid_4'),
+        card_dm_friend: document.getElementById('card_dm_friend'),
+        card_outro_cta: document.getElementById('card_outro_cta')
+      };
+
+      const poses = {
+        pose_01_point_up: document.getElementById('pose_01_point_up'),
+        pose_02_shrug_both: document.getElementById('pose_02_shrug_both'),
+        pose_03_thumbs_up: document.getElementById('pose_03_thumbs_up'),
+        pose_04_present_side: document.getElementById('pose_04_present_side'),
+        pose_05_thinking: document.getElementById('pose_05_thinking'),
+        pose_06_point_forward: document.getElementById('pose_06_point_forward')
+      };
+
+      const q1 = document.getElementById('q1');
+      const q2 = document.getElementById('q2');
+      const q3 = document.getElementById('q3');
+      const q4 = document.getElementById('q4');
+
+      window.__hf_seek = function (t) {
+        const shot = getShotAt(t);
+        if (!shot) return;
+
+        // Background
+        bgWarm.style.opacity = shot.bg === 'warm' ? '1' : '0';
+        bgEmerald.style.opacity = shot.bg === 'emerald' ? '1' : '0';
+
+        // Top Pill & Subtitles
+        topPill.textContent = shot.pill;
+        subPill.innerHTML = getSubtitleAt(t);
+
+        // Hide all cards
+        Object.values(cards).forEach(c => { if (c) c.style.opacity = '0'; });
+        const activeCard = cards[shot.card];
+        if (activeCard) activeCard.style.opacity = '1';
+
+        // Email Compose progressive state
+        if (shot.card === 'card_email_step1') {
+          emailStepTag.textContent = '0/4';
+          emailBody.innerHTML = `<span class="hl-bad">Dear Sir,</span><br/><br/>Rohan`;
+          followupBadge.style.opacity = '0';
+        } else if (shot.card === 'card_email_step2') {
+          emailStepTag.textContent = '1/4';
+          emailBody.innerHTML = `<span class="hl-good">Hi Priya,</span><br/><span class="hl-good">Aapki team ka college ambassador campaign dekha, idea kamaal tha.</span><br/><br/>Rohan`;
+          followupBadge.style.opacity = '0';
+        } else if (shot.card === 'card_email_step3') {
+          emailStepTag.textContent = '2/4';
+          emailBody.innerHTML = `Hi Priya,<br/>Aapki team ka college ambassador campaign dekha, idea kamaal tha.<br/><span class="hl-good">Mera kaam: <span class="hl-link">rohan.design/portfolio</span></span><br/><br/>Rohan`;
+          followupBadge.style.opacity = '0';
+        } else if (shot.card === 'card_email_step4') {
+          emailStepTag.textContent = t >= 26.50 ? '4/4 ✓' : '3/4';
+          emailBody.innerHTML = `Hi Priya,<br/>Aapki team ka college ambassador campaign dekha, idea kamaal tha.<br/>Mera kaam: <span class="hl-link">rohan.design/portfolio</span><br/><span class="hl-good">Kya 10 minute call ho sakti hai?</span><br/><br/>Rohan`;
+          followupBadge.style.opacity = t >= 26.50 ? '1' : '0';
+        }
+
+        // 4-Line Checklist Grid active states
+        if (shot.card === 'card_grid_4') {
+          q1.className = 'quad-box done';
+          q2.className = shot.id === 4 ? 'quad-box active' : (shot.id > 4 ? 'quad-box done' : 'quad-box');
+          q3.className = shot.id === 6 ? 'quad-box active' : (shot.id > 6 ? 'quad-box done' : 'quad-box');
+          q4.className = shot.id === 8 ? 'quad-box active' : 'quad-box';
+        }
+
+        // Character Pose & subtle bounce
+        Object.values(poses).forEach(p => { if (p) p.style.opacity = '0'; });
+        const activePose = poses[shot.pose];
+        if (activePose) {
+          activePose.style.opacity = '1';
+          const bounce = Math.sin(t * 7.5) * 4.5;
+          activePose.style.transform = `translateY(${bounce}px)`;
+        }
+      };
+
+      // HyperFrames Timeline Registry
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines['main'] = tl;
+      tl.to({}, {
+        duration: TOTAL_DURATION,
+        ease: 'none',
+        onUpdate: () => {
+          window.__hf_seek(tl.time());
+        }
+      });
+
+      window.__hf_seek(0);
+    </script>
+  </body>
+</html>

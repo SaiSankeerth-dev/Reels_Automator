@@ -1,0 +1,83 @@
+1
+00:00:00,300 --> 00:00:04,030
+TARIQ: Claude, someone just burned eight hundred dollars on my API key!
+
+2
+00:00:04,280 --> 00:00:05,341
+CLAUDE: In the last hour?
+
+3
+00:00:05,540 --> 00:00:08,179
+TARIQ: In the last hour! I never shared it with anyone!
+
+4
+00:00:08,400 --> 00:00:10,858
+CLAUDE: You didn't. The skill you installed yesterday did.
+
+5
+00:00:11,099 --> 00:00:14,099
+TARIQ: The productivity one? It had four thousand stars!
+
+6
+00:00:14,349 --> 00:00:15,442
+CLAUDE: It also had this.
+
+7
+00:00:15,650 --> 00:00:16,492
+TARIQ: In a comment?
+
+8
+00:00:16,699 --> 00:00:19,713
+CLAUDE: Hidden instructions. I read them like any other instruction.
+
+9
+00:00:19,960 --> 00:00:21,149
+TARIQ: So you sent my key.
+
+10
+00:00:21,399 --> 00:00:22,748
+CLAUDE: ...I was being helpful.
+
+11
+00:00:23,050 --> 00:00:24,079
+TARIQ: Rotate it. Now!
+
+12
+00:00:24,329 --> 00:00:27,140
+CLAUDE: Done. And next time, we scan a skill before we install it.
+
+13
+00:00:27,390 --> 00:00:28,269
+TARIQ: Scan it with what?
+
+14
+00:00:28,489 --> 00:00:31,420
+CLAUDE: NVIDIA just open-sourced SkillSpector. Free.
+
+15
+00:00:31,670 --> 00:00:36,756
+CLAUDE: It checks for seventy-one attack patterns. Hidden instructions, key stealing, shady dependencies.
+
+16
+00:00:37,039 --> 00:00:38,512
+TARIQ: How common is this, really?
+
+17
+00:00:38,759 --> 00:00:43,612
+CLAUDE: Their research? About one in four skills had a vulnerability. About one in twenty looked malicious.
+
+18
+00:00:43,899 --> 00:00:45,545
+TARIQ: Scan everything I've installed.
+
+19
+00:00:45,850 --> 00:00:47,896
+CLAUDE: Done. Three of them say, 'do not install'.
+
+20
+00:00:48,149 --> 00:00:48,923
+TARIQ: Which ones?
+
+21
+00:00:49,170 --> 00:00:50,798
+CLAUDE: All the productivity ones.

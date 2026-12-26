@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 49.6,
+  "tracks": [
+    {
+      "id": "bgm-track",
+      "type": "audio",
+      "clips": [
+        {
+          "id": "bgm",
+          "src": "assets/music/bgm.mp3",
+          "start": 0,
+          "duration": 49.6,
+          "volume": 0.45
+        }
+      ]
+    },
+    {
+      "id": "voice-track",
+      "type": "audio",
+      "clips": [
+        {
+          "id": "aud-L01",
+          "src": "assets/voice/L01.wav",
+          "start": 0.0,
+          "duration": 1.704,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L02",
+          "src": "assets/voice/L02.wav",
+          "start": 2.4,
+          "duration": 0.955,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L03",
+          "src": "assets/voice/L03.wav",
+          "start": 3.7,
+          "duration": 0.837,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L04",
+          "src": "assets/voice/L04.wav",
+          "start": 5.1,
+          "duration": 0.69,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L05",
+          "src": "assets/voice/L05.wav",
+          "start": 5.85,
+          "duration": 1.56,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L06",
+          "src": "assets/voice/L06.wav",
+          "start": 7.6,
+          "duration": 1.501,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L07",
+          "src": "assets/voice/L07.wav",
+          "start": 9.4,
+          "duration": 1.466,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L08",
+          "src": "assets/voice/L08.wav",
+          "start": 11.2,
+          "duration": 0.514,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L09",
+          "src": "assets/voice/L09.wav",
+          "start": 12.2,
+          "duration": 1.699,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L10",
+          "src": "assets/voice/L10.wav",
+          "start": 14.2,
+          "duration": 0.694,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L11",
+          "src": "assets/voice/L11.wav",
+          "start": 15.15,
+          "duration": 1.058,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L12",
+          "src": "assets/voice/L12.wav",
+          "start": 16.6,
+          "duration": 1.54,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L13",
+          "src": "assets/voice/L13.wav",
+          "start": 18.4,
+          "duration": 0.63,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L14",
+          "src": "assets/voice/L14.wav",
+          "start": 19.35,
+          "duration": 0.724,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L15",
+          "src": "assets/voice/L15.wav",
+          "start": 20.35,
+          "duration": 1.016,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L16",
+          "src": "assets/voice/L16.wav",
+          "start": 21.65,
+          "duration": 1.101,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L17",
+          "src": "assets/voice/L17.wav",
+          "start": 22.95,
+          "duration": 3.393,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L18",
+          "src": "assets/voice/L18.wav",
+          "start": 27.5,
+          "duration": 2.67,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L19",
+          "src": "assets/voice/L19.wav",
+          "start": 31.1,
+          "duration": 0.583,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L20",
+          "src": "assets/voice/L20.wav",
+          "start": 32.35,
+          "duration": 2.64,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L21",
+          "src": "assets/voice/L21.wav",
+          "start": 35.4,
+          "duration": 1.885,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L22",
+          "src": "assets/voice/L22.wav",
+          "start": 37.6,
+          "duration": 1.721,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L23",
+          "src": "assets/voice/L23.wav",
+          "start": 40.1,
+          "duration": 1.579,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L24",
+          "src": "assets/voice/L24.wav",
+          "start": 42.0,
+          "duration": 0.583,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L25",
+          "src": "assets/voice/L25.wav",
+          "start": 43.4,
+          "duration": 1.559,
+          "volume": 1.0
+        },
+        {
+          "id": "aud-L26",
+          "src": "assets/voice/L26.wav",
+          "start": 45.4,
+          "duration": 1.684,
+          "volume": 1.0
+        }
+      ]
+    }
+  ]
+}

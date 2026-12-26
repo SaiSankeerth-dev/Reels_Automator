@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+}
+
+body, html {
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: #070c18;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #f1f5f9;
+}
+
+#root {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: #070c18;
+}
+
+/* -------------------------------------------------------------
+   3D THREE.JS WEBGL STAGE (FULL SCREEN 1080 x 1920)
+------------------------------------------------------------- */
+#stage3d {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1080px;
+  height: 1920px;
+  z-index: 1;
+  display: block;
+}
+
+/* -------------------------------------------------------------
+   MOBILE-SAFE SUBTITLE HUD (y = 180 px)
+------------------------------------------------------------- */
+#subtitle-hud {
+  position: absolute;
+  top: 180px;
+  left: 54px;
+  width: 972px;
+  z-index: 50;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+}
+
+.sub-pill {
+  background: rgba(13, 17, 28, 0.85);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 24px;
+  padding: 16px 32px;
+  max-width: 920px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+}
+
+.speaker-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.spk-tariq {
+  background: rgba(56, 189, 248, 0.18);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.spk-claude {
+  background: rgba(224, 122, 95, 0.22);
+  color: #ff8a65;
+  border: 1px solid rgba(224, 122, 95, 0.45);
+}
+
+.sub-text {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #ffffff;
+  letter-spacing: -0.4px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+/* -------------------------------------------------------------
+   CLIMAX FLOATING SPINNER WIDGET (Shot 25 Climax, y = 1450 px)
+------------------------------------------------------------- */
+#spinner-widget {
+  position: absolute;
+  bottom: 240px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 44px;
+  background: rgba(13, 17, 28, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1.5px solid rgba(56, 189, 248, 0.45);
+  border-radius: 28px;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.65), 0 0 24px rgba(56, 189, 248, 0.25);
+  pointer-events: none;
+  opacity: 0;
+}
+
+#spinner-widget.visible {
+  opacity: 1;
+}
+
+.spinner-ring {
+  width: 72px;
+  height: 72px;
+  border: 6px solid rgba(56, 189, 248, 0.18);
+  border-top: 6px solid #38bdf8;
+  border-right: 6px solid #818cf8;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  box-shadow: 0 0 24px rgba(56, 189, 248, 0.45);
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.spinner-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 19px;
+  font-weight: 700;
+  color: #38bdf8;
+  letter-spacing: 1.5px;
+  text-shadow: 0 0 12px rgba(56, 189, 248, 0.5);
+}

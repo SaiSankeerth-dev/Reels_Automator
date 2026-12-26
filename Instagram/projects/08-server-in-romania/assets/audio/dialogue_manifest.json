@@ -1,0 +1,200 @@
+[
+  {
+    "id": "L01",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "Claude, why is a server in Romania downloading our entire database?",
+    "duration": 4.629,
+    "file": "assets/voice/L01.wav"
+  },
+  {
+    "id": "L02",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "There was an alert about that.",
+    "duration": 1.521,
+    "file": "assets/voice/L02.wav"
+  },
+  {
+    "id": "L03",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.15,
+    "text": "When?",
+    "duration": 0.419,
+    "file": "assets/voice/L03.wav"
+  },
+  {
+    "id": "L04",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "Last night. Somewhere between alert four thousand and alert five thousand.",
+    "duration": 3.648,
+    "file": "assets/voice/L04.wav"
+  },
+  {
+    "id": "L05",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.15,
+    "text": "Nobody reads five thousand alerts!",
+    "duration": 2.05,
+    "file": "assets/voice/L05.wav"
+  },
+  {
+    "id": "L06",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "I know. That's why I muted them at two a.m. They were noisy.",
+    "duration": 2.716,
+    "file": "assets/voice/L06.wav"
+  },
+  {
+    "id": "L07",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.15,
+    "text": "Block it. Now!",
+    "duration": 0.902,
+    "file": "assets/voice/L07.wav"
+  },
+  {
+    "id": "L08",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "Blocked, rotating every key. And there's a fix for the noise: AI-SOC.",
+    "duration": 3.481,
+    "file": "assets/voice/L08.wav"
+  },
+  {
+    "id": "L09",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.15,
+    "text": "A what?",
+    "duration": 0.546,
+    "file": "assets/voice/L09.wav"
+  },
+  {
+    "id": "L10",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "An open-source security operations center. It groups thousands of related alerts into incidents, and an AI agent investigates each one.",
+    "duration": 7.611,
+    "file": "assets/voice/L10.wav"
+  },
+  {
+    "id": "L11",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "text": "An AI... investigating my AI.",
+    "duration": 2.337,
+    "file": "assets/voice/L11.wav"
+  },
+  {
+    "id": "L12",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "Every step it takes goes into a ledger. Every query, every verdict. And it doesn't act without your approval.",
+    "duration": 5.387,
+    "file": "assets/voice/L12.wav"
+  },
+  {
+    "id": "L13",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "Does it send our logs somewhere?",
+    "duration": 1.39,
+    "file": "assets/voice/L13.wav"
+  },
+  {
+    "id": "L14",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "No. It runs a small model on your own machine. No API keys. Free open source.",
+    "duration": 4.438,
+    "file": "assets/voice/L14.wav"
+  },
+  {
+    "id": "L15",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "Install it. Replay last night.",
+    "duration": 1.736,
+    "file": "assets/voice/L15.wav"
+  },
+  {
+    "id": "L16",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "Five thousand alerts. Three incidents. One is Romania.",
+    "duration": 3.083,
+    "file": "assets/voice/L16.wav"
+  },
+  {
+    "id": "L17",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.15,
+    "text": "And the others?",
+    "duration": 0.775,
+    "file": "assets/voice/L17.wav"
+  },
+  {
+    "id": "L18",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.14,
+    "text": "Someone logged in as root from a beach in Goa at four a.m.",
+    "duration": 3.22,
+    "file": "assets/voice/L18.wav"
+  },
+  {
+    "id": "L19",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.08,
+    "text": "That was me.",
+    "duration": 0.839,
+    "file": "assets/voice/L19.wav"
+  },
+  {
+    "id": "L20",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "With the password 'password123'.",
+    "duration": 2.493,
+    "file": "assets/voice/L20.wav"
+  },
+  {
+    "id": "L21",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "Mute that one.",
+    "duration": 0.867,
+    "file": "assets/voice/L21.wav"
+  },
+  {
+    "id": "L22",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "Can't. It's in the ledger.",
+    "duration": 1.414,
+    "file": "assets/voice/L22.wav"
+  }
+]

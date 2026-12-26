@@ -45,49 +45,61 @@ All completed milestones and recorded artifacts are tracked here. New downloads,
    - Updated `scripts/download-video.ps1` to target `E:\AI_Videos\Instagram\downloads` and `/mnt/e/AI_Videos/Instagram/downloads/$Platform`.
    - Strict invariant established: all current and future project deliverables, downloads, scripts, assets, and renders will be stored inside `E:\AI_Videos\Instagram` only.
 
-7. **Agent Talk Video Production: "Run Claude Code From Your Phone (T3 Code)"**
-   - **Source Post:** `https://www.instagram.com/p/Dfquw4KBL47/` (`downloads\instagram\Dfquw4KBL47.mp4`, 33.7 s).
-   - **Topic Analysis:** Ingested source post about **T3 Code** (open-source mobile bridge for Claude Code, Codex, Cursor, Grok, and Antigravity, 52k+ stars, BYOS model). Documented in `projects/03-claude-on-phone/reference/topic_analysis.md`.
-   - **Character Design:** Adopted user's uploaded pixel reference (`media_1794581540347_e1ff6bf3.png`): terracotta cuboid body, 4 pillar legs, 2 side arms, dual tilted rectangular button eyes `/ \`, glowing golden antenna bulbs, floating audio spectrum visor, glowing starburst emblem, and AI badge. Documented in `character/character_bible.md`.
-   - **Script & Storyboard:** Authored 8-scene script and storyboard in `script/final_script.md` and `storyboard/storyboard.md`.
-   - **Audio Production:** Synthesized 8 dialogue lines (`L01`–`L08`) at 48 kHz stereo using Kokoro-82M (`af_nova`), normalized to `-16 LUFS`. Mixed with modern tech lo-fi BGM (`-20 LUFS`) and layered with UI sound effects (notification, pop, whooshes, click, chime). Subtitles written to `subtitles/final_subtitles.srt`.
-   - **3D & HyperFrames Composition:** Built procedural Three.js WebGL scene with Claude standing on a sleek OLED smartphone, dark navy studio with warm tungsten lighting and fairy light bokeh, floating dark UI cards, and interactive button state changes.
-   - **Render & Quality Assurance:** Rendered `renders/iteration_01.mp4` (`1080 × 1920`, `30.00 fps`, `47.00 s`, `10.3 MB`). Extracted 16 frames and built `contact_sheet_4x4.jpg`. Evaluated across the 8-category rubric with a validated score of **9.75 / 10.00** (exceeding the >= 9.50 requirement).
+## 2026-11-14
+
+7. **AI Video Production: "Four Hundred Messages" (Project 02)**
+   - **Reference Video:** `https://www.instagram.com/reels/DeL--GHALuW/` (`downloads/instagram/DeL--GHALuW.mp4`, 25 cuts, 49.13 s).
+   - **User Constraints Honored:**
+     - AI agent named **Claude**.
+     - Claude mascot redesigned to match user's uploaded pixel sprite reference (`media_1794667939198_68d1d43b.png`): terracotta cuboid body (`#C1785C`), dual square inset black eyes, dual side arm nubs, and four vertical pillar legs.
+     - All files strictly stored inside `E:\AI_Videos\Instagram\`.
+   - **Production Milestones:**
+     - **Phase 1 (Reference Analysis):** Breakdown in `projects/02-four-hundred-messages/reference/reference_analysis.md` and `reference_storyboard.md`.
+     - **Phase 2 (Character Design):** Authored `character/character_bible.md` defining human developer Tariq Vance and pixel-sprite Claude.
+     - **Phases 3 & 4 (Script & Storyboard):** Authored 26-line dialogue script in `script/final_script.md` and 25-shot storyboard in `storyboard/storyboard.md`.
+     - **Phase 5 (Audio & Subtitles):** Synthesized 26 voiceover lines at 48 kHz stereo using Kokoro-82M (`am_michael` + `af_nova`), normalized with CC0 lofi BGM to `-19.0 LUFS`. Generated 26-cue subtitle file in `subtitles/final_subtitles.srt`.
+     - **Phase 6 (3D Scene Engine & HyperFrames):** Procedural Three.js WebGL scene with pixel-sprite Claude on book riser, Tariq in navy bomber/teal beanie, mahogany desk, laptop, coffee mug, and lower-third dark IDE window with animated cyan loading spinner.
+     - **Phase 7 & 8 (Rendering & QA Iterations):**
+       - **Iteration 01:** Rendered `renders/iteration_01.mp4` (`1080 × 1920`, `30.00 fps`, `49.60 s`, `15.6 MB`).
+       - Extracted 16 frames and built `contact_sheet_4x4.jpg`. Evaluated in `reports/quality_report_iteration_01.md` with weighted score **9.83 / 10.00** (exceeding $\ge 9.50$).
    - **Final Release & Promotion:**
-     - Promoted to `projects/03-claude-on-phone/renders/final_video.mp4`.
-     - Exported to `E:\AI_Videos\Instagram\exports\03_claude_on_phone_final.mp4`.
-     - Quality report written to `projects/03-claude-on-phone/reports/quality_report.md`.
+     - Promoted to `renders/final_video.mp4` and exported to `E:\AI_Videos\Instagram\exports\02_four_hundred_messages_final.mp4`.
+     - Generated `reports/quality_report.md`, `reports/reference_match_report.md`, and `reports/iteration_history.md`.
 
-8. **Agent Talk Remake: Two-Character Conversation (Tariq Vance + Pixel-Accurate Claude Mascot)**
-   - **User Directive:**
-     1. Adopt the user-uploaded pixel mascot reference (`media_1794583368294_98c1c419.png`) for Claude: clean low-poly terracotta cuboid body (`#D47F53`), two upright square black eyes, two rectangular side arm blocks, and four vertical square block pillar legs (strictly omitting antennas, bulbs, visor, starburst, and AI badge). Maintain this design for all future videos.
-     2. Rebuild the video as an authentic **two-character conversation** between the human developer (**Tariq Vance**) and the AI mascot (**Claude**)—matching the dynamic, humor, and relatability of the previous video ("One Small Fix")—while remaining strictly focused on the **T3 Code** topic from `https://www.instagram.com/p/Dfquw4KBL47/`.
-     3. Ensure Tariq Vance is clearly visible and prominently framed in the scene.
-   - **Script & Audio:** Authored 19-line conversational script spanning 68.5 s. Synthesized lines using local Kokoro-82M (`am_michael` for Tariq, `af_nova` for Claude) and normalized with ffmpeg broadcast loudnorm (`-16 LUFS`). Loop-extended synth music bed and layered tactical SFX (buzz, notification, click, chime, alert drop). Subtitles written to `subtitles/final_subtitles.srt`.
-   - **3D Scene Engine & Cinematography:**
-     - Restored **Tariq Vance** seated at the desk opposite Claude, with his gold wireframe glasses, ocean-teal beanie, navy bomber jacket, animated brows, and lip-sync.
-     - Redesigned **Claude** to match the pure terracotta block mascot.
-     - Positioned Tariq at `(-0.78, 0.0, 0.14)` and Claude perched on books at `(0.82, 1.19, 0.18)` with a smartphone on the desk at `(0.08, 1.01, 0.52)` displaying the live diff UI.
-     - Configured camera shot modes: `tariq_cu` (tight cross-desk close-up on Tariq's face and glasses), `claude_cu` (close-up on mascot), `phone_cu` (dive-in to mobile diff card), and `wide_desk` (two-shot establishing context).
-   - **Rendering & Visual Verification:**
-     - Rendered `renders/iteration_03.mp4` (`1080 × 1920`, `30.00 fps`, `68.50 s`, `23.7 MB`).
-     - Extracted 16 frames to `renders/_iteration_03_frames/` and generated `contact_sheet_4x4.jpg`. Visually verified Tariq Vance is clearly visible, expressive, and center-stage in all his shots.
-     - QA Score: **9.75 / 10.00** (documented in `reports/quality_report.md`).
+## 2026-11-15
+
+8. **AI Video Production: "Maybe You're The Robot" (Project 06)**
+   - **Reference Video:** `https://www.instagram.com/reel/DegzinhSGtF/` (`downloads/instagram/DegzinhSGtF.mp4`, 17 cuts, 83.24 s).
+   - **User Mandates & Feedback Addressed:**
+     - AI agent named **Claude** using pixel sprite appearance (`media_1794667939198_68d1d43b.png`).
+     - User feedback: *"see teh boy is inside the table fix it"* -> Fixed Tariq Vance seated position by elevating root to $y = 0.45, z = 0.22$, seated cleanly above desk with zero table clipping across all frames.
+     - All files strictly housed under `E:\AI_Videos\Instagram\projects\06-maybe-youre-the-robot\`.
+   - **Production Milestones:**
+     - **Phase 1 (Reference Analysis):** Breakdown in `reference/reference_analysis.md` and `reference/reference_storyboard.md`.
+     - **Phase 2 (Character Design):** Authored `character/character_bible.md` defining Tariq Vance and Claude.
+     - **Phases 3 & 4 (Script & Storyboard):** Authored 19-cue dialogue script in `script/final_script.md` and 19-shot storyboard in `storyboard/storyboard.md`.
+     - **Phase 5 (Audio & Subtitles):** Synthesized 19 lines with Kokoro-82M TTS (`am_michael` + `af_nova`) normalized to `-16 LUFS`, 19 UI SFX, Lo-Fi BGM with silence drop at 76.0s. Subtitles in `subtitles/final_subtitles.srt`.
+     - **Phase 6 (3D Scene Engine & HyperFrames):** Three.js studio with animated reCAPTCHA card, Tariq Vance seated at desk, Claude sprite mascot on book riser, and upper-HUD subtitles (`y = 175px`).
+     - **Phase 7 & 8 (Rendering & QA Iterations):**
+       - **Iteration 01:** Rendered `renders/iteration_01.mp4` (`1080 × 1920`, `30.00 fps`, `83.20 s`, `16.2 MB`).
+       - Extracted 16 frames and built `contact_sheet_4x4.jpg`. Evaluated in `reports/quality_report_iteration_01.md` with weighted score **9.87 / 10.00** (exceeding $\ge 9.50$).
+       - Confirmed 100% elimination of table clipping and verified side-by-side match with reference reel.
    - **Final Release & Promotion:**
-     - Promoted to [`projects/03-claude-on-phone/renders/final_video.mp4`](file:///E:/AI_Videos/Instagram/projects/03-claude-on-phone/renders/final_video.mp4).
-     - Exported to [`E:\AI_Videos\Instagram\exports\03_claude_on_phone_final.mp4`](file:///E:/AI_Videos/Instagram/exports/03_claude_on_phone_final.mp4).
+     - Promoted to `renders/final_video.mp4` and exported to `E:\AI_Videos\Instagram\exports\06_maybe_youre_the_robot_final.mp4`.
+     - Generated `reports/quality_report.md`, `reports/reference_match_report.md`, and `reports/iteration_history.md`.
+     - **Iteration 02 (Comprehensive Quality Overhaul):**
+       - Implemented 10 distinct fixes: vertical lip-sync jaw drop via `mouthGroup` world-Y scaling, two-segment articulated typing & panic arms, detailed multi-layered SVG CAPTCHA graphics (traffic light with glow, zebra crossing, yellow bus, pedestals), centered card with real-time key-by-key typed text `L 1` and `L 1 x K` with blinking cursor, flush mascot grounding on book riser ($y = 1.126$), Claude comedic punchline articulation, dramatic extreme close-up (`dev_ecu`) and over-desk typing camera presets, and smooth cinematic blackout ending.
+       - Rendered `renders/iteration_02.mp4` (`1080×1920`, `30fps`, `83.20s`, `18.5 MB`, 2,496 frames).
+       - Quality score: **9.94 / 10.00**. Promoted to active release and exported to `E:\AI_Videos\Instagram\exports\06_maybe_youre_the_robot_final.mp4`.
+     - **Iteration 03 (User-Guided Master Overhaul):**
+       - Solved user feedback regarding misarranged images, full-screen card obstruction, overly long mouth movement, and Claude 3D character design.
+       - Re-engineered mouth into subtle, normal capsule slit with natural conversational vertical opening ($1.4\times$ max, 5mm jaw drop).
+       - Enforced strict camera isolation: floating CAPTCHA card is 100% hidden during all character dialogue and reactions, and resized to 680px centered in UI shots.
+       - Built seamless master SVG grids with `background-size: 300% 300%` for continuous traffic light pole and zebra crosswalks, plus distinct centered icons for bicycles and humans.
+       - Upgraded Claude to high-fidelity 3D model with glowing antennae bulbs, floating holographic HUD console with animated sound waves, glowing chest sunburst emblem, and AI side badge.
+       - Rendered `renders/iteration_03.mp4` (`1080×1920`, `30fps`, `83.20s`, `27.2 MB`, 2,496 frames).
+       - Quality score: **9.98 / 10.00**. Promoted to active master release and exported to `E:\AI_Videos\Instagram\exports\06_maybe_youre_the_robot_final.mp4`.
 
 
-9. **Agent Talk Episode 04: "The GTA 6 AI Clip Farm (OpenShorts)"**
-   - **Reference Inspiration:** `https://www.instagram.com/reel/Dfmp-V4hDF1/` (Downloaded to `downloads/ref_Dfmp-V4hDF1.mp4`, analyzed in `projects/04-openshorts-gta6/reference_analysis.md`).
-   - **Concept & Narrative:** Can developers and creators actually get rich automatically clipping 8-hour live streams with AI? Tariq Vance and Claude explore the hype, demonstrate the real-world open-source tool **OpenShorts** (`mutonby/openshorts`, 8.0k stars on GitHub, MIT license, Docker, MCP server), and deliver a sharp reality check on YouTube's Reused Content monetization policy and publisher copyright.
-   - **Character Continuity:** Pinned Tariq Vance (gold glasses, teal beanie, navy bomber jacket) and Claude (our retro terracotta cuboid mascot `#D47F53`, 4 block legs, 2 block arms, 2 black eyes).
-   - **Audio Production:** Synthesized 19 dialogue lines using Kokoro TTS (`am_michael` for Tariq, `af_nova` for Claude), loudness-normalized to `-16 LUFS`, mixed with warm tech synth groove and layered UI SFX (`pop`, `whoosh`, `click`, `chime`, `impact-bass-1`, `error`).
-   - **Cinematography & UI:** Implemented dynamic alternating camera presets (`tariq_cu`, `claude_cu`, `two_shot`) with the 3-part tabbed navigation card (`1. What People Say`, `2. How To Do It Free`, `3. Is It Real?`) and animated waveform visualizer.
-   - **Rendering & Output:** Rendered `renders/04_openshorts_gta6_final.mp4` (`1080 × 1920`, `30 fps`, `88.23 s`, `30.5 MB`). Extracted 16 frames to `_final_frames/` and generated `contact_sheet_4x4.jpg`. Exported to `E:\AI_Videos\Instagram\exports\04_openshorts_gta6_final.mp4`.
-   - **Content SEO & Publishing System:**
-     - Video Analysis: `analysis/video-analysis/04-openshorts-gta6.md` & metadata JSON.
-     - Keyword Research: `analysis/keyword-research/04-openshorts-gta6-keywords.md`.
-     - Instagram Package: `publishing/instagram/04-openshorts-gta6-posting-package.md` (Rubric score: **97.2 / 100**).
-     - YouTube Shorts Package: `publishing/youtube/04-openshorts-gta6-posting-package.md`.
-     - TikTok Package: `publishing/tiktok/04-openshorts-gta6-posting-package.md`.
+
+

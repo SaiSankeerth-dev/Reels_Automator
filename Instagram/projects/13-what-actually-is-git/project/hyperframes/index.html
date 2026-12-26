@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>What Actually Is Git?</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="lib/gsap.min.js"></script>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="45.60"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+    >
+      <!-- 3D WEBGL STAGE -->
+      <canvas id="stage3d" width="1080" height="1920" class="clip" data-start="0" data-duration="45.60" data-track-index="0" data-layout-allow-occlusion="true"></canvas>
+
+      <!-- COZY STUDIO VIGNETTE -->
+      <div id="vignette-layer" class="clip" data-start="0" data-duration="45.60" data-track-index="1" data-layout-allow-overlap="true" data-layout-allow-occlusion="true"></div>
+
+      <!-- FIX 1: FRAME 1 HOOK BANNER (0.00s - 3.65s) -->
+      <div id="hook-banner" class="clip" data-start="0" data-duration="3.65" data-track-index="2" data-layout-allow-overlap="true">
+        <div class="hook-card">
+          <div class="hook-title">"What actually is Git?"</div>
+          <div class="hook-sub">4 apps shipped. 300 commits. No idea.</div>
+        </div>
+      </div>
+
+      <!-- GREAT QUESTION TITLE CARD (37.85s - 40.05s) -->
+      <div id="finale-title" class="clip" data-start="37.85" data-duration="2.20" data-track-index="2" data-layout-allow-overlap="true">
+        <h1>Great question!</h1>
+      </div>
+
+      <!-- FIX 2 & FIX 3: KEYWORD CTA ENDCARD (40.05s - 45.60s) -->
+      <div id="cta-endcard" class="clip" data-start="40.05" data-duration="5.55" data-track-index="2" data-layout-allow-overlap="true">
+        <div class="cta-card">
+          <div class="cta-keyword">Comment <span class="kw-pill">GIT</span></div>
+          <div class="cta-tease">Part 2 tomorrow 👀</div>
+        </div>
+      </div>
+
+      <!-- MOBILE-SAFE SUBTITLES HUD -->
+      <div id="sub-layer" class="clip" data-start="0" data-duration="45.60" data-track-index="3" data-layout-allow-overlap="true">
+        <div id="sub-box" style="display: none;">
+          <span id="sub-speaker"></span>
+          <span id="sub-text"></span>
+        </div>
+      </div>
+
+      <!-- BACKGROUND MUSIC (CC0 Midnight Lofi Pad ducked softly) -->
+      <audio id="aud-bgm" src="assets/music/bgm_lofi.mp3" class="clip" data-start="0" data-duration="45.60" data-volume="0.11" data-fade-in="0.5" data-fade-out="0.8" data-timeline-role="music" data-track-index="4"></audio>
+
+      <!-- VOICE TRACKS (19 lines, 48kHz stereo, -16 LUFS) -->
+      <audio id="aud-L01" src="assets/voice/L01.wav" class="clip" data-start="0.250" data-duration="3.097" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L02" src="assets/voice/L02.wav" class="clip" data-start="3.800" data-duration="2.276" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L03" src="assets/voice/L03.wav" class="clip" data-start="6.450" data-duration="1.827" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L04" src="assets/voice/L04.wav" class="clip" data-start="8.700" data-duration="2.013" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L05" src="assets/voice/L05.wav" class="clip" data-start="11.150" data-duration="1.916" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L06" src="assets/voice/L06.wav" class="clip" data-start="13.500" data-duration="2.091" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L07" src="assets/voice/L07.wav" class="clip" data-start="16.000" data-duration="1.069" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L08" src="assets/voice/L08.wav" class="clip" data-start="17.450" data-duration="1.550" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L09" src="assets/voice/L09.wav" class="clip" data-start="19.450" data-duration="1.313" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L10" src="assets/voice/L10.wav" class="clip" data-start="21.300" data-duration="1.828" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L11" src="assets/voice/L11.wav" class="clip" data-start="23.550" data-duration="1.522" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L12" src="assets/voice/L12.wav" class="clip" data-start="26.400" data-duration="2.607" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L13" src="assets/voice/L13.wav" class="clip" data-start="29.450" data-duration="2.266" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L14" src="assets/voice/L14.wav" class="clip" data-start="32.100" data-duration="0.533" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L15" src="assets/voice/L15.wav" class="clip" data-start="33.050" data-duration="2.168" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L16" src="assets/voice/L16.wav" class="clip" data-start="35.600" data-duration="2.168" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L17" src="assets/voice/L17.wav" class="clip" data-start="38.100" data-duration="1.476" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L18" src="assets/voice/L18.wav" class="clip" data-start="40.200" data-duration="3.294" data-volume="0.98" data-track-index="5"></audio>
+      <audio id="aud-L19" src="assets/voice/L19.wav" class="clip" data-start="43.800" data-duration="0.753" data-volume="0.98" data-track-index="5"></audio>
+
+      <!-- DESIGNED SFX TRACKS -->
+      <audio id="sfx-key1" src="assets/sfx/click-soft.mp3" class="clip" data-start="0.12" data-duration="0.35" data-volume="0.28" data-track-index="6"></audio>
+      <audio id="sfx-chime1" src="assets/sfx/chime.mp3" class="clip" data-start="3.72" data-duration="0.80" data-volume="0.24" data-track-index="7"></audio>
+      <audio id="sfx-whoosh1" src="assets/sfx/whoosh-short.mp3" class="clip" data-start="6.35" data-duration="0.45" data-volume="0.22" data-track-index="6"></audio>
+      <audio id="sfx-keypress" src="assets/sfx/key-press.mp3" class="clip" data-start="9.82" data-duration="0.40" data-volume="0.32" data-track-index="7"></audio>
+      <audio id="sfx-pop1" src="assets/sfx/pop.mp3" class="clip" data-start="17.40" data-duration="0.40" data-volume="0.30" data-track-index="6"></audio>
+      <audio id="sfx-blip1" src="assets/sfx/glitch-1.mp3" class="clip" data-start="19.28" data-duration="0.45" data-volume="0.24" data-track-index="7"></audio>
+      <audio id="sfx-err1" src="assets/sfx/impact-bass-2.mp3" class="clip" data-start="23.50" data-duration="0.60" data-volume="0.28" data-track-index="6"></audio>
+      <audio id="sfx-click2" src="assets/sfx/click.mp3" class="clip" data-start="33.00" data-duration="0.35" data-volume="0.24" data-track-index="7"></audio>
+      <audio id="sfx-sparkle" src="assets/sfx/sparkle.mp3" class="clip" data-start="38.05" data-duration="1.50" data-volume="0.36" data-track-index="6"></audio>
+      <audio id="sfx-pop2" src="assets/sfx/notification.mp3" class="clip" data-start="40.05" data-duration="0.70" data-volume="0.32" data-track-index="7"></audio>
+    </div>
+
+    <script type="module">
+      import { initStudioStage } from './assets/scene3d.js';
+      import { SHOTS, DIALOGUE_LINES, TOTAL_DURATION, getShotAt } from './assets/timeline_data.js';
+
+      const canvas = document.getElementById('stage3d');
+      const stage = initStudioStage(canvas, { width: 1080, height: 1920 });
+
+      const subLayer = document.getElementById('sub-layer');
+      const subBox = document.getElementById('sub-box');
+      const subSpeaker = document.getElementById('sub-speaker');
+      const subText = document.getElementById('sub-text');
+      const hookBanner = document.getElementById('hook-banner');
+      const finaleTitle = document.getElementById('finale-title');
+      const ctaEndcard = document.getElementById('cta-endcard');
+
+      function updateAtTime(t) {
+        const currentTime = Math.max(0, Math.min(TOTAL_DURATION, t));
+
+        // 1. Update 3D WebGL Stage
+        stage.renderAtTime(currentTime);
+
+        // 2. Hook Banner visibility (0.00s - 3.65s, visible on Frame 0 immediately!)
+        if (currentTime < 3.65) {
+          const fadeOut = currentTime > 3.40 ? Math.max(0, 1 - (currentTime - 3.40) / 0.25) : 1;
+          hookBanner.style.opacity = String(fadeOut);
+        } else {
+          hookBanner.style.opacity = '0';
+        }
+
+        // 3. Subtitle vertical lane routing (Zero overlap with Hook Banner OR Wide IDE UI!)
+        const shot = getShotAt(currentTime);
+        const isWide = shot.cam === 'wide_stage' || shot.cam === 'wide_branches_ui' || shot.cam === 'ending_wide';
+        if (currentTime < 3.65) {
+          subLayer.classList.add('sub-below-hook');
+          subLayer.classList.remove('sub-bottom-safe');
+        } else if (isWide) {
+          subLayer.classList.remove('sub-below-hook');
+          subLayer.classList.add('sub-bottom-safe');
+        } else {
+          subLayer.classList.remove('sub-below-hook');
+          subLayer.classList.remove('sub-bottom-safe');
+        }
+
+        // 4. Active Subtitle Pill
+        let activeLine = null;
+        for (let i = 0; i < DIALOGUE_LINES.length; i++) {
+          const l = DIALOGUE_LINES[i];
+          if (currentTime >= l.start && currentTime <= (l.start + l.duration + 0.14)) {
+            activeLine = l;
+            break;
+          }
+        }
+
+        if (activeLine) {
+          subBox.style.display = 'inline-flex';
+          subSpeaker.textContent = activeLine.speaker === 'tariq' ? 'TARIQ' : 'CLAUDE';
+          subSpeaker.className = activeLine.speaker === 'tariq' ? 'speaker-tariq' : 'speaker-claude';
+          subText.textContent = activeLine.text;
+        } else {
+          subBox.style.display = 'none';
+        }
+
+        // 5. "Great question!" Title (37.85s - 40.05s)
+        if (currentTime >= 37.85 && currentTime < 40.05) {
+          const prog = Math.min(1, (currentTime - 37.85) / 0.30);
+          const easeOut = 1 - Math.pow(1 - prog, 3);
+          finaleTitle.style.opacity = String(easeOut);
+          finaleTitle.style.transform = `scale(${0.90 + 0.10 * easeOut}) translateY(${(1 - easeOut) * 16}px)`;
+        } else {
+          finaleTitle.style.opacity = '0';
+        }
+
+        // 6. Keyword CTA Endcard ("Comment GIT / Part 2 tomorrow 👀": 40.05s - 45.60s)
+        if (currentTime >= 40.05) {
+          const prog = Math.min(1, (currentTime - 40.05) / 0.30);
+          const easeOut = 1 - Math.pow(1 - prog, 3);
+          ctaEndcard.style.opacity = String(easeOut);
+          ctaEndcard.style.transform = `translateY(${(1 - easeOut) * 14}px) scale(${0.94 + 0.06 * easeOut})`;
+        } else {
+          ctaEndcard.style.opacity = '0';
+        }
+      }
+
+      window.__timelines = window.__timelines || {};
+      const clock = { t: 0 };
+      const mainTl = gsap.timeline({ paused: true });
+      mainTl.to(
+        clock,
+        {
+          t: TOTAL_DURATION,
+          duration: TOTAL_DURATION,
+          ease: 'none',
+          onUpdate: () => updateAtTime(clock.t),
+        },
+        0
+      );
+      window.__timelines['main'] = mainTl;
+
+      window.__renderAtTime = updateAtTime;
+      window.seek = (t) => updateAtTime(t);
+      window.addEventListener('hf-seek', (e) => {
+        if (e && e.detail && typeof e.detail.time === 'number') {
+          updateAtTime(e.detail.time);
+        }
+      });
+
+      updateAtTime(0);
+    </script>
+  </body>
+</html>

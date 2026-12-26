@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>How Your Phone Screen Feels Your Finger — Viral Remake</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="lib/gsap.min.js"></script>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="84.50"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+    >
+      <!-- Full-bleed 3D / Macro Image Stage -->
+      <div class="media-stage">
+        <img id="img_01" class="scene-img" src="assets/images/img_01_finger_vs_pen.jpg" style="opacity: 1;" alt="Finger vs Pen" />
+        <img id="img_02" class="scene-img" src="assets/images/img_02_winter_call_glove.jpg" alt="Winter Glove Call" />
+        <img id="img_03" class="scene-img" src="assets/images/img_03_ito_grid_macro.jpg" alt="ITO Wire Grid" />
+        <img id="img_04" class="scene-img" src="assets/images/img_04_salty_water_finger.jpg" alt="Conductive Finger" />
+        <img id="img_05" class="scene-img" src="assets/images/img_05_pinch_zoom.jpg" alt="Pinch to Zoom" />
+        <img id="img_06" class="scene-img" src="assets/images/img_06_rain_water_drop.jpg" alt="Rain Drop" />
+        <img id="img_07" class="scene-img" src="assets/images/img_07_conductive_glove_thread.jpg" alt="Conductive Thread" />
+        <img id="img_08" class="scene-img" src="assets/images/img_08_charge_dip_1pf.jpg" alt="1 pF Charge Dip" />
+      </div>
+
+      <div class="vignette-top"></div>
+      <div class="vignette-bottom"></div>
+
+      <!-- Outro Follow & Share Screen -->
+      <div id="outro-layer" class="outro-layer">
+        <div style="width:150px; height:150px; border-radius:50%; background:linear-gradient(135deg, #FBBF24, #F59E0B); display:flex; align-items:center; justify-content:center; font-size:70px; margin-bottom:32px; box-shadow:0 0 60px rgba(251,191,36,0.5);">⚡</div>
+        <div style="font-size:58px; font-weight:900; color:#FFFFFF; margin-bottom:20px;">@saisankeerth</div>
+        <div style="font-size:34px; color:#CBD5E1; line-height:1.4; max-width:780px; margin-bottom:46px;">
+          Send this to someone whose phone never works with wet hands.
+        </div>
+        <div style="display:flex; gap:24px;">
+          <div style="padding:22px 58px; border-radius:999px; background:#3B82F6; color:#FFFFFF; font-size:32px; font-weight:900; box-shadow:0 0 34px rgba(59,130,246,0.55);">+ Follow</div>
+          <div style="padding:22px 52px; border-radius:999px; background:rgba(255,255,255,0.12); border:2px solid #FDE68A; color:#FDE68A; font-size:32px; font-weight:900;">↗ Share Reel</div>
+        </div>
+      </div>
+
+      <!-- Top Topic Pill -->
+      <div class="top-pill-layer">
+        <div id="top-pill" class="top-pill">HOOK · LIGHTEST BRUSH</div>
+      </div>
+
+      <!-- Editorial Word-Highlighted Subtitles -->
+      <div class="subtitle-layer">
+        <div id="sub-pill" class="sub-pill">Your phone screen reacts to the <span class="hl">lightest brush</span> of your finger,</div>
+      </div>
+
+      <!-- Live Capacitive HUD Readout -->
+      <div class="hud-box">
+        <div id="hud-val" class="hud-val">ΔC</div>
+        <div id="hud-tag" class="hud-tag">FINGER REACTS</div>
+      </div>
+
+      <!-- Bottom Brand Footer -->
+      <div class="brand-footer">
+        <div class="brand-dot"></div>
+        <div class="brand-text">SAI SANKEERTH · TECH EXPLAINED</div>
+      </div>
+
+      <!-- Selected 2D Pop-Art Character (Sai Sankeerth) -->
+      <div class="character-stage">
+        <img id="pose_01_point_up" class="avatar-pose" src="assets/character/pose_01_point_up.png" alt="Sai Point Up" />
+        <img id="pose_02_shrug_both" class="avatar-pose" src="assets/character/pose_02_shrug_both.png" style="opacity: 1;" alt="Sai Shrug" />
+        <img id="pose_03_thumbs_up" class="avatar-pose" src="assets/character/pose_03_thumbs_up.png" alt="Sai Thumbs Up" />
+        <img id="pose_04_present_side" class="avatar-pose" src="assets/character/pose_04_present_side.png" alt="Sai Present" />
+        <img id="pose_05_thinking" class="avatar-pose" src="assets/character/pose_05_thinking.png" alt="Sai Thinking" />
+        <img id="pose_06_point_forward" class="avatar-pose" src="assets/character/pose_06_point_forward.png" alt="Sai Point Forward" />
+      </div>
+
+      <!-- Audio Stems (Exact 84.50s Sync) -->
+      <audio id="audio-vocals" src="assets/voice/vocals.wav" data-start="0" data-duration="84.50" volume="1.0"></audio>
+      <audio id="audio-bgm" src="assets/music/bgm.wav" data-start="0" data-duration="84.50" volume="0.80"></audio>
+      <audio id="audio-sfx" src="assets/sfx/effects.wav" data-start="0" data-duration="84.50" volume="0.90"></audio>
+    </div>
+
+    <script type="module">
+      import { TOTAL_DURATION, getBeatAt } from './assets/timeline_data.js';
+
+      const topPill = document.getElementById('top-pill');
+      const subPill = document.getElementById('sub-pill');
+      const hudVal = document.getElementById('hud-val');
+      const hudTag = document.getElementById('hud-tag');
+      const outroLayer = document.getElementById('outro-layer');
+
+      const imgs = {
+        img_01: document.getElementById('img_01'),
+        img_02: document.getElementById('img_02'),
+        img_03: document.getElementById('img_03'),
+        img_04: document.getElementById('img_04'),
+        img_05: document.getElementById('img_05'),
+        img_06: document.getElementById('img_06'),
+        img_07: document.getElementById('img_07'),
+        img_08: document.getElementById('img_08')
+      };
+
+      const poses = {
+        pose_01_point_up: document.getElementById('pose_01_point_up'),
+        pose_02_shrug_both: document.getElementById('pose_02_shrug_both'),
+        pose_03_thumbs_up: document.getElementById('pose_03_thumbs_up'),
+        pose_04_present_side: document.getElementById('pose_04_present_side'),
+        pose_05_thinking: document.getElementById('pose_05_thinking'),
+        pose_06_point_forward: document.getElementById('pose_06_point_forward')
+      };
+
+      window.__hf_seek = function (t) {
+        const beat = getBeatAt(t);
+        if (!beat) return;
+
+        const dur = Math.max(0.01, beat.end - beat.start);
+        const progress = Math.min(1, Math.max(0, (t - beat.start) / dur));
+        // Subtle punch-in pop on first 0.25s of each beat
+        const beatAge = t - beat.start;
+        const punch = beatAge < 0.22 ? 1 + (1 - beatAge / 0.22) * 0.035 : 1;
+
+        topPill.textContent = beat.pill;
+        subPill.innerHTML = beat.sub;
+        hudVal.textContent = beat.hudVal;
+        hudTag.textContent = beat.hudTag;
+
+        // Image / Outro Routing with Smooth Ken Burns
+        Object.values(imgs).forEach(el => { if (el) el.style.opacity = '0'; });
+        if (beat.img === 'outro') {
+          outroLayer.style.opacity = '1';
+        } else {
+          outroLayer.style.opacity = '0';
+          const activeImg = imgs[beat.img];
+          if (activeImg) {
+            activeImg.style.opacity = '1';
+            const scale = (beat.zoomFrom + (beat.zoomTo - beat.zoomFrom) * progress) * punch;
+            const px = beat.panX * progress;
+            const py = beat.panY * progress;
+            activeImg.style.transform = `translate(${px.toFixed(1)}px, ${py.toFixed(1)}px) scale(${scale.toFixed(4)})`;
+          }
+        }
+
+        // Character Pose & subtle floating motion
+        Object.values(poses).forEach(p => { if (p) p.style.opacity = '0'; });
+        const activePose = poses[beat.pose];
+        if (activePose) {
+          activePose.style.opacity = '1';
+          const bounce = Math.sin(t * 6.5) * 4.5;
+          activePose.style.transform = `translateY(${bounce.toFixed(1)}px)`;
+        }
+      };
+
+      // HyperFrames Timeline Registry
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines['main'] = tl;
+      tl.to({}, {
+        duration: TOTAL_DURATION,
+        ease: 'none',
+        onUpdate: () => {
+          window.__hf_seek(tl.time());
+        }
+      });
+
+      window.__hf_seek(0);
+    </script>
+  </body>
+</html>

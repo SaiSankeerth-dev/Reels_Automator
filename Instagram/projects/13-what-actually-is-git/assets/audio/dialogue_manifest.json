@@ -1,0 +1,173 @@
+[
+  {
+    "id": "L01",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.08,
+    "text": "Claude... promise you won't laugh. What actually is Git?",
+    "duration": 3.097,
+    "file": "assets/voice/L01.wav"
+  },
+  {
+    "id": "L02",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "Tariq, you have four production apps live.",
+    "duration": 2.276,
+    "file": "assets/voice/L02.wav"
+  },
+  {
+    "id": "L03",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.15,
+    "text": "Yeah, and over three hundred commits!",
+    "duration": 1.827,
+    "file": "assets/voice/L03.wav"
+  },
+  {
+    "id": "L04",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.13,
+    "text": "I wrote those. You just typed 'fix'.",
+    "duration": 2.013,
+    "file": "assets/voice/L04.wav"
+  },
+  {
+    "id": "L05",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "Okay, fine. Then what's a branch?",
+    "duration": 1.916,
+    "file": "assets/voice/L05.wav"
+  },
+  {
+    "id": "L06",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "A safe timeline so you don't wreck main.",
+    "duration": 2.091,
+    "file": "assets/voice/L06.wav"
+  },
+  {
+    "id": "L07",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.15,
+    "text": "Why would I have one?",
+    "duration": 1.069,
+    "file": "assets/voice/L07.wav"
+  },
+  {
+    "id": "L08",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.14,
+    "text": "You currently have thirty-one.",
+    "duration": 1.55,
+    "file": "assets/voice/L08.wav"
+  },
+  {
+    "id": "L09",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "Okay. What's localhost?",
+    "duration": 1.313,
+    "file": "assets/voice/L09.wav"
+  },
+  {
+    "id": "L10",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.14,
+    "text": "It's literally your own laptop.",
+    "duration": 1.828,
+    "file": "assets/voice/L10.wav"
+  },
+  {
+    "id": "L11",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.08,
+    "text": "Wait... I thought that was you.",
+    "duration": 1.522,
+    "file": "assets/voice/L11.wav"
+  },
+  {
+    "id": "L12",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "Everyone online thinks I'm a senior engineer.",
+    "duration": 2.607,
+    "file": "assets/voice/L12.wav"
+  },
+  {
+    "id": "L13",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "Honestly, you ship faster than most of them.",
+    "duration": 2.266,
+    "file": "assets/voice/L13.wav"
+  },
+  {
+    "id": "L14",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.16,
+    "text": "Really?",
+    "duration": 0.533,
+    "file": "assets/voice/L14.wav"
+  },
+  {
+    "id": "L15",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.14,
+    "text": "Half of them are still arguing in the docs.",
+    "duration": 2.168,
+    "file": "assets/voice/L15.wav"
+  },
+  {
+    "id": "L16",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.08,
+    "text": "Alright. Explain Git... quietly.",
+    "duration": 2.168,
+    "file": "assets/voice/L16.wav"
+  },
+  {
+    "id": "L17",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.08,
+    "text": "Okay. Great question!",
+    "duration": 1.476,
+    "file": "assets/voice/L17.wav"
+  },
+  {
+    "id": "L18",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.1,
+    "text": "Comment GIT and I'll explain it to him. Slowly.",
+    "duration": 3.294,
+    "file": "assets/voice/L18.wav"
+  },
+  {
+    "id": "L19",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 0.96,
+    "text": "...slowly?",
+    "duration": 0.753,
+    "file": "assets/voice/L19.wav"
+  }
+]

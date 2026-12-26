@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Amazon Ergo vs Local AI — Remake</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="lib/gsap.min.js"></script>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="66.13"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+    >
+      <div class="bg-grid"></div>
+      <div class="studio-glow"></div>
+
+      <!-- Subtitle Pill -->
+      <div class="subtitle-layer">
+        <div id="sub-pill" class="sub-pill">Claude! Amazon just released a <span class="hl">free AI model!</span></div>
+      </div>
+
+      <!-- Upper Stage -->
+      <div class="upper-stage">
+        <!-- Char Mode: Claude Mascot Orb -->
+        <div id="claude-orb-card" class="claude-orb-card">
+          <svg class="claude-mascot-svg" viewBox="0 0 64 64" fill="none">
+            <rect x="12" y="12" width="40" height="30" rx="4" fill="#E8713A"/>
+            <rect x="6" y="22" width="6" height="12" rx="2" fill="#D95D24"/>
+            <rect x="52" y="22" width="6" height="12" rx="2" fill="#D95D24"/>
+            <rect x="16" y="42" width="6" height="10" rx="2" fill="#D95D24"/>
+            <rect x="25" y="42" width="6" height="10" rx="2" fill="#D95D24"/>
+            <rect x="33" y="42" width="6" height="10" rx="2" fill="#D95D24"/>
+            <rect x="42" y="42" width="6" height="10" rx="2" fill="#D95D24"/>
+            <rect x="22" y="22" width="5" height="7" rx="1" fill="#0D1015"/>
+            <rect x="37" y="22" width="5" height="7" rx="1" fill="#0D1015"/>
+          </svg>
+          <div class="claude-label">✦ CLAUDE AI</div>
+          <div id="claude-orb-sub" style="font-size: 26px; color: #E5E7EB; margin-top: 12px; font-weight: 700;">Replying...</div>
+        </div>
+
+        <!-- Char Mode: Sai Topic Card -->
+        <div id="sai-topic-card" class="sai-topic-card">
+          <div id="sai-topic-kicker" style="font-family: 'JetBrains Mono', monospace; font-size: 19px; color: #F5B041; font-weight: 800; letter-spacing: 2px; margin-bottom: 10px;">BREAKING AI NEWS</div>
+          <div id="sai-topic-title" style="font-size: 40px; font-weight: 900; color: #FFFFFF;">1.1 Trillion Parameter Free Model</div>
+        </div>
+
+        <!-- Card 1: Amazon Releases Ergo -->
+        <div id="card_amazon_ergo" class="ui-card">
+          <div class="card-kicker"><span>news · AI</span><span class="badge-claude">✦ claude</span></div>
+          <div class="card-h1">Amazon releases Ergo</div>
+          <div class="card-sub">1 Dec 2026 · Open-weights frontier model</div>
+          <div class="pill-row">
+            <span class="tag-pill tag-green">FREE</span>
+            <span class="tag-pill tag-amber">open weights</span>
+            <span class="tag-pill">1.1T parameters</span>
+          </div>
+        </div>
+
+        <!-- Card 2: Downloads Ergo -->
+        <div id="card_downloads_ergo" class="ui-card">
+          <div class="card-kicker"><span>downloads</span><span class="badge-claude">✦ claude</span></div>
+          <div class="card-h1" style="font-size: 36px;">Downloading ergo-open-weights...</div>
+          <div class="dl-box">
+            <div style="display:flex; justify-content:space-between; font-family:'JetBrains Mono',monospace; font-size:22px;">
+              <span>ergo-1.1t-fp16.safetensors</span><span style="color:#F5B041;">0.1%</span>
+            </div>
+            <div class="dl-track"><div class="dl-fill"></div></div>
+            <div style="font-size:20px; color:#9CA3AF;">Estimated time remaining: 4 days, 11 hours</div>
+          </div>
+        </div>
+
+        <!-- Card 3: Storage Error -->
+        <div id="card_storage_error" class="ui-card">
+          <div class="card-kicker"><span>downloads · error</span><span class="badge-claude">✦ claude</span></div>
+          <div class="spec-row"><span>your laptop memory</span><span style="color:#F5B041;">16 GB</span></div>
+          <div class="spec-row"><span>free disk space</span><span>41 GB</span></div>
+          <div class="spec-row err"><span>ergo needs</span><span style="font-size:32px; color:#EF4444;">~600 GB</span></div>
+          <div class="pill-row" style="margin-top:24px;">
+            <span class="tag-pill tag-red" style="font-size:26px; padding:12px 26px;">✕ NOT ENOUGH SPACE</span>
+          </div>
+        </div>
+
+        <!-- Card 4: Company Servers -->
+        <div id="card_company_servers" class="ui-card">
+          <div class="card-kicker"><span>open weights</span><span class="badge-claude">✦ claude</span></div>
+          <div class="card-h1">Built for company servers</div>
+          <div class="spec-row" style="border-color:#22C55E; background:rgba(34,197,94,0.08);">
+            <span>🏢 run it on YOUR servers</span><span class="tag-pill tag-green">PRIVATE</span>
+          </div>
+          <div class="card-sub" style="margin-top:20px;">Data never leaves the building.</div>
+        </div>
+
+        <!-- Card 5: GitHub llmfit -->
+        <div id="card_github_llmfit" class="ui-card">
+          <div class="card-kicker"><span>github · AlexsJones/llmfit</span><span class="badge-claude">✦ claude</span></div>
+          <div class="card-h1" style="font-family:'JetBrains Mono',monospace; font-size:56px;">llmfit</div>
+          <div class="card-sub">Finds which models run on YOUR hardware</div>
+          <div class="pill-row">
+            <span class="tag-pill tag-green">free</span>
+            <span class="tag-pill">open source</span>
+            <span class="tag-pill tag-amber">★ 39.5k</span>
+          </div>
+        </div>
+
+        <!-- Card 6: llmfit detected 16 GB RAM -->
+        <div id="card_llmfit_detected" class="ui-card">
+          <div class="card-kicker"><span>llmfit · detected: 16 GB RAM</span><span class="badge-claude">✦ claude</span></div>
+          <div class="spec-row" style="border-color:#22C55E; background:rgba(34,197,94,0.1);">
+            <span style="font-family:'JetBrains Mono',monospace;">qwen3.5:9b</span>
+            <span class="tag-pill tag-green">popular pick · ✓ fits</span>
+          </div>
+          <div class="spec-row" style="border-color:#22C55E; background:rgba(34,197,94,0.06);">
+            <span style="font-family:'JetBrains Mono',monospace;">gemma4:12b</span>
+            <span class="tag-pill tag-green">✓ fits</span>
+          </div>
+        </div>
+
+        <!-- Card 7: Ollama Terminal -->
+        <div id="card_ollama_terminal" class="ui-card">
+          <div class="card-kicker"><span>terminal · local</span><span class="badge-claude">✦ claude</span></div>
+          <div class="term-box">$ ollama run qwen3.5:9b</div>
+          <div class="pill-row" style="margin-top:24px;">
+            <span class="tag-pill tag-green">FREE</span>
+            <span class="tag-pill tag-amber">Wi-Fi: OFF</span>
+            <span class="tag-pill">100% Local</span>
+          </div>
+        </div>
+
+        <!-- Card 8: RAM Tiers -->
+        <div id="card_ram_tiers" class="ui-card">
+          <div class="card-kicker"><span>your RAM → your model</span><span class="badge-claude">✦ claude</span></div>
+          <div class="ram-grid">
+            <div class="ram-row"><div class="ram-size">8 GB</div><div class="ram-models">qwen3.5:4b · gemma4:e4b</div></div>
+            <div class="ram-row highlight"><div class="ram-size">16 GB</div><div class="ram-models" style="color:#4ADE80;">qwen3.5:9b · gemma4:12b</div></div>
+            <div class="ram-row"><div class="ram-size">32 GB</div><div class="ram-models">qwen3.5:27b · gemma4:26b</div></div>
+          </div>
+        </div>
+
+        <!-- Card 9: Private Files -->
+        <div id="card_private_files" class="ui-card">
+          <div class="card-kicker"><span>who gets what</span><span class="badge-claude">✦ claude</span></div>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+            <span class="tag-pill tag-green" style="font-size:24px;">🔒 PRIVATE → local model</span>
+          </div>
+          <div class="file-item">📄 contracts.pdf</div>
+          <div class="file-item">📊 salaries.xlsx</div>
+          <div class="file-item">🗂️ clients.csv</div>
+        </div>
+
+        <!-- Card 10: Unsloth -->
+        <div id="card_unsloth" class="ui-card">
+          <div class="card-kicker"><span>fine-tune · Unsloth</span><span class="badge-claude">✦ claude</span></div>
+          <div class="card-h1">Your PDFs + CSVs</div>
+          <div class="card-sub">Train a support bot or contract checker on your own laptop.</div>
+          <div class="pill-row">
+            <span class="tag-pill tag-green">free</span>
+            <span class="tag-pill tag-amber">★ 80.6k</span>
+            <span class="tag-pill">your data stays yours</span>
+          </div>
+        </div>
+
+        <!-- Card 11: Redact Names -->
+        <div id="card_redact_names" class="ui-card">
+          <div class="card-kicker"><span>before it leaves your laptop</span><span class="badge-claude">✦ claude</span></div>
+          <div class="redact-line">
+            <span class="redact-blk">[PERSON]</span>, salary <span class="redact-blk">[AMOUNT]</span><br/>
+            <span style="font-size:20px; color:#9CA3AF;">Stripped locally before asking Claude the hard stuff.</span>
+          </div>
+        </div>
+
+        <!-- Card 12: Inbox Cancelled -->
+        <div id="card_inbox_cancelled" class="ui-card">
+          <div class="card-kicker"><span>inbox · billing · 10m ago</span><span class="badge-claude">✦ claude</span></div>
+          <div class="card-h1" style="color:#F87171;">Your Claude plan is cancelled</div>
+          <div class="card-sub">We're sorry to see you go.</div>
+        </div>
+
+        <!-- Card 13: Local Offline -->
+        <div id="card_local_offline" class="ui-card">
+          <div class="card-kicker"><span>local · qwen3.5:9b · offline</span><span class="badge-claude">✦ claude</span></div>
+          <div class="term-box" style="color:#E5E7EB;">
+            &gt; how do I un-cancel Claude?<br/>
+            <span style="color:#9CA3AF; font-size:20px;">Thinking locally (Wi-Fi off)...</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Selected Character Stage (Sai Sankeerth) -->
+      <div class="character-stage">
+        <img id="pose_01_point_up" class="avatar-pose" src="assets/character/pose_01_point_up.png" alt="Sai Point Up" />
+        <img id="pose_02_shrug_both" class="avatar-pose" src="assets/character/pose_02_shrug_both.png" alt="Sai Shrug" />
+        <img id="pose_03_thumbs_up" class="avatar-pose" src="assets/character/pose_03_thumbs_up.png" alt="Sai Thumbs Up" />
+        <img id="pose_04_present_side" class="avatar-pose" src="assets/character/pose_04_present_side.png" alt="Sai Present" />
+        <img id="pose_05_thinking" class="avatar-pose" src="assets/character/pose_05_thinking.png" alt="Sai Thinking" />
+        <img id="pose_06_point_forward" class="avatar-pose" src="assets/character/pose_06_point_forward.png" style="opacity: 1;" alt="Sai Point Forward" />
+      </div>
+
+      <!-- Audio Stems (Exact 66.13s sync) -->
+      <audio id="audio-vocals" src="assets/voice/vocals.wav" data-start="0" data-duration="66.13" volume="1.0"></audio>
+      <audio id="audio-bgm" src="assets/music/bgm.wav" data-start="0" data-duration="66.13" volume="0.85"></audio>
+      <audio id="audio-sfx" src="assets/sfx/effects.wav" data-start="0" data-duration="66.13" volume="0.95"></audio>
+    </div>
+
+    <script type="module">
+      import { TOTAL_DURATION, getShotAt, getSubtitleAt } from './assets/timeline_data.js';
+
+      const subPill = document.getElementById('sub-pill');
+      const claudeOrb = document.getElementById('claude-orb-card');
+      const claudeOrbSub = document.getElementById('claude-orb-sub');
+      const saiTopic = document.getElementById('sai-topic-card');
+      const saiTopicKicker = document.getElementById('sai-topic-kicker');
+      const saiTopicTitle = document.getElementById('sai-topic-title');
+
+      const cardIds = [
+        'card_amazon_ergo', 'card_downloads_ergo', 'card_storage_error',
+        'card_company_servers', 'card_github_llmfit', 'card_llmfit_detected',
+        'card_ollama_terminal', 'card_ram_tiers', 'card_private_files',
+        'card_unsloth', 'card_redact_names', 'card_inbox_cancelled',
+        'card_local_offline'
+      ];
+      const cards = {};
+      cardIds.forEach(id => { cards[id] = document.getElementById(id); });
+
+      const poses = {
+        pose_01_point_up: document.getElementById('pose_01_point_up'),
+        pose_02_shrug_both: document.getElementById('pose_02_shrug_both'),
+        pose_03_thumbs_up: document.getElementById('pose_03_thumbs_up'),
+        pose_04_present_side: document.getElementById('pose_04_present_side'),
+        pose_05_thinking: document.getElementById('pose_05_thinking'),
+        pose_06_point_forward: document.getElementById('pose_06_point_forward')
+      };
+
+      const saiTopics = {
+        1:  ['BREAKING AI NEWS', 'Amazon Releases Free 1.1T Model'],
+        3:  ['WAIT A SECOND...', 'I\'m Cancelling My Subscription!'],
+        5:  ['DOWNLOADING...', 'Running It Straight On My Laptop'],
+        11: ['OPEN MODELS', 'Wait — Aren\'t They For Me?'],
+        20: ['CUSTOM DATA', 'Can A Local Model Learn My Stuff?'],
+        23: ['HYBRID WORKFLOW', 'What About The Hard Tasks?'],
+        26: ['PLOT TWIST', 'Okay, I\'m Not Cancelling You!'],
+        29: ['UH OH...', 'Can You Un-Cancel My Plan?'],
+        30: ['UH OH...', 'Can You Un-Cancel My Plan?'],
+        33: ['LESSON LEARNED', 'Local + Cloud = Unstoppable']
+      };
+
+      const claudeSubNotes = {
+        4:  'Where are you putting 1.1T parameters?',
+        7:  '600 GB model vs 16 GB laptop...',
+        9:  'Built for enterprise servers',
+        12: 'Just pick the right model size',
+        15: 'Run locally with Ollama',
+        18: 'Keep sensitive data offline',
+        21: 'Fine-tune locally with Unsloth',
+        24: 'Redact names before sending',
+        27: 'Check your inbox...',
+        31: 'Ask Qwen offline!'
+      };
+
+      window.__hf_seek = function (t) {
+        const shot = getShotAt(t);
+        if (!shot) return;
+
+        // Subtitles
+        subPill.innerHTML = getSubtitleAt(t);
+
+        // Hide all upper cards
+        Object.values(cards).forEach(c => { if (c) c.style.opacity = '0'; });
+        claudeOrb.style.opacity = '0';
+        saiTopic.style.opacity = '0';
+
+        if (shot.mode === 'card' && cards[shot.card]) {
+          cards[shot.card].style.opacity = '1';
+        } else if (shot.speaker === 'claude') {
+          claudeOrb.style.opacity = '1';
+          claudeOrbSub.textContent = claudeSubNotes[shot.id] || '✦ Claude AI';
+        } else {
+          saiTopic.style.opacity = '1';
+          const info = saiTopics[shot.id] || ['AI WORKFLOW', 'Local vs Cloud Models'];
+          saiTopicKicker.textContent = info[0];
+          saiTopicTitle.textContent = info[1];
+        }
+
+        // Character Pose & subtle speaking bounce
+        Object.values(poses).forEach(p => { if (p) p.style.opacity = '0'; });
+        const activePose = poses[shot.pose];
+        if (activePose) {
+          activePose.style.opacity = '1';
+          const bounce = Math.sin(t * 7.5) * 4.5;
+          activePose.style.transform = `translateY(${bounce}px)`;
+        }
+      };
+
+      // HyperFrames Timeline Registry
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines['main'] = tl;
+      tl.to({}, {
+        duration: TOTAL_DURATION,
+        ease: 'none',
+        onUpdate: () => {
+          window.__hf_seek(tl.time());
+        }
+      });
+
+      window.__hf_seek(0);
+    </script>
+  </body>
+</html>

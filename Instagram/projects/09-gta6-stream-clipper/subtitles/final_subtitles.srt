@@ -1,0 +1,71 @@
+1
+00:00:00,200 --> 00:00:03,710
+[TARIQ] Someone's clipping GTA 6 in their sleep, and it isn't me.
+
+2
+00:00:03,899 --> 00:00:08,150
+[CLAUDE] Sony and Microsoft both say it's the most pre-ordered game their stores have ever had.
+
+3
+00:00:08,320 --> 00:00:09,359
+[TARIQ] So, what's the catch?
+
+4
+00:00:09,550 --> 00:00:14,759
+[CLAUDE] On November 19th, it launches on PlayStation and Xbox only. PC still has no date.
+
+5
+00:00:14,949 --> 00:00:15,990
+[TARIQ] So, what do I do?
+
+6
+00:00:16,179 --> 00:00:19,149
+[CLAUDE] What if something watched the stream live instead, counting the chat?
+
+7
+00:00:19,300 --> 00:00:23,109
+[CLAUDE] Cutting 30 seconds around every spike, captions and all, while you're asleep?
+
+8
+00:00:23,300 --> 00:00:24,269
+[TARIQ] How much is that?
+
+9
+00:00:24,449 --> 00:00:28,390
+[CLAUDE] You don't have to buy a tool for that. I built mine with Claude Code in one evening.
+
+10
+00:00:28,579 --> 00:00:31,230
+[CLAUDE] Streamlink records the stream the moment it goes live.
+
+11
+00:00:31,399 --> 00:00:34,399
+[CLAUDE] Twitch chat is open to read. No account, no token.
+
+12
+00:00:34,579 --> 00:00:37,020
+[CLAUDE] A script counts messages every 10 seconds.
+
+13
+00:00:37,200 --> 00:00:39,909
+[CLAUDE] FFmpeg cuts 30 seconds around every spike.
+
+14
+00:00:40,079 --> 00:00:41,530
+[CLAUDE] Whisper writes the captions.
+
+15
+00:00:41,700 --> 00:00:44,170
+[CLAUDE] Streamlink, FFmpeg and Whisper are free.
+
+16
+00:00:44,350 --> 00:00:45,409
+[TARIQ] One honest catch?
+
+17
+00:00:45,600 --> 00:00:49,189
+[CLAUDE] It only works while they're live. You can't rewind a stream that already ended.
+
+18
+00:00:49,380 --> 00:00:51,700
+[TARIQ] Comment CLIP, and I'll send you the full build.

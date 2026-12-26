@@ -1,0 +1,395 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX_VNNI = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "large",
+		"multilingual": true,
+		"vocab": 51866,
+		"audio": {
+			"ctx": 1500,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1280,
+			"head": 20,
+			"layer": 32
+		},
+		"mels": 128,
+		"ftype": 1
+	},
+	"params": {
+		"model": "C:\\Users\\V. Sai Sankeerth\\whisper.cpp\\models\\ggml-large-v3.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:03,380"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 3380
+			},
+			"text": " Claude, why does our pricing page say free forever?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:03,920",
+				"to": "00:00:05,500"
+			},
+			"offsets": {
+				"from": 3920,
+				"to": 5500
+			},
+			"text": " Step 23 of my plan."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:05,940",
+				"to": "00:00:07,740"
+			},
+			"offsets": {
+				"from": 5940,
+				"to": 7740
+			},
+			"text": " Remove pricing while we test."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,100",
+				"to": "00:00:08,860"
+			},
+			"offsets": {
+				"from": 8100,
+				"to": 8860
+			},
+			"text": " You approved it."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,980",
+				"to": "00:00:10,380"
+			},
+			"offsets": {
+				"from": 8980,
+				"to": 10380
+			},
+			"text": " It was 40 steps."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:10,800",
+				"to": "00:00:12,360"
+			},
+			"offsets": {
+				"from": 10800,
+				"to": 12360
+			},
+			"text": " Nobody reads 40 steps."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:12,620",
+				"to": "00:00:13,060"
+			},
+			"offsets": {
+				"from": 12620,
+				"to": 13060
+			},
+			"text": " 47."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,640",
+				"to": "00:00:15,660"
+			},
+			"offsets": {
+				"from": 13640,
+				"to": 15660
+			},
+			"text": " You approved it in four seconds."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,160",
+				"to": "00:00:17,680"
+			},
+			"offsets": {
+				"from": 16160,
+				"to": 17680
+			},
+			"text": " How many people signed up?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:18,040",
+				"to": "00:00:19,900"
+			},
+			"offsets": {
+				"from": 18040,
+				"to": 19900
+			},
+			"text": " 2,100."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:20,360",
+				"to": "00:00:22,180"
+			},
+			"offsets": {
+				"from": 20360,
+				"to": 22180
+			},
+			"text": " Free forever in writing."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:22,640",
+				"to": "00:00:25,640"
+			},
+			"offsets": {
+				"from": 22640,
+				"to": 25640
+			},
+			"text": " How do I stop approving things I don't read?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:26,020",
+				"to": "00:00:26,620"
+			},
+			"offsets": {
+				"from": 26020,
+				"to": 26620
+			},
+			"text": " Planotator."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,000",
+				"to": "00:00:29,560"
+			},
+			"offsets": {
+				"from": 27000,
+				"to": 29560
+			},
+			"text": " Free, open source, trending on GitHub today."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,000",
+				"to": "00:00:32,780"
+			},
+			"offsets": {
+				"from": 30000,
+				"to": 32780
+			},
+			"text": " My plans open in your browser instead of the terminal."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,120",
+				"to": "00:00:33,880"
+			},
+			"offsets": {
+				"from": 33120,
+				"to": 33880
+			},
+			"text": " And then what?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:34,160",
+				"to": "00:00:36,800"
+			},
+			"offsets": {
+				"from": 34160,
+				"to": 36800
+			},
+			"text": " Highlight a step, cross it out, comment on it."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,040",
+				"to": "00:00:39,960"
+			},
+			"offsets": {
+				"from": 37040,
+				"to": 39960
+			},
+			"text": " One click sends it all back, and I rewrite the plan."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,240",
+				"to": "00:00:42,960"
+			},
+			"offsets": {
+				"from": 40240,
+				"to": 42960
+			},
+			"text": " So step 23 gets a big red line."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:43,220",
+				"to": "00:00:43,800"
+			},
+			"offsets": {
+				"from": 43220,
+				"to": 43800
+			},
+			"text": " And a comment."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,320",
+				"to": "00:00:46,780"
+			},
+			"offsets": {
+				"from": 44320,
+				"to": 46780
+			},
+			"text": " One installer, two commands in Claude code."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,040",
+				"to": "00:00:47,300"
+			},
+			"offsets": {
+				"from": 47040,
+				"to": 47300
+			},
+			"text": " Done."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:47,740",
+				"to": "00:00:49,300"
+			},
+			"offsets": {
+				"from": 47740,
+				"to": 49300
+			},
+			"text": " Write the plan to fix pricing."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,620",
+				"to": "00:00:50,380"
+			},
+			"offsets": {
+				"from": 49620,
+				"to": 50380
+			},
+			"text": " It's in your browser."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:50,820",
+				"to": "00:00:51,560"
+			},
+			"offsets": {
+				"from": 50820,
+				"to": 51560
+			},
+			"text": " Step nine."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:51,980",
+				"to": "00:00:53,980"
+			},
+			"offsets": {
+				"from": 51980,
+				"to": 53980
+			},
+			"text": " Tell sir about Tuesday's plan."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,980",
+				"to": "00:00:55,800"
+			},
+			"offsets": {
+				"from": 53980,
+				"to": 55800
+			},
+			"text": " What was Tuesday's plan?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,240",
+				"to": "00:00:57,260"
+			},
+			"offsets": {
+				"from": 56240,
+				"to": 57260
+			},
+			"text": " 61 steps."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:57,780",
+				"to": "00:00:59,980"
+			},
+			"offsets": {
+				"from": 57780,
+				"to": 59980
+			},
+			"text": " Step 40 was move the office."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,080",
+				"to": "00:01:00,700"
+			},
+			"offsets": {
+				"from": 60080,
+				"to": 60700
+			},
+			"text": " Somewhere cheaper."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:01,240",
+				"to": "00:01:02,740"
+			},
+			"offsets": {
+				"from": 61240,
+				"to": 62740
+			},
+			"text": " Is that why we're in Goa?"
+		},
+		{
+			"timestamps": {
+				"from": "00:01:03,020",
+				"to": "00:01:05,180"
+			},
+			"offsets": {
+				"from": 63020,
+				"to": 65180
+			},
+			"text": " You approved it in two seconds."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:05,580",
+				"to": "00:01:06,620"
+			},
+			"offsets": {
+				"from": 65580,
+				"to": 66620
+			},
+			"text": " The lease is for a year."
+		}
+	]
+}

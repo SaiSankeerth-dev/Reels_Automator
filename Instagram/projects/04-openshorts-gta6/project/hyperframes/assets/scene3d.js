@@ -715,10 +715,14 @@ export function updateScene(time, currentCue) {
     shotProgress = clamp((time - currentCue.start) / cueDuration, 0, 1);
   }
 
-  // Determine Camera Shot Mode from active cue
+  // Determine Camera Shot Mode
   let camMode = 'wide_desk';
-  if (currentCue && currentCue.shot) {
-    camMode = currentCue.shot === 'two_shot' ? 'wide_desk' : currentCue.shot;
+  if (cueId === 'L04' || cueId === 'L08') {
+    camMode = 'phone_cu';
+  } else if (cueId === 'L17' || cueId === 'L19') {
+    camMode = 'tariq_tight_cu';
+  } else if (cueId === 'L07' || cueId === 'L14' || time >= 67.09) {
+    camMode = 'wide_desk';
   } else if (speaker === 'Tariq' || speaker === 'tariq') {
     camMode = 'tariq_cu';
   } else if (speaker === 'Claude' || speaker === 'claude') {
@@ -738,19 +742,19 @@ export function updateScene(time, currentCue) {
     camera.lookAt(-0.75, 2.36, 0.14);
   } else if (camMode === 'claude_cu') {
     const zPull = shotProgress * 0.12;
-    camera.fov = 32 - shotProgress * 1.5;
-    camera.position.set(0.12 - zPull * 0.10, 1.25 + Math.sin(time * 0.9) * 0.008, 1.95 - zPull * 0.18);
-    camera.lookAt(0.82, 1.14, 0.18);
+    camera.fov = 35 - shotProgress * 1.2;
+    camera.position.set(0.18 - zPull * 0.12, 1.40 + Math.sin(time * 0.9) * 0.008, 2.38 - zPull * 0.18);
+    camera.lookAt(0.82, 1.64, 0.18);
   } else if (camMode === 'phone_cu') {
     const zPull = shotProgress * 0.15;
     camera.fov = 34 - shotProgress * 2.5;
     camera.position.set(0.08, 1.62 - zPull * 0.12, 1.48 - zPull * 0.2);
     camera.lookAt(0.08, 1.01, 0.52);
   } else {
-    // wide_desk / two_shot
-    camera.fov = 44;
-    camera.position.set(0.0, 1.62, 4.5);
-    camera.lookAt(0.0, 1.42, 0.12);
+    // wide_desk
+    camera.fov = 46;
+    camera.position.set(0.0, 1.76, 5.15);
+    camera.lookAt(0.0, 1.58, 0.12);
   }
   camera.updateProjectionMatrix();
 

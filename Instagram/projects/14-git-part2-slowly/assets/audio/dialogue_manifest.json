@@ -1,0 +1,146 @@
+[
+  {
+    "id": "L01",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.08,
+    "text": "Okay. Git. Slowly. A commit is a save point. Like in a game.",
+    "duration": 3.424,
+    "file": "assets/voice/L01.wav"
+  },
+  {
+    "id": "L02",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "So my three hundred commits...",
+    "duration": 1.675,
+    "file": "assets/voice/L02.wav"
+  },
+  {
+    "id": "L03",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "Three hundred save points. All named 'fix'. Imagine a save file called 'stuff', three hundred times.",
+    "duration": 5.43,
+    "file": "assets/voice/L03.wav"
+  },
+  {
+    "id": "L04",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "Okay... what's a branch?",
+    "duration": 1.259,
+    "file": "assets/voice/L04.wav"
+  },
+  {
+    "id": "L05",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.13,
+    "text": "A copy of the whole game. Where you can die safely. You have thirty-one copies.",
+    "duration": 4.017,
+    "file": "assets/voice/L05.wav"
+  },
+  {
+    "id": "L06",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.14,
+    "text": "And merge?",
+    "duration": 0.704,
+    "file": "assets/voice/L06.wav"
+  },
+  {
+    "id": "L07",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.13,
+    "text": "Taking the copy's progress back into the real game. That's all merge is.",
+    "duration": 3.807,
+    "file": "assets/voice/L07.wav"
+  },
+  {
+    "id": "L08",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.14,
+    "text": "Push?",
+    "duration": 0.497,
+    "file": "assets/voice/L08.wav"
+  },
+  {
+    "id": "L09",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "Uploading your save to the cloud. GitHub. Pull is downloading it.",
+    "duration": 3.365,
+    "file": "assets/voice/L09.wav"
+  },
+  {
+    "id": "L10",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "Wait. That's... it? I feared this for a year?",
+    "duration": 2.329,
+    "file": "assets/voice/L10.wav"
+  },
+  {
+    "id": "L11",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "You feared five words for a year.",
+    "duration": 1.867,
+    "file": "assets/voice/L11.wav"
+  },
+  {
+    "id": "L12",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "So I'm basically a senior engineer now.",
+    "duration": 2.374,
+    "file": "assets/voice/L12.wav"
+  },
+  {
+    "id": "L13",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "You still have thirty-one branches named 'please-work'.",
+    "duration": 2.539,
+    "file": "assets/voice/L13.wav"
+  },
+  {
+    "id": "L14",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.1,
+    "text": "Comment MERGE and I'll show him a merge conflict.",
+    "duration": 2.6,
+    "file": "assets/voice/L14.wav"
+  },
+  {
+    "id": "L15",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1,
+    "text": "Is a merge conflict... scary?",
+    "duration": 1.941,
+    "file": "assets/voice/L15.wav"
+  },
+  {
+    "id": "L16",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.06,
+    "text": "For you? Terrifying.",
+    "duration": 1.44,
+    "file": "assets/voice/L16.wav"
+  }
+]

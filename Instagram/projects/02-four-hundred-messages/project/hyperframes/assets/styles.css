@@ -1,0 +1,261 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+}
+
+body, html {
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+  background: #0a0e17;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #f1f5f9;
+}
+
+#viewport {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  overflow: hidden;
+}
+
+#three-canvas-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1080px;
+  height: 1920px;
+  z-index: 1;
+}
+
+/* -------------------------------------------------------------
+   MOBILE-SAFE SUBTITLE HUD (y = 205 px, safe from Instagram UI)
+------------------------------------------------------------- */
+#subtitle-hud {
+  position: absolute;
+  top: 205px;
+  left: 54px;
+  width: 972px;
+  z-index: 50;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  pointer-events: none;
+}
+
+.sub-pill {
+  background: rgba(13, 17, 28, 0.82);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  padding: 16px 28px;
+  max-width: 920px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+.speaker-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.spk-tariq {
+  background: rgba(56, 189, 248, 0.18);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.spk-claude {
+  background: rgba(224, 122, 95, 0.22);
+  color: #ff8a65;
+  border: 1px solid rgba(224, 122, 95, 0.45);
+}
+
+.sub-text {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #ffffff;
+  letter-spacing: -0.4px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* -------------------------------------------------------------
+   LOWER-THIRD IDE SCREEN (y = 1260 to 1920)
+------------------------------------------------------------- */
+#ide-pane {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 1080px;
+  height: 660px;
+  background: rgba(13, 17, 23, 0.94);
+  backdrop-filter: blur(20px);
+  border-top: 1px solid rgba(56, 189, 248, 0.25);
+  box-shadow: 0 -16px 48px rgba(0, 0, 0, 0.7);
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Top bar with macOS controls */
+.ide-titlebar {
+  height: 48px;
+  background: #161b22;
+  border-bottom: 1px solid #30363d;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  justify-content: space-between;
+}
+
+.ide-mac-dots {
+  display: flex;
+  gap: 8px;
+}
+
+.mac-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+.dot-red { background: #ff5f56; }
+.dot-yellow { background: #ffbd2e; }
+.dot-green { background: #27c93f; }
+
+.ide-session-title {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 16px;
+  font-weight: 600;
+  color: #94a3b8;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 8px #10b981;
+}
+
+/* IDE Tabs */
+.ide-tabs {
+  display: flex;
+  background: #0d1117;
+  border-bottom: 1px solid #30363d;
+  padding: 0 16px;
+}
+
+.ide-tab {
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #8b949e;
+  border-bottom: 2px solid transparent;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ide-tab.active {
+  color: #f0f6fc;
+  border-bottom: 2px solid #38bdf8;
+  background: rgba(56, 189, 248, 0.06);
+}
+
+/* IDE Content & Chat log */
+.ide-content {
+  flex: 1;
+  padding: 24px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.ide-prompt-box {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 14px 18px;
+  font-size: 16px;
+  color: #c9d1d9;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.prompt-icon {
+  color: #38bdf8;
+  font-weight: bold;
+}
+
+.ide-status-line {
+  font-size: 14px;
+  color: #8b949e;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* -------------------------------------------------------------
+   LOADING SPINNER ANIMATION (Shot 25 Climax)
+------------------------------------------------------------- */
+#spinner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(13, 17, 23, 0.88);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+#spinner-overlay.visible {
+  opacity: 1;
+}
+
+.spinner-ring {
+  width: 110px;
+  height: 110px;
+  border: 8px solid rgba(56, 189, 248, 0.15);
+  border-top: 8px solid #38bdf8;
+  border-right: 8px solid #818cf8;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  box-shadow: 0 0 32px rgba(56, 189, 248, 0.45);
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.spinner-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 18px;
+  font-weight: 600;
+  color: #38bdf8;
+  letter-spacing: 1px;
+}

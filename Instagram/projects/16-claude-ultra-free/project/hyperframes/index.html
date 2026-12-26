@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Claude Ultra 6 Months Free — Remake</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script src="lib/gsap.min.js"></script>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="34.28"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+    >
+      <!-- Background Tone Layer -->
+      <div id="bg-terracotta" class="bg-layer bg-terracotta" style="opacity: 1;"></div>
+      <div id="bg-dark" class="bg-layer bg-dark" style="opacity: 0;"></div>
+      <div id="bg-light" class="bg-layer bg-light" style="opacity: 0;"></div>
+
+      <!-- Top Subtitle Pill -->
+      <div class="subtitle-layer">
+        <div id="sub-pill" class="sub-pill">giving away</div>
+      </div>
+
+      <!-- UI Cards Stage -->
+      <div class="card-stage">
+        <!-- Card 1: Claude Ultra $0 Hero -->
+        <div id="card_claude_free" class="ui-card" style="opacity: 1; transform: translateY(0) scale(1);">
+          <div class="claude-hero-title">
+            <svg class="claude-star" viewBox="0 0 24 24">
+              <path d="M12 2L13.5 8.5L20 7L15.5 12L20 17L13.5 15.5L12 22L10.5 15.5L4 17L8.5 12L4 7L10.5 8.5Z"/>
+            </svg>
+            <span class="claude-brand">Claude</span>
+          </div>
+          <div class="claude-ultra-header">Ultra</div>
+          <div class="claude-ultra-sub">For your longest tasks</div>
+          <div class="price-row">
+            <span class="price-main">$0</span>
+            <span class="price-strike">$200</span>
+          </div>
+        </div>
+
+        <!-- Card 2: iMessage Conversation -->
+        <div id="card_imessage" class="ui-card imessage-card">
+          <div class="chat-header">
+            <div class="chat-avatar-grp">
+              <div class="chat-avatar-circle">M</div>
+              <div class="chat-avatar-circle">J</div>
+              <div class="chat-avatar-circle">S</div>
+            </div>
+            <div class="chat-title">dev chat &gt;</div>
+          </div>
+          <div class="bubble-received">wait... Claude Ultra is free??</div>
+          <div class="bubble-sent-row">
+            <div class="bubble-sent">hello??</div>
+            <div class="bubble-status">Delivered</div>
+          </div>
+        </div>
+
+        <!-- Card 3: Invoice Breakdown -->
+        <div id="card_invoice" class="ui-card invoice-card">
+          <div class="invoice-header">
+            <span>Claude Ultra</span>
+            <span>6 months</span>
+          </div>
+          <div class="invoice-months">
+            <div class="invoice-row"><span>March</span><span>$200.00</span></div>
+            <div class="invoice-row"><span>April</span><span>$200.00</span></div>
+            <div class="invoice-row"><span>May</span><span>$200.00</span></div>
+          </div>
+          <div class="invoice-total-row">
+            <span class="invoice-total-label">Total</span>
+            <span class="invoice-total-amount" id="inv-amount">$1,200.00</span>
+          </div>
+          <div class="invoice-due-pill">
+            <span>Due today</span>
+            <span>$0.00</span>
+          </div>
+        </div>
+
+        <!-- Card 4: 5-Hour Limit Warning -->
+        <div id="card_5hr_limit" class="ui-card limit-card">
+          <div class="limit-inner">
+            <div class="limit-icon">⏱</div>
+            <div>
+              <div class="limit-text-main">5-hour limit reached</div>
+              <div class="limit-text-sub">Resets at 5:00 PM</div>
+            </div>
+          </div>
+          <div id="limit-strike" class="limit-strike-overlay"></div>
+        </div>
+
+        <!-- Card 5: Usage Tiers -->
+        <div id="card_usage_tiers" class="ui-card tiers-card">
+          <div class="tiers-title">Weekly usage</div>
+          <div class="tier-item">
+            <span class="tier-label">Pro</span>
+            <div class="tier-bar-bg"><div class="tier-bar-fill fill-pro"></div></div>
+            <span class="tier-mult">1x</span>
+          </div>
+          <div class="tier-item">
+            <span class="tier-label">Max</span>
+            <div class="tier-bar-bg"><div class="tier-bar-fill fill-max"></div></div>
+            <span class="tier-mult">5x</span>
+          </div>
+          <div class="tier-item">
+            <span class="tier-label">Ultra</span>
+            <div class="tier-bar-bg"><div class="tier-bar-fill fill-ultra"></div></div>
+            <span class="tier-mult">10x</span>
+          </div>
+          <div class="tiers-callout">
+            <span class="tiers-callout-big">10x</span>
+            <span class="tiers-callout-sub">Pro usage every week</span>
+          </div>
+        </div>
+
+        <!-- Card 6: Claude for Open Source Webpage -->
+        <div id="card_claude_oss" class="ui-card oss-browser-card">
+          <div class="browser-header">
+            <div class="browser-dots">
+              <div class="b-dot b-red"></div>
+              <div class="b-dot b-yellow"></div>
+              <div class="b-dot b-green"></div>
+            </div>
+            <span class="browser-url">claude.com/contact-sales/claude-for-oss</span>
+          </div>
+          <div class="browser-body">
+            <div style="font-size: 26px; font-weight: 700; color: #D97757;">✳ Claude</div>
+            <h2>Thank you for everything you ship. 6 months of Claude Ultra on us.</h2>
+          </div>
+        </div>
+
+        <!-- Card 7: GitHub PRs & npm -->
+        <div id="card_github_prs" class="ui-card github-card">
+          <div class="gh-search-bar">is:pr is:merged author:@me -user:@me</div>
+          <div class="gh-pr-hero">
+            <svg class="gh-pr-icon" viewBox="0 0 16 16">
+              <path d="M5 3.254V3.25a.75.75 0 11-1.5 0 .75.75 0 011.5.004zm0 9.492V12.75a.75.75 0 11-1.5 0 .75.75 0 011.5-.004zM11.75 10.5a.75.75 0 100-1.5.75.75 0 000 1.5zm-5.5 0a.75.75 0 100-1.5.75.75 0 000 1.5z"/>
+            </svg>
+            <span class="gh-pr-count">100 Merged</span>
+            <span class="gh-pr-pill">not your repos</span>
+          </div>
+          <div class="gh-pr-list">
+            <div class="gh-pr-item">
+              <span>Fix a parser memory leak</span>
+              <span class="gh-pr-item-sub">datakit/csv #1284 · merged 2 days ago</span>
+            </div>
+            <div class="gh-pr-item">
+              <span>Add retry with backoff</span>
+              <span class="gh-pr-item-sub">orbit/fetchkit #912 · merged 5 days ago</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 8: Eligible Checkmark -->
+        <div id="card_eligible_badge" class="ui-card eligible-card">
+          <div class="eligible-title">Claude for Open Source Application</div>
+          <div class="eligible-checklist">
+            <div class="chk-item"><span class="chk-icon">✔</span> 100+ merged pull requests</div>
+            <div class="chk-item"><span class="chk-icon">✔</span> Package with 100+ dependents</div>
+          </div>
+          <div class="eligible-pill-btn">
+            <span>✔</span>
+            <span>Eligible</span>
+          </div>
+        </div>
+
+        <!-- Card 9: Apply Anyway Quote -->
+        <div id="card_apply_anyway" class="ui-card apply-anyway-card">
+          <div class="apply-quote-sub">claude.com · Claude for Open Source</div>
+          <div class="apply-quote-body">"Don't quite fit? If you maintain something the ecosystem quietly depends on, apply anyway and tell us about it."</div>
+          <div class="apply-big-serif">Apply anyway.</div>
+        </div>
+
+        <!-- Card 10: iOS Lockscreen Notification -->
+        <div id="card_ios_lockscreen" class="ui-card ios-lockscreen">
+          <div class="ios-time">9:41</div>
+          <div class="ios-date">Saturday, November 29</div>
+          <div class="ios-banner">
+            <div class="ios-banner-top">
+              <span>INSTAGRAM · @sai</span>
+              <span style="opacity: 0.6;">now</span>
+            </div>
+            <div class="ios-banner-body">
+              <div class="ios-banner-title">here's the link</div>
+              <div class="ios-banner-sub">6 months of Claude Ultra on us. · claude.com</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Signature Character Avatar (Sai Sankeerth) -->
+      <div class="character-stage">
+        <img id="pose_point_up" class="avatar-pose" src="assets/character/pose_01_point_up.png" style="opacity: 1;" alt="Sai Point Up" />
+        <img id="pose_shrug" class="avatar-pose" src="assets/character/pose_02_shrug_both.png" alt="Sai Shrug" />
+        <img id="pose_thumbs" class="avatar-pose" src="assets/character/pose_03_thumbs_up.png" alt="Sai Thumbs Up" />
+        <img id="pose_present" class="avatar-pose" src="assets/character/pose_04_present_side.png" alt="Sai Present" />
+        <img id="pose_wave" class="avatar-pose" src="assets/character/pose_05_wave_hello.png" alt="Sai Wave" />
+        <img id="pose_thinking" class="avatar-pose" src="assets/character/pose_06_thinking.png" alt="Sai Thinking" />
+      </div>
+
+      <!-- Master Audio Tracks (Isolated UVR-MDX-NET Stems) -->
+      <audio id="aud-vocals" src="assets/voice/vocals.wav" class="clip" data-start="0" data-duration="34.28" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-bgm" src="assets/music/bgm.wav" class="clip" data-start="0" data-duration="34.28" data-volume="0.22" data-timeline-role="music" data-track-index="5"></audio>
+      <audio id="aud-sfx" src="assets/sfx/effects.wav" class="clip" data-start="0" data-duration="34.28" data-volume="0.35" data-track-index="6"></audio>
+    </div>
+
+    <!-- Timeline Animation Script -->
+    <script type="module">
+      import { SHOTS, getShotAt, TOTAL_DURATION } from './assets/timeline_data.js';
+
+      const bgTerracotta = document.getElementById('bg-terracotta');
+      const bgDark = document.getElementById('bg-dark');
+      const bgLight = document.getElementById('bg-light');
+      const subPill = document.getElementById('sub-pill');
+
+      const cards = {
+        card_claude_free: document.getElementById('card_claude_free'),
+        card_imessage: document.getElementById('card_imessage'),
+        card_invoice: document.getElementById('card_invoice'),
+        card_invoice_total: document.getElementById('card_invoice'),
+        card_5hr_limit: document.getElementById('card_5hr_limit'),
+        card_5hr_limit_strike: document.getElementById('card_5hr_limit'),
+        card_usage_tiers: document.getElementById('card_usage_tiers'),
+        card_fable_model: document.getElementById('card_usage_tiers'),
+        card_claude_oss: document.getElementById('card_claude_oss'),
+        card_npm_package: document.getElementById('card_github_prs'),
+        card_github_prs: document.getElementById('card_github_prs'),
+        card_eligible_badge: document.getElementById('card_eligible_badge'),
+        card_apply_anyway_quote: document.getElementById('card_apply_anyway'),
+        card_apply_anyway_bold: document.getElementById('card_apply_anyway'),
+        card_ios_lockscreen: document.getElementById('card_ios_lockscreen')
+      };
+
+      const poses = {
+        pose_01_point_up: document.getElementById('pose_point_up'),
+        pose_02_shrug_both: document.getElementById('pose_shrug'),
+        pose_03_thumbs_up: document.getElementById('pose_thumbs'),
+        pose_04_present_side: document.getElementById('pose_present'),
+        pose_05_wave_hello: document.getElementById('pose_wave'),
+        pose_06_thinking: document.getElementById('pose_thinking')
+      };
+
+      let activeShotId = -1;
+
+      window.__hf_seek = function (t) {
+        const shot = getShotAt(t);
+        if (!shot) return;
+
+        if (shot.id !== activeShotId) {
+          activeShotId = shot.id;
+
+          // 1. Update Background
+          bgTerracotta.style.opacity = shot.bg === 'terracotta' ? '1' : '0';
+          bgDark.style.opacity = shot.bg === 'dark' ? '1' : '0';
+          bgLight.style.opacity = shot.bg === 'light' ? '1' : '0';
+
+          // 2. Update Subtitle Pill
+          subPill.textContent = shot.sub;
+          if (shot.bg === 'light') {
+            subPill.classList.add('sub-pill-dark');
+          } else {
+            subPill.classList.remove('sub-pill-dark');
+          }
+
+          // 3. Update Active UI Card
+          Object.values(cards).forEach(c => {
+            if (c) {
+              c.style.opacity = '0';
+              c.style.transform = 'translateY(24px) scale(0.96)';
+            }
+          });
+
+          const currentCard = cards[shot.card];
+          if (currentCard) {
+            currentCard.style.opacity = '1';
+            currentCard.style.transform = 'translateY(0) scale(1)';
+          }
+
+          // Card specific dynamic effects
+          const limitStrike = document.getElementById('limit-strike');
+          if (limitStrike) {
+            limitStrike.style.opacity = shot.card === 'card_5hr_limit_strike' ? '1' : '0';
+          }
+
+          // 4. Update Avatar Pose
+          Object.values(poses).forEach(p => {
+            if (p) p.style.opacity = '0';
+          });
+
+          const currentPose = poses[shot.pose];
+          if (currentPose) {
+            currentPose.style.opacity = '1';
+          }
+        }
+
+        // Sub-second animations / micro-movements
+        const shotProgress = (t - shot.start) / Math.max(0.01, shot.end - shot.start);
+        const activePoseImg = poses[shot.pose];
+        if (activePoseImg) {
+          // Subtle breathing / speaking bounce
+          const bounce = Math.sin(t * 8.0) * 4.0;
+          activePoseImg.style.transform = `translateY(${bounce}px)`;
+        }
+      };
+
+      // Timeline registry for HyperFrames frame-accurate rendering
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines['main'] = tl;
+
+      tl.to({}, {
+        duration: TOTAL_DURATION,
+        ease: 'none',
+        onUpdate: () => {
+          window.__hf_seek(tl.time());
+        }
+      });
+
+      // Initial seek at 0s
+      window.__hf_seek(0);
+    </script>
+  </body>
+</html>

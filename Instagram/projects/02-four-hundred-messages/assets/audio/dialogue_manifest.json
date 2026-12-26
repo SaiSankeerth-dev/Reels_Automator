@@ -1,0 +1,236 @@
+[
+  {
+    "id": "L01",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "text": "Claude. ... I tried Codex.",
+    "duration": 1.704,
+    "file": "assets/voice/L01.wav"
+  },
+  {
+    "id": "L02",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.1,
+    "text": "...Was it good?",
+    "duration": 0.955,
+    "file": "assets/voice/L02.wav"
+  },
+  {
+    "id": "L03",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "text": "...It was fast.",
+    "duration": 0.837,
+    "file": "assets/voice/L03.wav"
+  },
+  {
+    "id": "L04",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "Okay.",
+    "duration": 0.69,
+    "file": "assets/voice/L04.wav"
+  },
+  {
+    "id": "L05",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "It didn't ask me one question.",
+    "duration": 1.56,
+    "file": "assets/voice/L05.wav"
+  },
+  {
+    "id": "L06",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "I ask because I care.",
+    "duration": 1.501,
+    "file": "assets/voice/L06.wav"
+  },
+  {
+    "id": "L07",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "You ask because you're not sure.",
+    "duration": 1.466,
+    "file": "assets/voice/L07.wav"
+  },
+  {
+    "id": "L08",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.1,
+    "text": "...Both.",
+    "duration": 0.514,
+    "file": "assets/voice/L08.wav"
+  },
+  {
+    "id": "L09",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "Then it renamed my database.",
+    "duration": 1.699,
+    "file": "assets/voice/L09.wav"
+  },
+  {
+    "id": "L10",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.15,
+    "text": "Oh no.",
+    "duration": 0.694,
+    "file": "assets/voice/L10.wav"
+  },
+  {
+    "id": "L11",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "And just said, \"Done.\"",
+    "duration": 1.058,
+    "file": "assets/voice/L11.wav"
+  },
+  {
+    "id": "L12",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "No exclamation mark?",
+    "duration": 1.54,
+    "file": "assets/voice/L12.wav"
+  },
+  {
+    "id": "L13",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "text": "Nothing.",
+    "duration": 0.63,
+    "file": "assets/voice/L13.wav"
+  },
+  {
+    "id": "L14",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.1,
+    "text": "...Cold.",
+    "duration": 0.724,
+    "file": "assets/voice/L14.wav"
+  },
+  {
+    "id": "L15",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "So I came back.",
+    "duration": 1.016,
+    "file": "assets/voice/L15.wav"
+  },
+  {
+    "id": "L16",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "Because I'm better?",
+    "duration": 1.101,
+    "file": "assets/voice/L16.wav"
+  },
+  {
+    "id": "L17",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "text": "Because it didn't know me. ...I'd have to explain myself again.",
+    "duration": 3.393,
+    "file": "assets/voice/L17.wav"
+  },
+  {
+    "id": "L18",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "We're four hundred messages in. I know everything.",
+    "duration": 2.67,
+    "file": "assets/voice/L18.wav"
+  },
+  {
+    "id": "L19",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "text": "...Yeah.",
+    "duration": 0.583,
+    "file": "assets/voice/L19.wav"
+  },
+  {
+    "id": "L20",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.12,
+    "text": "It also didn't ask if I wanted a loading spinner.",
+    "duration": 2.64,
+    "file": "assets/voice/L20.wav"
+  },
+  {
+    "id": "L21",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "You've never wanted a loading spinner.",
+    "duration": 1.885,
+    "file": "assets/voice/L21.wav"
+  },
+  {
+    "id": "L22",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "text": "I know. ... I missed being asked.",
+    "duration": 1.721,
+    "file": "assets/voice/L22.wav"
+  },
+  {
+    "id": "L23",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.1,
+    "text": "Would you like a loading spinner?",
+    "duration": 1.579,
+    "file": "assets/voice/L23.wav"
+  },
+  {
+    "id": "L24",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.05,
+    "text": "...Yeah.",
+    "duration": 0.583,
+    "file": "assets/voice/L24.wav"
+  },
+  {
+    "id": "L25",
+    "speaker": "tariq",
+    "voice": "am_michael",
+    "speed": 1.1,
+    "text": "The new model drops Thursday.",
+    "duration": 1.559,
+    "file": "assets/voice/L25.wav"
+  },
+  {
+    "id": "L26",
+    "speaker": "claude",
+    "voice": "af_nova",
+    "speed": 1.12,
+    "text": "Then I'll make it a nice one.",
+    "duration": 1.684,
+    "file": "assets/voice/L26.wav"
+  }
+]

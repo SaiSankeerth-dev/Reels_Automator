@@ -1,83 +1,35 @@
-# Environment & API keys (STRICT - NEVER COMMIT SECRETS)
-.env
-*.env
-.env.*
-**/.env
-**/*.env
-!.env.example
-!**/.env.example
-
-# Python
-__pycache__/
-**/__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.pytest_cache/
-**/.pytest_cache/
-.deepeval/
-**/.deepeval/
-venv/
-.venv/
-
-# Node & Remotion & HyperFrames
-node_modules/
-**/node_modules/
-out/
-**/out/
-dist/
-**/dist/
-build/
-**/build/
-.remotion/
-**/.remotion/
-.hyperframes/
-**/.hyperframes/
-.cache/
-**/.cache/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Heavy Renders & Temporary Intermediate Media (>50MB)
-*.blend1
-*.blend2
-*.zip
-*.tar.gz
-*.part
-*.tmp
-*.temp
-**/assets/music/*.wav
-**/soundtrack_bed.wav
-
-# Ignore raw download scrapes and intermediate render scratchpads
-downloads/
-**/downloads/
-**/dialogue_raw/
-projects/**/remotion/renders/
-production/exports/*.mp4
-projects/**/final/*.mp4
-
-# General binary video ignores (keep repos lean)
-*.mp4
-*.mov
-*.avi
-*.mkv
-
-# Whitelist documentation demo media
-!docs/assets/*.mp4
-!**/docs/assets/*.mp4
-!docs/assets/*.gif
-!**/docs/assets/*.gif
-!docs/assets/*.png
-!**/docs/assets/*.png
-!docs/assets/*.jpg
-!**/docs/assets/*.jpg
-
-# OS / Editor artifacts
+# OS & Editor
 .DS_Store
 Thumbs.db
-*.swp
-*.swo
-.vscode/
-.idea/
+desktop.ini
+
+# Python & Node
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+
+# HyperFrames build cache
+**/.hyperframes/
+
+# External third-party tool clone (installed separately; see README.md)
+Instagram/rea-video/
+
+# Raw reference downloads & intermediate decomposition artifacts
+Instagram/downloads/
+Instagram/exports/archive/
+**/renders/
+**/frames/
+**/comparison_frames/
+**/fixed_agent_talk_video/
+**/reference/reference_video.mp4
+**/reference/reference_audio.wav
+**/rea_analysis/stems/
+**/rea_analysis/shots/
+**/rea_analysis/packaging/
+**/audio_build/
+**/dialogue_raw/
+
+# Logs
+Instagram/logs/*.log
+**/*.log

@@ -1,0 +1,87 @@
+1
+00:00:00,300 --> 00:00:03,169
+TARIQ: Claude, why does our pricing page say free forever?!
+
+2
+00:00:03,350 --> 00:00:05,057
+CLAUDE: Step twenty-three of my plan.
+
+3
+00:00:05,250 --> 00:00:07,522
+CLAUDE: Remove pricing while we test. You approved it.
+
+4
+00:00:07,750 --> 00:00:10,599
+TARIQ: It was forty steps! Nobody reads forty steps!
+
+5
+00:00:10,800 --> 00:00:13,210
+CLAUDE: Forty-seven. You approved it in four seconds.
+
+6
+00:00:13,449 --> 00:00:14,752
+TARIQ: How many people signed up?
+
+7
+00:00:14,949 --> 00:00:17,658
+CLAUDE: Two thousand one hundred. Free forever in writing.
+
+8
+00:00:17,899 --> 00:00:20,143
+TARIQ: How do I stop approving things I don't read?
+
+9
+00:00:20,399 --> 00:00:23,522
+CLAUDE: Plannotator. Free, open source, trending on GitHub today.
+
+10
+00:00:23,750 --> 00:00:27,432
+CLAUDE: My plans open in your browser instead of scrolling past in the terminal.
+
+11
+00:00:27,649 --> 00:00:28,460
+TARIQ: And then what?
+
+12
+00:00:28,649 --> 00:00:30,885
+CLAUDE: Highlight a step, cross it out, leave a comment.
+
+13
+00:00:31,100 --> 00:00:34,878
+CLAUDE: One click sends it all back, and I rewrite the plan before touching any code.
+
+14
+00:00:35,149 --> 00:00:37,448
+TARIQ: So step twenty-three gets a big red line.
+
+15
+00:00:37,700 --> 00:00:41,137
+CLAUDE: And a comment. One installer, two commands in Claude Code. Done.
+
+16
+00:00:41,399 --> 00:00:43,046
+TARIQ: Write the plan to fix pricing.
+
+17
+00:00:43,250 --> 00:00:44,460
+CLAUDE: It's in your browser.
+
+18
+00:00:44,700 --> 00:00:47,170
+CLAUDE: Step nine: Tell Tariq about Tuesday's plan.
+
+19
+00:00:47,399 --> 00:00:48,670
+TARIQ: What was Tuesday's plan?
+
+20
+00:00:48,899 --> 00:00:52,238
+CLAUDE: Sixty-one steps. Step forty was move the office somewhere cheaper.
+
+21
+00:00:52,500 --> 00:00:53,840
+TARIQ: Is that why we're in Goa?!
+
+22
+00:00:54,100 --> 00:00:56,893
+CLAUDE: You approved it in two seconds. The lease is for a year.

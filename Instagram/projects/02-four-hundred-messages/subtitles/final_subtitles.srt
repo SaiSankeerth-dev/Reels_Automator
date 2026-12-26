@@ -1,0 +1,103 @@
+1
+00:00:00,000 --> 00:00:01,854
+[TARIQ] Claude. ... I tried Codex.
+
+2
+00:00:02,400 --> 00:00:03,505
+[CLAUDE] ...Was it good?
+
+3
+00:00:03,700 --> 00:00:04,687
+[TARIQ] ...It was fast.
+
+4
+00:00:05,100 --> 00:00:05,940
+[CLAUDE] Okay.
+
+5
+00:00:05,900 --> 00:00:07,610
+[TARIQ] It didn't ask me one question.
+
+6
+00:00:07,700 --> 00:00:09,351
+[CLAUDE] I ask because I care.
+
+7
+00:00:09,500 --> 00:00:11,116
+[TARIQ] You ask because you're not sure.
+
+8
+00:00:11,300 --> 00:00:11,964
+[CLAUDE] ...Both.
+
+9
+00:00:12,300 --> 00:00:14,149
+[TARIQ] Then it renamed my database.
+
+10
+00:00:14,300 --> 00:00:15,144
+[CLAUDE] Oh no.
+
+11
+00:00:15,200 --> 00:00:16,408
+[TARIQ] And just said, "Done."
+
+12
+00:00:16,700 --> 00:00:18,390
+[CLAUDE] No exclamation mark?
+
+13
+00:00:18,500 --> 00:00:19,280
+[TARIQ] Nothing.
+
+14
+00:00:19,400 --> 00:00:20,274
+[CLAUDE] ...Cold.
+
+15
+00:00:20,400 --> 00:00:21,566
+[TARIQ] So I came back.
+
+16
+00:00:21,700 --> 00:00:22,951
+[CLAUDE] Because I'm better?
+
+17
+00:00:23,000 --> 00:00:26,543
+[TARIQ] Because it didn't know me. ...I'd have to explain myself again.
+
+18
+00:00:27,500 --> 00:00:30,320
+[CLAUDE] We're four hundred messages in. I know everything.
+
+19
+00:00:31,200 --> 00:00:31,933
+[TARIQ] ...Yeah.
+
+20
+00:00:32,400 --> 00:00:35,190
+[TARIQ] It also didn't ask if I wanted a loading spinner.
+
+21
+00:00:35,500 --> 00:00:37,535
+[CLAUDE] You've never wanted a loading spinner.
+
+22
+00:00:37,700 --> 00:00:39,571
+[TARIQ] I know. ... I missed being asked.
+
+23
+00:00:40,200 --> 00:00:41,929
+[CLAUDE] Would you like a loading spinner?
+
+24
+00:00:42,100 --> 00:00:42,833
+[TARIQ] ...Yeah.
+
+25
+00:00:43,500 --> 00:00:45,209
+[TARIQ] The new model drops Thursday.
+
+26
+00:00:45,500 --> 00:00:47,334
+[CLAUDE] Then I'll make it a nice one.

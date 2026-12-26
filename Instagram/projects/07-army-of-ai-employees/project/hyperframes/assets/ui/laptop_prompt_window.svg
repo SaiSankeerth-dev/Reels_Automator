@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0b0f19"/>
+    </linearGradient>
+    <filter id="btn-glow">
+      <feDropShadow dx="0" dy="4" stdDeviation="12" flood-color="#22c55e" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="960" height="640" rx="18" fill="url(#bg-grad)" stroke="#1f2937" stroke-width="2"/>
+
+  <!-- Left Sidebar -->
+  <rect width="210" height="640" rx="18" fill="#0d131f"/>
+  <line x1="210" y1="0" x2="210" y2="640" stroke="#1f2937" stroke-width="1.5"/>
+
+  <!-- Logo in sidebar -->
+  <g transform="translate(24, 32)">
+    <text font-family="-apple-system, sans-serif" font-size="20" font-weight="800" fill="#ffffff">📎 Paperclip</text>
+    <rect x="0" y="32" width="162" height="34" rx="8" fill="#1e293b"/>
+    <text x="14" y="54" font-family="sans-serif" font-size="14" font-weight="600" fill="#38bdf8">+ New Task</text>
+
+    <!-- Nav Links -->
+    <text x="14" y="104" font-family="sans-serif" font-size="14" fill="#94a3b8">📊 Dashboard</text>
+    <text x="14" y="140" font-family="sans-serif" font-size="14" fill="#94a3b8">📥 Inbox</text>
+    <text x="14" y="176" font-family="sans-serif" font-size="14" fill="#94a3b8">⚡ Routines</text>
+    <text x="14" y="212" font-family="sans-serif" font-size="14" fill="#94a3b8">🎯 Goals</text>
+
+    <text x="14" y="260" font-family="sans-serif" font-size="12" font-weight="bold" fill="#64748b" letter-spacing="1">AGENTS (6)</text>
+    <text x="14" y="292" font-family="sans-serif" font-size="13" fill="#cbd5e1">👑 Claude (CEO)</text>
+    <text x="14" y="322" font-family="sans-serif" font-size="13" fill="#cbd5e1">💻 Dev Bot</text>
+    <text x="14" y="352" font-family="sans-serif" font-size="13" fill="#cbd5e1">🎨 Designer Bot</text>
+    <text x="14" y="382" font-family="sans-serif" font-size="13" fill="#cbd5e1">📣 Marketing Bot</text>
+    <text x="14" y="412" font-family="sans-serif" font-size="13" fill="#cbd5e1">📞 Support Bot</text>
+  </g>
+
+  <!-- Main Setup Modal -->
+  <g transform="translate(260, 90)">
+    <!-- Top Paperclip Icon in circle -->
+    <circle cx="220" cy="50" r="32" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+    <text x="220" y="60" font-family="sans-serif" font-size="28" text-anchor="middle">📎</text>
+
+    <text x="220" y="125" font-family="-apple-system, sans-serif" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">What should your company build?</text>
+
+    <!-- Input Pill -->
+    <rect x="20" y="160" width="400" height="56" rx="14" fill="#090d16" stroke="#334155" stroke-width="1.8"/>
+    <text x="36" y="195" font-family="monospace" font-size="14" fill="#e2e8f0">Build a habit tracker app and grow to 10k users</text>
+    <line x1="395" y1="174" x2="395" y2="202" stroke="#38bdf8" stroke-width="2"/>
+
+    <!-- Green Start Company Button -->
+    <g transform="translate(145, 240)">
+      <rect width="150" height="46" rx="23" fill="#22c55e" filter="url(#btn-glow)"/>
+      <text x="75" y="29" font-family="-apple-system, sans-serif" font-size="16" font-weight="800" fill="#052e16" text-anchor="middle">Start company ➔</text>
+    </g>
+  </g>
+</svg>

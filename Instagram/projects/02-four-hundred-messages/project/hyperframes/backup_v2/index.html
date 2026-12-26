@@ -1,0 +1,150 @@
+<!doctype html>
+<html
+  lang="en"
+  data-composition-variables='[{"id":"color-ground","type":"color","label":"Background","default":"#070c18"}]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Four Hundred Messages v2</title>
+    <script src="lib/gsap.min.js"></script>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="49.60"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+    >
+      <!-- 3D Three.js WebGL Stage (Full 1080x1920 Native Vertical Composition) -->
+      <canvas id="stage3d" width="1080" height="1920" class="clip" data-start="0" data-duration="49.60" data-track-index="0"></canvas>
+
+      <!-- Mobile-Safe Subtitle HUD (y = 180 px) -->
+      <div id="subtitle-hud" class="clip" data-start="0" data-duration="49.60" data-track-index="1">
+        <div class="sub-pill" id="sub-pill" style="opacity: 0;">
+          <span class="speaker-tag" id="spk-tag">[TARIQ]</span>
+          <span class="sub-text" id="sub-text"></span>
+        </div>
+      </div>
+
+      <!-- Minimal Punchline Loading Spinner Widget (Shot 25 Climax, t >= 45.4s) -->
+      <div id="spinner-widget" class="clip" data-start="0" data-duration="49.60" data-track-index="2">
+        <div class="spinner-ring"></div>
+        <div class="spinner-label">MAKING IT A NICE ONE...</div>
+      </div>
+
+      <!-- AUDIO TRACKS -->
+      <audio id="aud-bgm" src="assets/music/bgm.mp3" class="clip" data-start="0" data-duration="49.60" data-volume="0.30" data-timeline-role="music" data-track-index="3"></audio>
+      <audio id="aud-L01" src="assets/voice/L01.wav" class="clip" data-start="0.00" data-duration="1.704" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L02" src="assets/voice/L02.wav" class="clip" data-start="2.40" data-duration="0.955" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L03" src="assets/voice/L03.wav" class="clip" data-start="3.70" data-duration="0.837" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L04" src="assets/voice/L04.wav" class="clip" data-start="5.10" data-duration="0.690" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L05" src="assets/voice/L05.wav" class="clip" data-start="5.85" data-duration="1.560" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L06" src="assets/voice/L06.wav" class="clip" data-start="7.60" data-duration="1.501" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L07" src="assets/voice/L07.wav" class="clip" data-start="9.40" data-duration="1.466" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L08" src="assets/voice/L08.wav" class="clip" data-start="11.20" data-duration="0.514" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L09" src="assets/voice/L09.wav" class="clip" data-start="12.20" data-duration="1.699" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L10" src="assets/voice/L10.wav" class="clip" data-start="14.20" data-duration="0.694" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L11" src="assets/voice/L11.wav" class="clip" data-start="15.15" data-duration="1.058" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L12" src="assets/voice/L12.wav" class="clip" data-start="16.60" data-duration="1.540" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L13" src="assets/voice/L13.wav" class="clip" data-start="18.40" data-duration="0.630" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L14" src="assets/voice/L14.wav" class="clip" data-start="19.35" data-duration="0.724" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L15" src="assets/voice/L15.wav" class="clip" data-start="20.35" data-duration="1.016" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L16" src="assets/voice/L16.wav" class="clip" data-start="21.65" data-duration="1.101" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L17" src="assets/voice/L17.wav" class="clip" data-start="22.95" data-duration="3.393" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L18" src="assets/voice/L18.wav" class="clip" data-start="27.50" data-duration="2.670" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L19" src="assets/voice/L19.wav" class="clip" data-start="31.10" data-duration="0.583" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L20" src="assets/voice/L20.wav" class="clip" data-start="32.35" data-duration="2.640" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L21" src="assets/voice/L21.wav" class="clip" data-start="35.40" data-duration="1.885" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L22" src="assets/voice/L22.wav" class="clip" data-start="37.60" data-duration="1.721" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L23" src="assets/voice/L23.wav" class="clip" data-start="40.10" data-duration="1.579" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L24" src="assets/voice/L24.wav" class="clip" data-start="42.00" data-duration="0.583" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L25" src="assets/voice/L25.wav" class="clip" data-start="43.40" data-duration="1.559" data-volume="0.98" data-track-index="4"></audio>
+      <audio id="aud-L26" src="assets/voice/L26.wav" class="clip" data-start="45.40" data-duration="1.684" data-volume="0.98" data-track-index="4"></audio>
+    </div>
+
+    <script type="module">
+      import { initStudioStage } from "./assets/scene3d.js";
+      import { TOTAL_DURATION, getShotAt, getSubtitleAt } from "./assets/timeline_data.js";
+
+      const canvas = document.getElementById("stage3d");
+      const subPill = document.getElementById("sub-pill");
+      const spkTag = document.getElementById("spk-tag");
+      const subText = document.getElementById("sub-text");
+      const spinnerWidget = document.getElementById("spinner-widget");
+
+      const stage = initStudioStage(canvas, { width: 1080, height: 1920 });
+      let lastRenderedTime = -1;
+
+      function renderFrame(rawTime) {
+        const t = Math.max(0, Math.min(TOTAL_DURATION, Number(rawTime) || 0));
+        if (Math.abs(t - lastRenderedTime) < 1e-5) return;
+        lastRenderedTime = t;
+
+        const shot = getShotAt(t);
+        const shotProgress = Math.max(0, Math.min(1, (t - shot.start) / Math.max(0.001, shot.duration)));
+
+        // Speech amplitude approximation for lip-sync
+        const isSpeaking = (t >= shot.voiceStart && t < shot.voiceStart + shot.duration);
+        const amp = isSpeaking ? 0.5 + Math.sin(t * 14) * 0.4 : 0;
+
+        stage.renderAt(t, {
+          cam: shot.cam,
+          shotProgress,
+          pushZoom: shot.cam === 'dev_cu_push' ? 1.0 : 0,
+          tariqAmp: shot.speaker === 'tariq' ? amp : 0,
+          tariqTurn: shot.speaker === 'tariq' ? 0.05 : 0.20,
+          claudeAmp: shot.speaker === 'claude' ? amp : 0,
+          claudeTilt: shot.cam === 'kip_cu' ? (shot.speaker === 'claude' ? 0.06 : -0.04) : 0,
+          claudeHop: shot.shot === 10 ? Math.sin((t - shot.start) * 12) * 0.03 : 0,
+          claudeWave: shot.speaker === 'claude' ? Math.sin(t * 8) * 0.15 : 0,
+        });
+
+        // Subtitle HUD update
+        const cue = getSubtitleAt(t);
+        if (cue) {
+          subPill.style.opacity = '1';
+          spkTag.textContent = cue.speaker === 'tariq' ? '[TARIQ]' : '[CLAUDE]';
+          spkTag.className = 'speaker-tag ' + (cue.speaker === 'tariq' ? 'spk-tariq' : 'spk-claude');
+          subText.textContent = cue.text;
+        } else {
+          subPill.style.opacity = '0';
+        }
+
+        // Shot 25 Climax: Loading Spinner Widget (t >= 45.4s)
+        if (t >= 45.4) {
+          spinnerWidget.className = 'visible';
+        } else {
+          spinnerWidget.className = '';
+        }
+      }
+
+      window.__timelines = window.__timelines || {};
+      const clock = { t: 0 };
+      const mainTl = gsap.timeline({ paused: true });
+      mainTl.to(
+        clock,
+        {
+          t: TOTAL_DURATION,
+          duration: TOTAL_DURATION,
+          ease: "none",
+          onUpdate: () => renderFrame(clock.t),
+        },
+        0
+      );
+      window.__timelines["main"] = mainTl;
+
+      window.addEventListener("hf-seek", (e) => {
+        if (e && e.detail && typeof e.detail.time === "number") {
+          renderFrame(e.detail.time);
+        }
+      });
+
+      renderFrame(0);
+    </script>
+  </body>
+</html>
