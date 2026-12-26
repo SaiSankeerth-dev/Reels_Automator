@@ -13,11 +13,11 @@ node_modules/
 **/.hyperframes/
 
 # External third-party tool clone (installed separately; see README.md)
-Instagram/rea-video/
+rea-video/
 
 # Raw reference downloads & intermediate decomposition artifacts
-Instagram/downloads/
-Instagram/exports/archive/
+downloads/
+exports/archive/
 **/renders/
 **/frames/
 **/comparison_frames/
@@ -31,5 +31,5 @@ Instagram/exports/archive/
 **/dialogue_raw/
 
 # Logs
-Instagram/logs/*.log
+logs/*.log
 **/*.log
